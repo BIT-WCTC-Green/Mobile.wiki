@@ -21,7 +21,7 @@ class MainClass    
 }
 ```
 
-  ## java
+## java
 ```java
 Thing it = new Thing(1);
 it.setValue(2);
