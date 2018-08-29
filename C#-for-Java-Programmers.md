@@ -21,19 +21,19 @@ class MainClass    
 }
 ```
 
-## java
+## Java
 ```java
 Thing it = new Thing(1);
 it.setValue(2);
 System.out.println(it.getValue());
-  ```
+```
 
 ## C#
 ```C#
 Thing it = new Thing(1);
 it.Value = 2;
 Console.WriteLine(it.Value);
-  ```
+```
 
 ## Capitalization Rules for Identifiers
 ### PascalCasing
