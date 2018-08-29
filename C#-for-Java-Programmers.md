@@ -1,4 +1,4 @@
-# C-sharp for Java Programmers
+# C# for Java Programmers
  
 ## Java
 ```java
@@ -9,7 +9,7 @@ public class Main {
    }
 }
 ```
-## C-Sharp
+## C#
 ```C#
 class MainClass    
 {   
