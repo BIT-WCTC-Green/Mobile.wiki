@@ -42,19 +42,18 @@ Console.WriteLine(it.Value);
 ### camelCasing
 Used only for parameter names
 
-Names of Methods
+## Names of Methods
 Names that are verbs or verb phrases
-Names of Properties
- Name properties using a noun, noun phrase, or adjective
- Name collection properties with a plural phrase describing the items in the collection instead of using a singular phrase followed by "List" or "Collection.”
- Name Boolean properties with an affirmative phrase
- CONSIDER giving a property the same name as its type
+## Names of Properties
+* Name properties using a noun, noun phrase, or adjective
+* Name collection properties with a plural phrase describing the items in the collection instead of using a singular phrase followed by "List" or "Collection.”
+* Name Boolean properties with an affirmative phrase
+* CONSIDER giving a property the same name as its type
 
-
-Naming Parameters
- Use camelCasing in parameter names
- Use descriptive parameter names
- CONSIDER using names based on a parameter’s meaning rather than the parameter’s type
+## Naming Parameters
+* Use camelCasing in parameter names
+* Use descriptive parameter names
+* CONSIDER using names based on a parameter’s meaning rather than the parameter’s type
 
 The ?
 int? means, it is a "boxed" integer value. That means. a int? is nullable!
