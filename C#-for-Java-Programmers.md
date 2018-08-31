@@ -74,3 +74,21 @@ int? i4=null;
 Func<int,int> foo = x => x*x;
 Console.WriteLine(foo(7));
 ```
+
+## Importing Libraries
+```Java
+import java.util.*
+
+```C#
+using System
+
+## Gathering User Input
+```Java
+import java.util.Scanner;
+
+Scanner in = new Scanner (System.in);
+
+s = in.nextLine();
+
+```C#
+Console.ReadLine();
