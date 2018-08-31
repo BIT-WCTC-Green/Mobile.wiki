@@ -76,13 +76,16 @@ Console.WriteLine(foo(7));
 ```
 
 ## Importing Libraries
+### Java:
 ```Java
 import java.util.*
 ```
+### C#:
 ```C#
 using System
 ```
 ## Gathering User Input
+### Java:
 ```Java
 import java.util.Scanner;
 
@@ -90,6 +93,7 @@ Scanner in = new Scanner (System.in);
 
 s = in.nextLine();
 ```
+### C#:
 ```C#
 Console.ReadLine();
 ```
