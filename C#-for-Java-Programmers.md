@@ -1,6 +1,8 @@
 # C# for Java Programmers
+
+## Main Method
  
-## Java
+### Java
 ```java
 public class Main {
    public static void main(String[] args) {
@@ -21,7 +23,9 @@ class MainClass    
 }
 ```
 
-## Java
+## Object Creation
+
+### Java
 ```java
 Thing it = new Thing(1);
 it.setValue(2);
