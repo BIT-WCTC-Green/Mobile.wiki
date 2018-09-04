@@ -1,1 +1,5 @@
-TBD
+Push Notifications are those used in app development that notify the user of a certain action on the device that the app is installed. These messages act similarly to email subscriptions of newsletters or product updates from a manufacturer. First a developer must request the user be “subscribed” to notifications. JavaScript is used for this using a Push API or Apple’s Push Notification service (APN). Each push service expects the same API/APN call, just make sure the API call is working correctly. All data sent through a push notification is encrypted since anything could be a push service.
+
+Instruction details for the notifications can be things such as setting a time limit that a notification can be queued for before expiring, setting the urgency of the notification so that it bypasses battery saving features that prevent push notifications during certain states, or have one push notification replace the name of a previous queued message (think Snapchat when someone is typing and then sends the message).
+
+A message will remain on the server until the device is seen by the service and is receiving messages, or if it expires as previously mentioned. Once received, the message will be decrypted and a push event will occur. A service worker file is one written in JavaScript that allows it to run without a page being open and also contain APIs.
