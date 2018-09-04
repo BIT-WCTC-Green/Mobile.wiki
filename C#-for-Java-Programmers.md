@@ -100,3 +100,55 @@ Console.ReadLine();
 
 All the code will be written in static void main.  All the different data types were provided in the review.  The video included all of the following in the tutorial; User input,Data Types, Math, Casting, If, Switch, Ternary Operator, While, Do While, For Loops, Foreach, Strings, Formatting Strings, StringBuilder, Arrays, Lists, Exception Handling, Converting to Data Types, Classes, Objects, Getters, Setters, Constructors, Static, Overloading Methods, Object Initializer, Inheritance, Calling Superclass Methods, Overriding Class Methods, Abstract Classes, Interfaces, Generics, Enums, Structs, Anonymous Methods, Lambda Expressions, and File I/O.  It is an excellent resource to refer to when I can’t remember the programming.  
 
+### Looping :
+```C#
+ int i = 0;
+ 
+            while (i < 10)
+            {
+                // If i = 7 then skip the rest of the code and start with i = 8
+                if (i == 7)
+                {
+                    i++;
+                    continue; 
+                }
+ 
+                // Jump completely out of the loop if i = 9
+                if (i == 9)
+                {
+                    break;
+                }
+ 
+                // You can't convert an int into a bool : Print out only odds
+                if ((i % 2) > 0)
+                {
+                    Console.WriteLine(i);
+                }
+                i++;
+            }
+ 
+            // The do while loop will go through the loop at least once
+            string guess;
+            do
+            {
+                Console.WriteLine("Guess a Number ");
+                guess = Console.ReadLine();
+            } while (! guess.Equals("15")); // How to check String equality
+ 
+            // Puts all changes to the iterator in one place
+            for(int j = 0; j < 10; j++)
+            {
+                if ((j % 2) > 0)
+                {
+                    Console.WriteLine(j);
+                }
+            }
+ 
+            // foreach cycles through every item in an array or collection
+            string randStr = "Here are some random characters";
+ 
+            foreach( char c in randStr)
+            {
+                Console.WriteLine(c);
+            }
+```
