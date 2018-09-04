@@ -109,7 +109,7 @@ All the code will be written in static void main.  All the different data types 
 ```Java
  class Burger
 {
-  public string[] toppings:
+  public string[] toppings;
   public string bunType;
 }
 
@@ -122,7 +122,7 @@ All the code will be written in static void main.  All the different data types 
 ```C#
  class Burger
 {
-  public string[] toppings:
+  public string[] toppings;
   public string bunType;
 }
 
