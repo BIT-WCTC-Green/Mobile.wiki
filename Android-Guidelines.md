@@ -72,7 +72,7 @@ Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae mole
 
 # Testing Procedures
 
-###Core Suite 
+### Core Suite 
 Feasibly navigate to the app from different situations. These situations could be accessing the app while the phone from landscape mode, from home screen, while the phone is plugged in, ect.
 
 ###Install on SD Card
