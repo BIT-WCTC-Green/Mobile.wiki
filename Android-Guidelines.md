@@ -75,29 +75,29 @@ Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae mole
 ### Core Suite 
 Feasibly navigate to the app from different situations. These situations could be accessing the app while the phone from landscape mode, from home screen, while the phone is plugged in, ect.
 
-###Install on SD Card
+### Install on SD Card
 Repeat Core Suite while running the app of an SD card
 
-###Hardware Acceleration
+### Hardware Acceleration
 Repeat Core Suite while hardware acceleration is enabled
 
-###Performance & Stability
+### Performance & Stability
 Make sure the app will be stable with the latest release of Android
 
-###Performance Monitoring
+### Performance Monitoring
 Make sure the app doesn’t slow down the phone.
 
-###Battery 
+### Battery 
 Repeat Core Suite across normal battery cycles
 
-###Security 
+### Security 
 Review the process of data transfer
 
-###Google Play 
+### Google Play 
 Review access to user’s Google Play accounts
 
-###Payments 
+### Payments 
 Review transaction methods and access
 
-###StrictMode 
+### StrictMode 
 StrictMode is used to test app performance and alerts you if background processes are affected 
