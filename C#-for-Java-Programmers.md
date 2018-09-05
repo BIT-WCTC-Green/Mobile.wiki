@@ -183,3 +183,6 @@ All the code will be written in static void main.  All the different data types 
                 Console.WriteLine(c);
             }
 ```
+
+
+The C# video was very informative and a good refresher. I feel like I learned more in an hour and half then I did in all of Intro to Programming.
