@@ -257,7 +257,32 @@ using System.Reflection;
 Friend is valid class in C++, the equivalent for c# would be an internal class. The friend class couples your new friend class to another class. The internal access specifier hides its member variables and methods from other classes and objects, that is resides in other namespace. 
 
 # What are different allowable values in the Main Method?
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
+In C# you do not need arguments, vs in Java you are required to have arguments or the program will not compile.
+
+In Java the main function must be included within a class, and then called manually by the runtime.
+
+## C#
+```C
+static void Main();
+static void Main(string[] args);
+static int Main();
+static int Main(string[] args);
+```
+
+## Java
+```Java
+public static void main(String[] args)
+public static void main(String... args)
+public static void main(String args[])
+```
+
+```Java
+public class HelloWorld {
+    public static void main(String[] args) {
+        System.out.println("Hello, world!");
+    }
+}
+```
 
 # Signed and Unsigned Primitive Types
 * Signed data types can hold both positive and negative values.
