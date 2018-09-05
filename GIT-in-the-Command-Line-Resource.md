@@ -11,6 +11,19 @@ https://www.youtube.com/watch?v=SWYqp7iY_Tc
 * 22:10-25:50  Branching
 * 25:50-32:41  Working with remote repository (GitHub)
 
+
+## Create Repositories
+* $ git init [project-name]
+  - Creates a new local repository with the specified name
+* $ git clan [url]
+  - Downloads a project and its entire version history
+
+## Redo Commits
+* $ git reset [commit]
+  - Undoes all commits after [commit], preserving changes locally
+* $ git reset --hard [commit]
+  - Discard all history and changes back to the specified commit
+
 ## Review History
 * $ git log
   - List version history for the current branch
@@ -19,9 +32,5 @@ https://www.youtube.com/watch?v=SWYqp7iY_Tc
 * $ git diff [first-branch]...[second-branch]
   - Shows content differences between two branches
 
-## Redo Commits
-* $ get reset [commit]
-  - Undoes all commits after [commit], preserving changes locally
-* $ get reset --hard [commit]
-  - Discard all history and changes back to the specified commit
+
 
