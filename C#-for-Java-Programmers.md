@@ -284,3 +284,7 @@ public class HelloWorld {
     }
 }
 ```
+
+# GOTO is a valid keyword in C#
+
+# Interfaces will start with a Cap 'I' to avoid confusion with a parent class.
