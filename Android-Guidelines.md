@@ -66,9 +66,16 @@ The app displays text and text blocks in an acceptable manner. Composition is ac
 Sufficient spacing between text and surrounding elements.
 
 # Security
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
+App data storage should always be stored internally. When external data is being accessed, it should first be verified. Also, no personal or sensitive user data should be logged to the system or app-specific log.
 
-Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
+Guidelines for WebViews include to disable JavaScript (if possible) as well as only loading whitelisted content.
+
+Network security guidelines include encrypting all network traffic via SSL/TLS and that the application itself declares a network security configuration.
+
+When cryptography is used within the app, the app should use strong, platform-provided cryptographic algorithms and should not implement custom algorithms. When using a random number generator, it should be cryptographically secure.
+
+Some other key security points include that the app does not dynamically load code from outside the app's APK. Also, all libraries, SDKs, and dependencies should be up to date.
+
 
 # Testing Procedures
 These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
