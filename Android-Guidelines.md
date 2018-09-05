@@ -71,6 +71,33 @@ Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliqu
 Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
 
 # Testing Procedures
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
 
-Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
+###Core Suite 
+Feasibly navigate to the app from different situations. These situations could be accessing the app while the phone from landscape mode, from home screen, while the phone is plugged in, ect.
+
+###Install on SD Card
+Repeat Core Suite while running the app of an SD card
+
+###Hardware Acceleration
+Repeat Core Suite while hardware acceleration is enabled
+
+###Performance & Stability
+Make sure the app will be stable with the latest release of Android
+
+###Performance Monitoring
+Make sure the app doesn’t slow down the phone.
+
+###Battery 
+Repeat Core Suite across normal battery cycles
+
+###Security 
+Review the process of data transfer
+
+###Google Play 
+Review access to user’s Google Play accounts
+
+###Payments 
+Review transaction methods and access
+
+###StrictMode 
+StrictMode is used to test app performance and alerts you if background processes are affected 
