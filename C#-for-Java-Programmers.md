@@ -226,6 +226,9 @@ Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliqu
 Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
 
 # ODBC
+### Java
+Java database connectivity relies on Open database connectivity.  The JDBC-ODBC has been removed in Java 8. 
+
 ### C#
 ```C#
 OdbcDataReader DbReader = DbCommand.ExecuteReader();
