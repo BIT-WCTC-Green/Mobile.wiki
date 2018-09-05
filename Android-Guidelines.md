@@ -60,17 +60,11 @@ Media - Music and video playback is smooth, without crackle, stutter, or other
 Visual quality - The app displays graphics, text, images, and other UI 
                  elements without noticeable distortion, blurring, or pixelation.
 
-                 The app provides high-quality graphics for all targeted screen 
-                 sizes and form factors.
-                 No aliasing at the edges of menus, buttons, and other UI 
-                 elements is visible.
-	
-                 The app displays text and text blocks in an acceptable manner.
+The app provides high-quality graphics for all targeted screen sizes and form factors.
+No aliasing at the edges of menus, buttons, and other UI elements is visible.
+The app displays text and text blocks in an acceptable manner. Composition is acceptable in all supported form factors. No cut-off letters or words are visible. No improper word wraps within buttons or icons are visible.
+Sufficient spacing between text and surrounding elements.
 
-                 Composition is acceptable in all supported form factors.
-                 No cut-off letters or words are visible.
-                 No improper word wraps within buttons or icons are visible.
-                 Sufficient spacing between text and surrounding elements.
 # Security
 Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
 
