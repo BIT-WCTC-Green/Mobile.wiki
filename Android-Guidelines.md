@@ -41,3 +41,47 @@ Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae mole
 Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
 
 Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
+
+Compatability, performance and stability
+
+https://developer.android.com/docs/quality-guidelines/core-app-quality
+
+Stability - The app does not crash, force close, freeze, 
+            or otherwise function abnormally on any targeted device
+
+Performance - The app loads quickly or provides onscreen feedback to the user 
+              (a progress indicator or similar cue) if the app takes longer than 
+              two seconds to load. With StrictMode enabled 
+              (see StrictMode Testing, below), no red flashes 
+              (performance warnings from StrictMode) are visible when exercising 
+              the app, including during game play, animations and UI transitions, 
+              and any other part of the app.
+
+SDK - The app runs on the latest public version of the Android platform without 
+      crashing or loss of core function. The app targets the latest SDK by 
+      setting the targetSdk value to minimize the use of any platform-provided 
+      compatibility fallbacks. The app is built with the latest SDK by setting 
+      the compileSdk value.
+
+Battery - The app supports power management features in Android 6.0+ 
+          (Doze and App Standby) properly. In the case where core functionality 
+          is disrupted by power management, only qualified apps may request an 
+          exemption.
+
+Media - Music and video playback is smooth, without crackle, stutter, or other 
+        artifacts, during normal app use and load.
+
+Visual quality - The app displays graphics, text, images, and other UI 
+                 elements without noticeable distortion, blurring, or pixelation.
+
+                 The app provides high-quality graphics for all targeted screen 
+                 sizes and form factors.
+                 No aliasing at the edges of menus, buttons, and other UI 
+                 elements is visible.
+	
+                 The app displays text and text blocks in an acceptable manner.
+
+                 Composition is acceptable in all supported form factors.
+                 No cut-off letters or words are visible.
+                 No improper word wraps within buttons or icons are visible.
+                 Sufficient spacing between text and surrounding elements.
