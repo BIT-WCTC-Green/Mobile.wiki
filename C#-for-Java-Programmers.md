@@ -247,3 +247,6 @@ Friend is valid in C++ the equivalent for c# would be an internal class.
 
 # What are different allowable values in the Main Method?
 Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
+
+* Signed data types can hold both positive and negative values.
+•	Unsigned data types can hold large positive values but cannot hold negative values.
