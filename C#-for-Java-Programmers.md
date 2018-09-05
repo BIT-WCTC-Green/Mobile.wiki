@@ -224,7 +224,8 @@ else
 * Unsigned data types can hold large positive values but cannot hold negative values.
 
 # Overloaded Operators
-You can redefine or overload most of the built-in operators available in C#. Thus a programmer can use operators with user-defined types as well. Overloaded operators are functions with special names the keyword operator followed by the symbol for the operator being defined. similar to any other function, an overloaded operator has a return type and a parameter list.
+> You can redefine or overload most of the built-in operators available in C#. Thus a programmer can use operators with user-defined types as well. Overloaded operators are functions with special names the keyword operator followed by the symbol for the operator being defined. similar to any other function, an overloaded operator has a return type and a parameter list. -- https://www.tutorialspoint.com/csharp/csharp_operator_overloading.htm
+
 
 # ODBC
 ### Java
@@ -285,6 +286,6 @@ public class HelloWorld {
 }
 ```
 
-# GOTO is a valid keyword in C#
+* GOTO is a valid keyword in C#
 
-# Interfaces will start with a Cap 'I' to avoid confusion with a parent class.
+* Interfaces will start with a Cap 'I' to avoid confusion with an inherited parent class.
