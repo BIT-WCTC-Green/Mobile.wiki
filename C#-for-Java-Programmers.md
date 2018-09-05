@@ -251,7 +251,7 @@ using System.Reflection;
 ```
 
 # What is a Friend?
-Friend is valid in C++ the equivalent for c# would be an internal class.
+Friend is valid class in C++, the equivalent for c# would be an internal class. The friend class couples your new friend class to another class. The internal access specifier hides its member variables and methods from other classes and objects, that is resides in other namespace. 
 
 # What are different allowable values in the Main Method?
 Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
