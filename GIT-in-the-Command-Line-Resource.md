@@ -11,4 +11,17 @@ https://www.youtube.com/watch?v=SWYqp7iY_Tc
 * 22:10-25:50  Branching
 * 25:50-32:41  Working with remote repository (GitHub)
 
+## Review History
+* $ git log
+  - List version history for the current branch
+* $ git show [commit]
+  - Outputs metadeta and content changes of the specified commit
+* $ git diff [first-branch]...[second-branch]
+  - Shows content differences between two branches
+
+## Redo Commits
+* $ get reset [commit]
+  - Undoes all commits after [commit], preserving changes locally
+* $ get reset --hard [commit]
+  - Discard all history and changes back to the specified commit
 
