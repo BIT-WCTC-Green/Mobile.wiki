@@ -1,7 +1,20 @@
 # Visual Design and User Interaction
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
 
-Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
+The app does not redefine the expected function of a system icon (such as the Back button).
+The app does not replace a system icon with a completely different icon if it triggers the standard UI behavior.
+If the app provides a customized version of a standard system icon, the icon strongly resembles the system icon and triggers the standard system behavior.
+The app does not redefine or misuse Android UI patterns, such that icons or behaviors could be misleading or confusing to users.
+
+Navigation
+The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissible using the Back button.
+
+Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
+Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
+
+The app uses notifications only to:
+
+Indicate a change in context relating to the user personally (such as an incoming message), or
+Expose information/controls relating to an ongoing event (such as music playback or a phone call).
 
 # Functionality
 Link to functionality: 
