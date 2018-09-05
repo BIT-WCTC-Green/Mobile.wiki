@@ -1,4 +1,8 @@
 # Visual Design and User Interaction
+Menu Placement / Action Bar
+* Menu is placed on the top left of the screen.
+* Action bar is on the top right of the screen and can be used to navigate between pages of the app. These pages are by default set as a triple vertical dot icon, but it can be replaced by images or text.
+
 
 * The app does not redefine the expected function of a system icon (such as the Back button).
 * The app does not replace a system icon with a completely different icon if it triggers the standard UI behavior.
