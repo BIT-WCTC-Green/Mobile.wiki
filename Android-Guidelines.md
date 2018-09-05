@@ -71,6 +71,8 @@ Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliqu
 Velit in assumenda aut. Earum veritatis quo placeat explicabo sed molestiae molestiae. Corporis occaecati ex pariatur deserunt et. Architecto facilis excepturi veritatis aut incidunt expedita modi earum. Est quos repellat facere iste veritatis quis iusto. Eligendi quia cupiditate aspernatur nihil.
 
 # Testing Procedures
+These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
+
 
 ### Core Suite 
 Feasibly navigate to the app from different situations. These situations could be accessing the app while the phone from landscape mode, from home screen, while the phone is plugged in, ect.
