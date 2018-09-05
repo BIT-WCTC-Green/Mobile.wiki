@@ -219,11 +219,12 @@ else
 }
 ```
 
-# Operator Overload
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
-
 # Signed and Unsigned Primitive Types
-Amet dolor omnis quod dolorum dignissimos. Voluptate aut ea incidunt animi aliquam facilis aut quasi. Consequatur qui deleniti commodi aut autem occaecati et. Sit voluptatem enim quaerat nulla vel rerum aut amet.
+* Signed data types can hold both positive and negative values.
+* Unsigned data types can hold large positive values but cannot hold negative values.
+
+# Overloaded Operators
+You can redefine or overload most of the built-in operators available in C#. Thus a programmer can use operators with user-defined types as well. Overloaded operators are functions with special names the keyword operator followed by the symbol for the operator being defined. similar to any other function, an overloaded operator has a return type and a parameter list.
 
 # ODBC
 ### Java
@@ -283,10 +284,3 @@ public class HelloWorld {
     }
 }
 ```
-
-# Signed and Unsigned Primitive Types
-* Signed data types can hold both positive and negative values.
-* Unsigned data types can hold large positive values but cannot hold negative values.
-
-# Overloaded Operators
-You can redefine or overload most of the built-in operators available in C#. Thus a programmer can use operators with user-defined types as well. Overloaded operators are functions with special names the keyword operator followed by the symbol for the operator being defined. similar to any other function, an overloaded operator has a return type and a parameter list.
