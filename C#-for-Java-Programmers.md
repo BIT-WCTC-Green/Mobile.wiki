@@ -186,6 +186,7 @@ All the code will be written in static void main.  All the different data types 
 
 
 The C# video was very informative and a good refresher. I feel like I learned more in an hour and half then I did in all of Intro to Programming.// Change the values of these variables to test the results.
+```
 bool Condition1 = true;
 bool Condition2 = true;
 bool Condition3 = true;
@@ -214,3 +215,4 @@ else
 {
     // Condition1, Condition2, and Condition3 are false.
 }
+```
