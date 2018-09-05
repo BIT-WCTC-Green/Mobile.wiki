@@ -287,5 +287,5 @@ public class HelloWorld {
 ```
 # C#
 * GOTO is a valid keyword in C#
-
+* C# does not use the implements or extends keywords but instead a colon follows the class name followed by an optional inherited class (limit 1) and implemented interfaces (no limit).
 * Interfaces will start with a Cap 'I' to avoid confusion with an inherited parent class.
