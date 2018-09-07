@@ -324,3 +324,71 @@ class FileIOTest
     }
 }
 ```
+
+## Integration of library-defined types
+C# allows library-defined types to be integrated with existing types and operators by using custom implicit/explicit conversions and operator overloading as illustrated by the following example:
+
+### Java
+```Java
+var bigNumber =
+    new BigInteger("123456789012345678901234567890");
+
+var answer = bigNumber.multiply(new BigInteger("42"));
+var square = bigNumber.multiply(bigNumber);
+var sum = bigNumber.add(bigNumber);
+```
+
+### C#
+```C#
+var bigNumber =
+    BigInteger.Parse("123456789012345678901234567890");
+
+var answer = bigNumber*42;
+var square = bigNumber*bigNumber;
+var sum = bigNumber + bigNumber;
+```
+
+## Interoperability with dynamic languages
+This example illustrates how Java and C# can be used to create and invoke an instance of class that is implemented in another programming language. The "Deepthought" class is implemented using the Ruby programming language and represents a simple calculator that will multiply two input values (a and b) when the Calculate method is invoked.
+
+### Java
+```Java
+// initialize the engine
+
+var factory = new ScriptEngineManager();
+var invocable = (Invocable) factory.getEngineByName("jruby");
+
+var fr = new FileReader("Deepthought.rb");
+engine.eval(fr);
+
+// create a new instance of "Deepthought" calculator
+var calcClass = engine.eval("Deepthought");
+var calc = invocable.invokeMethod(calcClass, "new");
+
+// set calculator input values
+invocable.invokeMethod(calc, "a=", 6);
+invocable.invokeMethod(calc, "b=", 7);
+
+// calculate the result
+var answer = invocable.invokeMethod(calc, "Calculate");
+```
+
+### C#
+```C#
+// initialize the engine
+
+var runtime = ScriptRuntime.CreateFromConfiguration();
+dynamic globals = runtime.Globals;
+
+runtime.ExecuteFile("Deepthought.rb");
+
+// create a new instance of "Deepthought" calculator
+var calc = globals.Deepthought.@new();
+
+// set calculator input values
+calc.a = 6;
+calc.b = 7;
+
+// calculate the result
+var answer = calc.Calculate();
+```
