@@ -290,10 +290,10 @@ public class HelloWorld {
 * C# does not use the implements or extends keywords but instead a colon follows the class name followed by an optional inherited class (limit 1) and implemented interfaces (no limit).
 * Interfaces will start with a Cap 'I' to avoid confusion with an inherited parent class.
 
-### Input/output
+## Input/output
 Example illustrating how to copy text one line at a time from one file to another, using both languages.
 
-## Java
+### Java
 
 ```Java
 import java.nio.file.*;
@@ -311,7 +311,7 @@ class FileIOTest {
 }
 ```
 
-## C#
+### C#
 ```C#
 using System.IO;
 
