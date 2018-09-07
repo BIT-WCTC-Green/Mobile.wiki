@@ -289,3 +289,38 @@ public class HelloWorld {
 * GOTO is a valid keyword in C#
 * C# does not use the implements or extends keywords but instead a colon follows the class name followed by an optional inherited class (limit 1) and implemented interfaces (no limit).
 * Interfaces will start with a Cap 'I' to avoid confusion with an inherited parent class.
+
+### Input/output
+Example illustrating how to copy text one line at a time from one file to another, using both languages.
+
+## Java
+
+```Java
+import java.nio.file.*;
+
+class FileIOTest {
+    public static void main(String[] args) throws Exception {
+        
+        var in = Paths.get("input.txt");
+        var out = Paths.get("output.txt");
+        
+        var lines = Files.readAllLines(in);
+        Files.write(out, lines);
+
+    }
+}
+```
+
+## C#
+```C#
+using System.IO;
+
+class FileIOTest
+{
+    public static void Main(string[] args)
+    {
+        var lines = File.ReadLines("input.txt");
+        File.WriteAllLines("output.txt", lines);
+    }
+}
+```
