@@ -1,30 +1,29 @@
-# C# for Java Programmers
 
-## Introduction
-### Similarities:
+# Introduction
+## Similarities:
 - All Objects are References
 - Garbage Collection
 - Both C# and Java are Type-Safe Languages
 - Both C# and Java are _Pure_ Object-Oriented Languages
 - Single Inheritance
 
-### Diferences
+## Diferences
 - Java will run on _Any_ operating system
 - C# and Java's ability to exchange information
 - C# is a more complex language than Java
 
-### Keyword Comparison
+## Keyword Comparison
 Most C# and Java keywords with different names are so similar in functionality and meaning that they may be called _equivalent_. This is a very long list of keywords. This next section will provide some notes and examples between Java and C# code samples. 
-#### Functionality:
+### Functionality:
 Create scope to avoid name collisions, group classes, and so on.
-#### Java Keyword
+### Java Keyword
 package
 ```Java
 namespace MySpace
 {
 }
 ```
-#### C# Keyword
+### C# Keyword
 Namespace
 ```C#
 //package must be first keyword in class file
@@ -33,9 +32,9 @@ public class MyClass;
 {
 }
 ```
-#### Functionality:
+### Functionality:
 Operator that references the closest base class when used inside a method or accesser. Used to call a super's constructor or other method.
-#### Java Keyword
+### Java Keyword
 super
 ```Java
 Public MyClass(String s)
@@ -47,7 +46,7 @@ public MyClass()
 super();
 }
 ```
-#### C# Keyword
+### C# Keyword
 Base
 ```c#
 public MyClass(string s) : base(s)
@@ -57,9 +56,9 @@ public MyClass() : base()
 {
 }
 ```
-#### Functionality:
+### Functionality:
 Boolean binary operator that accepts a 1-value of an expression and an r-value of the fully qualified name of a type. Returns true if 1-value is castable to r-value.
-#### Java Keyword
+### Java Keyword
 instanceof
 ```java
 MyClass myClass = new MyClass();
@@ -68,7 +67,7 @@ if (myClass instanceof MyClass)
 //executed
 }
 ```
-#### C# Keyword
+### C# Keyword
 is
 ```C#
 MyClass myClass = new MyClass();
@@ -77,9 +76,9 @@ if (myClass is MyClass)
 //executed
 }
 ```
-#### Functionality:
+### Functionality:
 Identifier modifier allowing only read access on an identifier variable after creation and initialization. An attempt to modify a variable afterwards will generate a compile time error. 
-#### Java Keyword
+### Java Keyword
 const
 ```java
 //legal initialization
@@ -88,7 +87,7 @@ const int conistInt = 5;
 //side-effect variable
 constInt = 6;
 ```
-#### C# Keyword
+### C# Keyword
 readonly
 ```C#
 //legal initalization
@@ -97,9 +96,9 @@ readonly int constInt = 5;
 //side-effect variable
 constInt = 6;
 ```
-#### Functionality:
+### Functionality:
 Used as a class modifier, meaning that the class cannot be subclassed. In Java, a method can also be declared final, which means that a subclass cannot override the behavior.
-#### Java Keyword
+### Java Keyword
 final
 ```Java
 //legal definition
@@ -111,7 +110,7 @@ public final class A
 //sealed
 public class B extends A
 ```
-#### C# Keyword
+### C# Keyword
 sealed
 ```C#
 //legal definition
@@ -126,9 +125,9 @@ public class B: A
 }
 ```
 
-## Main Method
+# Main Method
  
-### Java
+## Java
 ```java
 public class Main {
    public static void main(String[] args) {
@@ -148,7 +147,7 @@ class MainClass    
 	}
 }
 ```
-## Data Types and Values
+# Data Types and Values
 **Booleans** are true or false
  
 **Characters** are single 16 bit unicode characters
@@ -166,9 +165,9 @@ A **double** is a 32 bit number with a maximum value of 1.797693134E+308 with 15
 
 
 
-## Object Creation
+# Object Creation
 
-### Java
+## Java
 ```java
 Thing it = new Thing(1);
 it.setValue(2);
@@ -182,14 +181,14 @@ it.Value = 2;
 Console.WriteLine(it.Value);
 ```
 
-## Capitalization Rules for Identifiers
-### PascalCasing
+# Capitalization Rules for Identifiers
+## PascalCasing
 * Used for all identifiers except parameter names, capitalizes the first character of each word (including acronyms over two letters in length)
 * A special case is made for two-letter acronyms in which both letters are capitalized, as shown in the following identifier: example: IOStream
-### camelCasing
+## camelCasing
 Used only for parameter names
 
-## Names of Methods
+# Names of Methods
 Names that are verbs or verb phrases
 ## Names of Properties
 * Name properties using a noun, noun phrase, or adjective
@@ -211,7 +210,7 @@ int? i3=1; //ok
 int? i4=null; 
 ```
 
-## Lambda  Expressions
+# Lambda  Expressions
 * An Anonymous function (function literal, lambda abstraction, or Lambda Expression) is a function definition that is not bound to an identifier. 
 * Often arguments being passed to higher-order functions, or used for constructing the result of a higher-order function that needs to return a function.
 
@@ -222,17 +221,17 @@ Func<int,int> foo = x => x*x;
 Console.WriteLine(foo(7));
 ```
 
-## Importing Libraries
-### Java:
+# Importing Libraries
+## Java:
 ```Java
 import java.util.*
 ```
-### C#:
+## C#:
 ```C#
 using System
 ```
-## Gathering User Input
-### Java:
+# Gathering User Input
+## Java:
 ```Java
 import java.util.Scanner;
 
@@ -240,15 +239,15 @@ Scanner in = new Scanner (System.in);
 
 s = in.nextLine();
 ```
-### C#:
+## C#:
 ```C#
 Console.ReadLine();
 ```
 
 All the code will be written in static void main.  All the different data types were provided in the review.  The video included all of the following in the tutorial; User input,Data Types, Math, Casting, If, Switch, Ternary Operator, While, Do While, For Loops, Foreach, Strings, Formatting Strings, StringBuilder, Arrays, Lists, Exception Handling, Converting to Data Types, Classes, Objects, Getters, Setters, Constructors, Static, Overloading Methods, Object Initializer, Inheritance, Calling Superclass Methods, Overriding Class Methods, Abstract Classes, Interfaces, Generics, Enums, Structs, Anonymous Methods, Lambda Expressions, and File I/O.  It is an excellent resource to refer to when I can’t remember the programming.  
 
-## Overriding :
-### Java
+# Overriding :
+## Java
 ```Java
  class Burger
 {
@@ -261,7 +260,7 @@ All the code will be written in static void main.  All the different data types 
 ...
 }
 ```
-### C#
+## C#
 ```C#
  class Burger
 {
@@ -274,7 +273,7 @@ All the code will be written in static void main.  All the different data types 
 ...
 }
 ```
-## Looping :
+# Looping :
 ```C#
  int i = 0;
  
@@ -330,7 +329,7 @@ All the code will be written in static void main.  All the different data types 
 
 The C# video was very informative and a good refresher. I feel like I learned more in an hour and half then I did in all of Intro to Programming.// Change the values of these variables to test the results.
 
-## if statement
+# if statement
 ```
 bool Condition1 = true;
 bool Condition2 = true;
@@ -371,10 +370,10 @@ else
 
 
 # ODBC
-### Java
+## Java
 Java database connectivity relies on Open database connectivity.  The JDBC-ODBC has been removed in Java 8. 
 
-### C#
+## C#
 ```C#
 using System.Data.Odbc;
 OdbcDataReader DbReader = DbCommand.ExecuteReader();
@@ -387,12 +386,12 @@ while (DbReader.NextResult());
 
 
 # How to get a Library
-### JAVA
+## JAVA
 ```Java
 import java.util.*
 import java.io.*
 ```
-### C#
+## C#
 ```C#
 using System;
 using System.IO;
@@ -429,7 +428,7 @@ public class HelloWorld {
     }
 }
 ```
-# C#
+## C#
 * GOTO is a valid keyword in C#
 * C# does not use the implements or extends keywords but instead a colon follows the class name followed by an optional inherited class (limit 1) and implemented interfaces (no limit).
 * Interfaces will start with a Cap 'I' to avoid confusion with an inherited parent class.
@@ -437,7 +436,7 @@ public class HelloWorld {
 ## Input/output
 Example illustrating how to copy text one line at a time from one file to another, using both languages.
 
-### Java
+## Java
 
 ```Java
 import java.nio.file.*;
@@ -455,7 +454,7 @@ class FileIOTest {
 }
 ```
 
-### C#
+## C#
 ```C#
 using System.IO;
 
@@ -469,10 +468,10 @@ class FileIOTest
 }
 ```
 
-## Integration of library-defined types
+# Integration of library-defined types
 C# allows library-defined types to be integrated with existing types and operators by using custom implicit/explicit conversions and operator overloading as illustrated by the following example:
 
-### Java
+## Java
 ```Java
 var bigNumber =
     new BigInteger("123456789012345678901234567890");
@@ -482,7 +481,7 @@ var square = bigNumber.multiply(bigNumber);
 var sum = bigNumber.add(bigNumber);
 ```
 
-### C#
+## C#
 ```C#
 var bigNumber =
     BigInteger.Parse("123456789012345678901234567890");
@@ -492,10 +491,10 @@ var square = bigNumber*bigNumber;
 var sum = bigNumber + bigNumber;
 ```
 
-## Interoperability with dynamic languages
+# Interoperability with dynamic languages
 This example illustrates how Java and C# can be used to create and invoke an instance of class that is implemented in another programming language. The "Deepthought" class is implemented using the Ruby programming language and represents a simple calculator that will multiply two input values (a and b) when the Calculate method is invoked.
 
-### Java
+## Java
 ```Java
 // initialize the engine
 
@@ -517,7 +516,7 @@ invocable.invokeMethod(calc, "b=", 7);
 var answer = invocable.invokeMethod(calc, "Calculate");
 ```
 
-### C#
+## C#
 ```C#
 // initialize the engine
 
