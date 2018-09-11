@@ -5,16 +5,16 @@
 - All Objects are References
 - Garbage Collection
 - Both C# and Java are Type-Safe Languages
-- Both C# and Java are "Pure" Object-Oriented Languages
+- Both C# and Java are _Pure_ Object-Oriented Languages
 - Single Inheritance
 
 ### Diferences
-- Java will run on "Any" operating system
+- Java will run on _Any_ operating system
 - C# and Java's ability to exchange information
 - C# is a more complex language than Java
 
 ### Keyword Comparison
-C# and Java keywords with different names that are so similar in functionality and meaning that they may be called "equivalent". The size of this list is very large. We will look at some notes and examples between Java and C# code samples in an attempt to provide clarity. 
+Most C# and Java keywords with different names are so similar in functionality and meaning that they may be called _equivalent_. This is a very long list of keywords. This next section will provide some notes and examples between Java and C# code samples. 
 #### Functionality:
 Create scope to avoid name collisions, group classes, and so on.
 #### Java Keyword
@@ -140,12 +140,12 @@ public class Main {
 ## C#
 ```C#
 class MainClass    
-{   
-	public static void Main(string[] args)      
-	{          
-		Thing it = new Widget();          
-		it.DoIt();      
-	}  
+{ 
+	public static void Main(string[] args)   
+	{        
+		Thing it = new Widget();        
+		it.DoIt();   
+	}
 }
 ```
 ## Data Types and Values
