@@ -1,5 +1,131 @@
 # C# for Java Programmers
 
+## Introduction
+### Similarities:
+- All Objects are References
+- Garbage Collection
+- Both C# and Java are Type-Safe Languages
+- Both C# and Java are "Pure" Object-Oriented Languages
+- Single Inheritance
+
+### Diferences
+- Java will run on "Any" operating system
+- C# and Java's ability to exchange information
+- C# is a more complex language than Java
+
+### Keyword Comparison
+C# and Java keywords with different names that are so similar in functionality and meaning that they may be called "equivalent". The size of this list is very large. We will look at some notes and examples between Java and C# code samples in an attempt to provide clarity. 
+#### Functionality:
+Create scope to avoid name collisions, group classes, and so on.
+#### Java Keyword
+package
+```Java
+namespace MySpace
+{
+}
+```
+#### C# Keyword
+Namespace
+```C#
+//package must be first keyword in class file
+package MySpace;
+public class MyClass;
+{
+}
+```
+#### Functionality:
+Operator that references the closest base class when used inside a method or accesser. Used to call a super's constructor or other method.
+#### Java Keyword
+super
+```Java
+Public MyClass(String s)
+{
+super(s);
+}
+public MyClass()
+{
+super();
+}
+```
+#### C# Keyword
+Base
+```c#
+public MyClass(string s) : base(s)
+{
+}
+public MyClass() : base()
+{
+}
+```
+#### Functionality:
+Boolean binary operator that accepts a 1-value of an expression and an r-value of the fully qualified name of a type. Returns true if 1-value is castable to r-value.
+#### Java Keyword
+instanceof
+```java
+MyClass myClass = new MyClass();
+if (myClass instanceof MyClass)
+{
+//executed
+}
+```
+#### C# Keyword
+is
+```C#
+MyClass myClass = new MyClass();
+if (myClass is MyClass)
+{
+//executed
+}
+```
+#### Functionality:
+Identifier modifier allowing only read access on an identifier variable after creation and initialization. An attempt to modify a variable afterwards will generate a compile time error. 
+#### Java Keyword
+const
+```java
+//legal initialization
+const int conistInt = 5;
+//illegal attempt to 
+//side-effect variable
+constInt = 6;
+```
+#### C# Keyword
+readonly
+```C#
+//legal initalization
+readonly int constInt = 5;
+//illegal attempt to 
+//side-effect variable
+constInt = 6;
+```
+#### Functionality:
+Used as a class modifier, meaning that the class cannot be subclassed. In Java, a method can also be declared final, which means that a subclass cannot override the behavior.
+#### Java Keyword
+final
+```Java
+//legal definition
+public final class A
+{
+}
+//illegal attempt to 
+//subclass -A is
+//sealed
+public class B extends A
+```
+#### C# Keyword
+sealed
+```C#
+//legal definition
+public sealed class A
+{
+}
+//illegal attempt to 
+//subclass - A is
+//sealed
+public class B: A
+{
+}
+```
+
 ## Main Method
  
 ### Java
