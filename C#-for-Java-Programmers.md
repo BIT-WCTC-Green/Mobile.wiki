@@ -33,6 +33,8 @@ public class MyClass;
 {
 }
 ```
+
+
 #### Functionality:
 Operator that references the closest base class when used inside a method or accesser. Used to call a super's constructor or other method.
 #### Java Keyword
@@ -57,6 +59,8 @@ public MyClass() : base()
 {
 }
 ```
+
+
 #### Functionality:
 Boolean binary operator that accepts a 1-value of an expression and an r-value of the fully qualified name of a type. Returns true if 1-value is castable to r-value.
 #### Java Keyword
@@ -77,6 +81,8 @@ if (myClass is MyClass)
 //executed
 }
 ```
+
+
 #### Functionality:
 Identifier modifier allowing only read access on an identifier variable after creation and initialization. An attempt to modify a variable afterwards will generate a compile time error. 
 #### Java Keyword
@@ -97,6 +103,8 @@ readonly int constInt = 5;
 //side-effect variable
 constInt = 6;
 ```
+
+
 #### Functionality:
 Used as a class modifier, meaning that the class cannot be subclassed. In Java, a method can also be declared final, which means that a subclass cannot override the behavior.
 #### Java Keyword
