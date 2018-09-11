@@ -22,6 +22,23 @@ class MainClass    
 	}  
 }
 ```
+## Data Types and Values
+**Booleans** are true or false
+ 
+**Characters** are single 16 bit unicode characters
+ 
+**Integers** have a max number of 2,147,483,647
+ 
+A **Long** has a max number of 9,223,372,036,854,775,807
+ 
+A **Decimal** has a maximum value of 79,228,162,514,264,337,593,543,950,335
+     -If you need something bigger look up **BigInteger**
+ 
+A **float** is a 32 bit number with a maximum value of 3.402823E+38 with 7 decimals of precision
+
+A **double** is a 32 bit number with a maximum value of 1.797693134E+308 with 15 decimals of precision
+
+
 
 ## Object Creation
 
