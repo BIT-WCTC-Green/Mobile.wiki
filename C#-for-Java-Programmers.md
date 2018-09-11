@@ -250,6 +250,7 @@ Java database connectivity relies on Open database connectivity.  The JDBC-ODBC 
 
 ### C#
 ```C#
+using System.Data.Odbc;
 OdbcDataReader DbReader = DbCommand.ExecuteReader();
 do 
 {
