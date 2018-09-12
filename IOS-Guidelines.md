@@ -223,7 +223,7 @@ A scroll view allows users to browse content, such as text in a document or a co
 A picker includes one or more scrollable lists of distinct values, each of which has a single selected value—appearing in darker text in the center of the view. A picker is often displayed at the bottom of the screen or in a popover when the user is editing a field or tapping a menu. Pickers can also appear inline, such as while editing a date in a Calendar event. The height of a picker is roughly the height of five rows of list values. The width of a picker is either the width of the screen or its enclosing view, depending on the device and context.
 
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Pickers.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Pickers.png)  
 **Use predictable and logically ordered values.** Many values in a picker may be hidden when the scrollable lists are stationary. It's best when people can predict what these values are, such as with a list of alphabetized countries, so they can move through the lists quickly.
 
 **Avoid switching screens to show a picker.** A picker works well when displayed in context, below or in close proximity to the field being edited.
@@ -235,7 +235,7 @@ For developer guidance, see [UIPickerView](https://developer.apple.com/documenta
 ### Date Pickers
 A date picker is an efficient interface for selecting a specific date, time, or both. It also provides an interface for displaying a countdown timer.
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Date_Pickers.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Date_Pickers.png)  
 A date picker has four modes, each of which presents a different set of selectable values.
 
 * **Date**. Displays months, days of the month, and years.
@@ -256,7 +256,7 @@ See also [Loading](https://developer.apple.com/design/human-interface-guidelines
 An activity indicator spins while an unquantifiable task, such as loading or synchronizing complex data, is performed. It disappears when the task completes. Activity indicators are noninteractive.
 
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Activity_Indicators.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Activity_Indicators.png)  
 
 ****Favor progress bars over activity indicators****. If activity is quantifiable, use a progress bar instead of an activity indicator so people can better gauge what’s happening and how long it will take.
 
@@ -270,7 +270,7 @@ For developer guidance, see [UIActivityIndicatorView](https://developer.apple.co
 A progress bar includes a track that fills from left to right to show the progression of a task with a known duration. Progress bars are noninteractive, although they are often accompanied by a button for canceling the corresponding operation.
 
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Progress_Bar.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Progress_Bar.png)  
 
 **Always report progress accurately.** Don’t display inaccurate progress information just to make your app appear busy. Only use progress bars for tasks that are quantifiable. Otherwise, use an activity indicator.
 
@@ -285,7 +285,7 @@ For developer guidance, see [UIProgressView](https://developer.apple.com/documen
 ### Network Activity Indicators
 On all devices except iPhone X, a network activity indicator spins in the status bar at the top of the screen as networking occurs. It disappears when networking is complete. This indicator looks just like an activity indicator and is noninteractive.
 ### 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/network_activity.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/network_activity.png)  
 **Show this indicator only for network operations lasting more than a few seconds. **Don’t display the indicator for quick network operations because it’s likely to disappear before anyone notices its presence or realizes what it’s meant to communicate.
 
 See also Status Bars. For developer guidance, see the networkActivityIndicatorVisible method of [UIApplication](https://developer.apple.com/documentation/uikit/uiapplication).
@@ -293,7 +293,7 @@ See also Status Bars. For developer guidance, see the networkActivityIndicatorVi
 A refresh control is manually initiated to immediately reload content, typically in a table view, without waiting for the next automatic content update to occur. A refresh control is a specialized type of activity indicator, is hidden by default, and becomes visible when dragging down on the view to be reloaded. In Mail, for example, you can drag the list of Inbox messages down to check for new messages.
 
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Refresh_Controls.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Refresh_Controls.png)  
 
 **Perform automatic content updates.** Although people appreciate being able to trigger an immediate content refresh, they also expect automatic refreshes to occur periodically. Don’t make users responsible for initiating every update. Keep data fresh by updating it regularly.
 
@@ -304,7 +304,7 @@ For developer guidance, see [UIRefreshControl](https://developer.apple.com/docum
 A segmented control is a linear set of two or more segments, each of which functions as a mutually exclusive button. Within the control, all segments are equal in width. Like buttons, segments can contain text or images. Segmented controls are often used to display different views. In Maps, for example, a segmented control lets you switch between Map, Transit, and Satellite views.
 
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Segmented_Controls.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Segmented_Controls.png)  
 **Limit the number of segments to improve usability.** Wider segments are easier to tap. On iPhone, a segmented control should have five or fewer segments.
 
 **Try to keep segment content size consistent.** Because all segments have equal width, it doesn’t look great if content fills some segments but not others.
@@ -317,7 +317,7 @@ For developer guidance, see [UISegmentedControl](https://developer.apple.com/doc
 ### Sliders
 A slider is a horizontal track with a control called a thumb, which you can slide with your finger to move between a minimum and maximum value, such as screen brightness level or position during media playback. As a slider’s value changes, the portion of track between the minimum value and the thumb fills with color. A slider can optionally display left and right icons that illustrate the meaning of the minimum and maximum values.
 ###
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sliders.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sliders.png)  
 
 **Customize a slider’s appearance if it adds value.** A slider’s appearance, including track color, thumb image, and left and right icons, can be adjusted to blend with your app’s design and to communicate intent. A slider that adjusts image size, for example, could show a small image icon on the left and a large image icon on the right.
 
@@ -327,7 +327,7 @@ For more information regarding developer guidance visit [UIKit - UISlider](https
 ### Steppers
 A stepper is a two-segment control used to increase or decrease an incremental value. By default, one segment of a stepper displays a plus symbol and the other displays a minus symbol. These symbols can be replaced with custom images, if desired.
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Steppers.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Steppers.png)  
 
 
 **Make the value affected by the stepper obvious.** A stepper itself doesn’t display any values, so make sure people know which value they’re changing when they use a stepper.
@@ -337,7 +337,7 @@ A stepper is a two-segment control used to increase or decrease an incremental v
 For developer guidance, see [https://developer.apple.com/documentation/uikit/uistepper](UIStepper.)
 ### Switches
 A switch is a visual toggle between two mutually exclusive states—on and off.
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Switches_Default.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Switches_Default.png)  
 
 **Consider adjusting a switch’s appearance to match the style of your app.** If it works well in your app, change the colors of a switch in its on and off states or use custom imagery to represent the switch.
 
@@ -360,7 +360,7 @@ A text field is a single-line, fixed-height field, often with rounded corners, t
 **Use images and buttons to provide clarity and functionality in text fields.** You can display custom images in the left or right sides of a text field, or you can add a system-provided button, such as the Bookmarks button. In general, use the left end of a text field to indicate a field’s purpose and the right end to indicate the presence of additional features, such as bookmarking.
 
 For devloper guidance, see [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
-![Email Keybaord](https://developer.apple.com/design/human-interface-guidelines/ios/images/Text_Fields_Email.png)
+![Email Keybaord](https://developer.apple.com/design/human-interface-guidelines/ios/images/Text_Fields_Email.png)  
 ![Phone Keyboard](https://developer.apple.com/design/human-interface-guidelines/ios/images/Text_Fields_Phone.png)
 ### Keyboards
 Show the appropriate keyboard type. iOS provides several different keyboard types, each designed to facilitate a different type of input. To streamline data entry, the keyboard displayed when editing a text field should be appropriate for the type of content in the field. If your app asks for an email address, for example, it should display the email address keyboard. For a complete list of available keyboard types, see the [UIKeyboardType ](https://developer.apple.com/documentation/uikit/uikeyboardtype)constant of [UITextInputTraits](https://developer.apple.com/documentation/uikit/uitextinputtraits).
