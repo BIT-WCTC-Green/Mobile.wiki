@@ -128,12 +128,38 @@ An image view displays a single image or an animated sequence of images over a t
 Ideally, images should be prescaled to fit the view so the system doesn't have to do any scaling. If the system must perform scaling, it's easiest to achieve the desired results when all images are the same size and shape.
 
 ### Maps
+A map view lets you display geographical data within your app and supports most of the functionality provided by the built-in Maps app. A map view can be configured to show a standard map, satellite imagery, or both. It can include pins and overlays, and supports zooming and panning. If your app supports routing, such as in a run-tracking app, you can use a map view to display the route.
+
+In general, keep your map interactive.People are accustomed to using gestures to interact with the Maps app, and expect to be able to interact with your map in similar ways.
+
+Use expected pin colors. A pin identifies a point of interest on your map. People are familiar with the standard pin colors in the Maps app. Avoid redefining the meaning of these colors in your app. Use red for a destination, green for a starting location, and purple for a user-specified location.
 
 ### Pages
+A page view controller provides a way to implement linear navigation between pages of content, such as in a document, book, notepad, or calendar. A page view controller uses one of two styles to manage transitions between pages during navigation—scrolling or page-curl. A scrolling transition has no specific appearance; pages fluidly scroll from one to the next. A page-curl transition causes pages to curl over as you swipe across the screen, turning like pages in a physical book.
+
+If appropriate, implement a way to navigate nonlinearly. When a page view controller is used, pages flow sequentially and there’s no way to jump between nonadjoining pages. If people may need to access pages out of sequence in your app, implement a custom control that provides this functionality.
 
 ### Popovers
+A popover is a transient view that appears above other content onscreen when you tap a control or in an area. Typically, a popover includes an arrow pointing to the location from which it emerged. Popovers can be nonmodal or modal. A nonmodal popover is dismissed by tapping another part of the screen or a button on the popover. A modal popover is dismissed by tapping a Cancel or other button on the popover.
+Popovers are most appropriate on larger screens and can contain any variety of elements, including navigation bars, toolbars, tab bars, tables, collections, images, maps, and custom views. When a popover is visible, interactions with other views are normally disabled until the popover is dismissed. Use a popover to show options or information related to the content onscreen. Many iPad apps, for example, show a popover of sharing options when you tap the Action button.
+- Avoid displaying popovers on iPhones
+- Use a Close button for confirmation and guidance only.
+- Always save work when automatically closing a nonmodal popover.
+- Position popovers appropriately onscreen.
+- Show one popover at a time.
+- Don’t show another view over a popover.
+- When possible, let users close one popover and open another with a single tap.
+- Avoid making a popover too big.
+- Make sure custom popovers look like popovers.
+- Provide a smooth transition when changing the size of a popover.
 
 ### Scroll Views
+A scroll view allows users to browse content, such as text in a document or a collection of images, that’s larger than the visible area. As people swipe, flick, drag, tap, and pinch, a scroll view follows the gesture, revealing or zooming content in a way that feels natural. A scroll view itself has no appearance, but does display transient scrolling indicators as people interact with it. A scroll view can also be configured to operate in paging mode, where scrolling reveals an entirely new page of content rather than moving around the current page.
+
+- Support zoom behavior appropriately. 
+- Consider showing a page control element when a scroll view is in paging mode.
+- Don’t place a scroll view inside of another scroll view.
+- In general, display one scroll view at a time.
 
 ### Split Views
 - A split view manages the presentation of two side-by-side panes of content, with persistent content in the primary pane and related information in the secondary pane.
