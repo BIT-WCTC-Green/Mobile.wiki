@@ -220,13 +220,100 @@ A scroll view allows users to browse content, such as text in a document or a co
 ### Page Controls
 
 ### Pickers
+A picker includes one or more scrollable lists of distinct values, each of which has a single selected value—appearing in darker text in the center of the view. A picker is often displayed at the bottom of the screen or in a popover when the user is editing a field or tapping a menu. Pickers can also appear inline, such as while editing a date in a Calendar event. The height of a picker is roughly the height of five rows of list values. The width of a picker is either the width of the screen or its enclosing view, depending on the device and context.
 
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Pickers.png)
+**Use predictable and logically ordered values.** Many values in a picker may be hidden when the scrollable lists are stationary. It's best when people can predict what these values are, such as with a list of alphabetized countries, so they can move through the lists quickly.
+
+**Avoid switching screens to show a picker.** A picker works well when displayed in context, below or in close proximity to the field being edited.
+
+**Use a table instead of a picker for large value lists. **Long lists can be tedious to navigate in a picker. A table has adjustable height and can include an index, making scrolling much faster.
+
+For developer guidance, see [UIPickerView](https://developer.apple.com/documentation/uikit/uipickerview)
+
+### Date Pickers
+A date picker is an efficient interface for selecting a specific date, time, or both. It also provides an interface for displaying a countdown timer.
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Date_Pickers.png)
+A date picker has four modes, each of which presents a different set of selectable values.
+
+* **Date**. Displays months, days of the month, and years.
+* **Time**. Displays hours, minutes, and (optionally) an AM/PM designation.
+* **Date and time**. Displays dates, hours, minutes, and (optionally) an AM/PM designation.
+* **Countdown timer**. Displays hours and minutes, up to a maximum of 23 hours and 59 minutes.
+The exact values shown in a date picker and their order depend upon the user’s locale.
+
+**Consider providing less granularity when specifying minutes**. By default, a minute list includes 60 values (0 to 59). You can optionally increase the minute interval as long as it divides evenly into 60. For example, you might want quarter-hour intervals (0, 15, 30, and 45).
+
+For developer guidance, see [UIDatePicker](https://developer.apple.com/documentation/uikit/uidatepicker).
 ### Progress indicator
+Don’t make people sit around staring at a static screen waiting for your app to load content or perform lengthy data processing operations. Use activity indicators and progress bars to let people know your app isn’t stalled and to give them some idea of how long they’ll be waiting.
 
-### Refresh Content Controls
+See also [Loading](https://developer.apple.com/design/human-interface-guidelines/ios/app-architecture/loading/).
 
+### Activity Inicators
+An activity indicator spins while an unquantifiable task, such as loading or synchronizing complex data, is performed. It disappears when the task completes. Activity indicators are noninteractive.
+
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Activity_Indicators.png)
+
+****Favor progress bars over activity indicators****. If activity is quantifiable, use a progress bar instead of an activity indicator so people can better gauge what’s happening and how long it will take.
+
+**Keep activity indicators moving. **People associate a stationary activity indicator with a stalled process. Keep it spinning so they know something’s happening.
+
+**If it’s helpful, provide useful information while waiting for a task to complete.** Include a label above an activity indicator to give extra context. Avoid vague terms like loading or authenticating because they don’t usually add any value.
+
+For developer guidance, see [UIActivityIndicatorView](https://developer.apple.com/documentation/uikit/uiactivityindicatorview).
+
+### Progress Bars
+A progress bar includes a track that fills from left to right to show the progression of a task with a known duration. Progress bars are noninteractive, although they are often accompanied by a button for canceling the corresponding operation.
+
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Progress_Bar.png)
+
+**Always report progress accurately.** Don’t display inaccurate progress information just to make your app appear busy. Only use progress bars for tasks that are quantifiable. Otherwise, use an activity indicator.
+
+**Use progress bars for tasks with a well-defined duration.** Progress bars are great for showing the status of a task, especially when it helps convey how much longer the task needs to complete.
+
+**Hide the unfilled portion of track in navigation bars and toolbars. **By default, a progress bar’s track includes both filled and unfilled portions. When used in a navigation bar or toolbar, such as to denote a page loading, a progress bar should be configured to hide the unfilled portion of the track.
+
+**Consider customizing a progress bar’s appearance to match your app. **A progress bar’s appearance can be adjusted to match your app’s design. You can specify, for example, a custom tint or image for both the track and fill.
+
+For developer guidance, see [UIProgressView](https://developer.apple.com/documentation/uikit/uiprogressview).
+
+### Network Activity Indicators
+On all devices except iPhone X, a network activity indicator spins in the status bar at the top of the screen as networking occurs. It disappears when networking is complete. This indicator looks just like an activity indicator and is noninteractive.
+### 
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/network_activity.png)
+**Show this indicator only for network operations lasting more than a few seconds. **Don’t display the indicator for quick network operations because it’s likely to disappear before anyone notices its presence or realizes what it’s meant to communicate.
+
+See also Status Bars. For developer guidance, see the networkActivityIndicatorVisible method of [UIApplication](https://developer.apple.com/documentation/uikit/uiapplication).
+### Refresh Content Controls.
+A refresh control is manually initiated to immediately reload content, typically in a table view, without waiting for the next automatic content update to occur. A refresh control is a specialized type of activity indicator, is hidden by default, and becomes visible when dragging down on the view to be reloaded. In Mail, for example, you can drag the list of Inbox messages down to check for new messages.
+
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Refresh_Controls.png)
+
+**Perform automatic content updates.** Although people appreciate being able to trigger an immediate content refresh, they also expect automatic refreshes to occur periodically. Don’t make users responsible for initiating every update. Keep data fresh by updating it regularly.
+
+**Supply a short title only if it adds value.** Optionally, a refresh control can include a title. In most cases, this is unnecessary, as the animation of the control indicates that content is loading. If you do include a title, don’t use it to explain how to perform a refresh. Instead, provide information of value about the content being refreshed. A refresh control in Podcasts, for example, uses a title to tell people when the last podcast update occurred.
+
+For developer guidance, see [UIRefreshControl](https://developer.apple.com/documentation/uikit/uirefreshcontrol).
 ### Segmented Controls
+A segmented control is a linear set of two or more segments, each of which functions as a mutually exclusive button. Within the control, all segments are equal in width. Like buttons, segments can contain text or images. Segmented controls are often used to display different views. In Maps, for example, a segmented control lets you switch between Map, Transit, and Satellite views.
 
+###
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Segmented_Controls.png)
+**Limit the number of segments to improve usability.** Wider segments are easier to tap. On iPhone, a segmented control should have five or fewer segments.
+
+**Try to keep segment content size consistent.** Because all segments have equal width, it doesn’t look great if content fills some segments but not others.
+
+**Avoid mixing text and images in a segmented control.** Although individual segments can contain text or images, mixing the two in a single control can lead to a disconnected and confusing interface.
+
+**Position content appropriately in a custom segmented control. **If you change the background appearance of a segmented control, make sure content still looks good and doesn’t appear misaligned.
+
+For developer guidance, see [UISegmentedControl](https://developer.apple.com/documentation/uikit/uisegmentedcontrol).
 ### Sliders
 A slider is a horizontal track with a control called a thumb, which you can slide with your finger to move between a minimum and maximum value, such as screen brightness level or position during media playback. As a slider’s value changes, the portion of track between the minimum value and the thumb fills with color. A slider can optionally display left and right icons that illustrate the meaning of the minimum and maximum values.
 ###
