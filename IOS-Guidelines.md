@@ -228,10 +228,52 @@ A scroll view allows users to browse content, such as text in a document or a co
 ### Segmented Controls
 
 ### Sliders
+A slider is a horizontal track with a control called a thumb, which you can slide with your finger to move between a minimum and maximum value, such as screen brightness level or position during media playback. As a slider’s value changes, the portion of track between the minimum value and the thumb fills with color. A slider can optionally display left and right icons that illustrate the meaning of the minimum and maximum values.
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sliders.png)
 
+**Customize a slider’s appearance if it adds value.** A slider’s appearance, including track color, thumb image, and left and right icons, can be adjusted to blend with your app’s design and to communicate intent. A slider that adjusts image size, for example, could show a small image icon on the left and a large image icon on the right.
+
+**Don’t use a slider to adjust audio volume.** If you need to provide volume control in your app, use a volume view, which is customizable and includes a volume-level slider and a control for changing the active audio output device. To learn about implementing a volume view, see MPVolumeView.
+
+For more information regarding developer guidance visit [UIKit - UISlider](https://developer.apple.com/documentation/uikit/uislider)
 ### Steppers
+A stepper is a two-segment control used to increase or decrease an incremental value. By default, one segment of a stepper displays a plus symbol and the other displays a minus symbol. These symbols can be replaced with custom images, if desired.
 
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Steppers.png)
+**Make the value affected by the stepper obvious.** A stepper itself doesn’t display any values, so make sure people know which value they’re changing when they use a stepper.
+
+**Don’t use a stepper when large value changes are likely.** Steppers work well for making small changes that require a few taps. On a printing screen, for example, it makes sense to use a stepper to set the number of copies because people rarely change this setting by much. On the other hand, it doesn’t make sense to use a stepper to choose a page range because even a reasonable page range would require lots of taps.
+
+For developer guidance, see [https://developer.apple.com/documentation/uikit/uistepper](UIStepper.)
 ### Switches
+A switch is a visual toggle between two mutually exclusive states—on and off.
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/Switches_Default.png)
+
+**Consider adjusting a switch’s appearance to match the style of your app.** If it works well in your app, change the colors of a switch in its on and off states or use custom imagery to represent the switch.
+
+Use switches in table rows only. Switches are intended for use in tables, such as in a list of settings that can be toggled on and off. If you need similar functionality in a toolbar or navigation bar, use a button instead, and provide two distinct icons that communicate the states.
+
+**Avoid adding labels to describe the values of a switch.** Switches are either on or off. Providing labels that describe these states is redundant and clutters the interface.
+
+**Consider using switches to manage the availability of related interface elements.** Switches often affect other content onscreen. Enabling the Airplane Mode switch in Settings, for example, disables certain other settings, such as Cellular and Personal Hotspot. Disabling the Wi-Fi switch in Settings > Wi-Fi causes available networks and other options to disappear.
+
 
 ### Text Fields
+A text field is a single-line, fixed-height field, often with rounded corners, that automatically brings up a keyboard when the user taps it. Use a text field to request a small amount of information, such as an email address.
+
+**Show a hint in a text field to help communicate purpose.** A text field can contain placeholder text—such as "Email" or "Password"—when there’s no other text in the field. Don’t use a separate label to describe a text field when placeholder text is sufficient.
+
+**Display a Clear button in the right end of a text field when appropriate.** When this element is present, tapping it clears the contents of the text field, eliminating the need to keep tapping the Delete key.
+
+**Use secure text fields when appropriate.** Always use a secure text field when your app asks for sensitive data, such as a password.
+
+**Use images and buttons to provide clarity and functionality in text fields.** You can display custom images in the left or right sides of a text field, or you can add a system-provided button, such as the Bookmarks button. In general, use the left end of a text field to indicate a field’s purpose and the right end to indicate the presence of additional features, such as bookmarking.
+
+For devloper guidance, see [UITextField](https://developer.apple.com/documentation/uikit/uitextfield)
+![Email Keybaord](https://developer.apple.com/design/human-interface-guidelines/ios/images/Text_Fields_Email.png)
+![Phone Keyboard](https://developer.apple.com/design/human-interface-guidelines/ios/images/Text_Fields_Phone.png)
+### Keyboards
+Show the appropriate keyboard type. iOS provides several different keyboard types, each designed to facilitate a different type of input. To streamline data entry, the keyboard displayed when editing a text field should be appropriate for the type of content in the field. If your app asks for an email address, for example, it should display the email address keyboard. For a complete list of available keyboard types, see the [UIKeyboardType ](https://developer.apple.com/documentation/uikit/uikeyboardtype)constant of [UITextInputTraits](https://developer.apple.com/documentation/uikit/uitextinputtraits).
+
+For related guidance, see [Custom Keyboards](https://developer.apple.com/design/human-interface-guidelines/ios/extensions/custom-keyboards/).
 
