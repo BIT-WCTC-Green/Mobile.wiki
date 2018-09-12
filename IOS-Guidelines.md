@@ -1,5 +1,4 @@
 # iOS Human Interface Guidelines
----------------------------------------------------------
 
 ## Visual Design
 
