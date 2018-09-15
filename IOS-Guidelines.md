@@ -4,6 +4,52 @@
 ## Visual Design
 
 ### Adaptivity and layout
+*Configuring to automatically change shape and size depending on the device
+*Provide positive experience in any environment or format
+### Auto Layout
+*Development tool for constructing adaptive interfaces
+*Define rules (constraints) that govern content in your app
+*I.e constrain a button so its always horizontally centered
+*Can set specified constraints when certain environmental variations (traits) are detected
+*I.e different screen sizes, resolutions, split view, multitasking modes, portrait/landscape
+###Layout Guides and Safe Area
+*Define rectangular regions that don’t visibly appear
+*Makes it easier to apply standard margins around content
+*Safe area ensures insetting based on device and context
+*Also prevents underlapping the status bar, navigation bar, toolbar and tab bar
+###Size Classes
+*Assigned to content areas based on their size
+*Regular - denotes expansive space
+*Compact - denotes constrained space
+*Can be any combination of regular/compact width/height for devices
+*Can change compact/regular based on portrait orientation versus landscape orientation
+###General Layout Considerations
+*Ensure primary content is clear at its default size (avoid horizontal scrolling, zooming for images to see content)
+*Maintain overall consistent appearance throughout app - similar functions should be similar looking
+*Use visual weight and balance to convey importance: Large items catch the eye more and are easier to tap
+*Use alignment to ease scanning and to communicate organization and hierarchy: alignment makes an app look neat, helps focus while scrolling and easier to find information
+*If possible support both portrait and landscape orientations
+*Prepare app for text-size changes: might require adjusting layout to accommodate different sizes
+*Provide ample touch targets for interactive elements
+*Preview app on multiple devices: helps find layout issues
+*Apply readability margins when displaying text on larger devices
+###Adapting to Changes in Context
+*Maintain focus on current content during context changes: content is highest priority.  Makes people feel like they’ve lost control of the app when focus changes
+*Avoid gratuitous layout changes: maintain comparable experience in portrait/landscape
+*If it's essential that your app run in single orientation support both variants
+*Customize your app’s response to rotation according to context: shouldn’t switch orientations during gameplay
+*Make sure app works on ipad, not just iphone
+*Be mindful of aspect ratio differences when reusing existing artwork
+###Designing a full-screen experience
+*Extend visual elements to fill the screen
+*Avoid explicitly placing interactive controls at the very bottom of the screen and in corners: far corners of the screen are harder to reach
+*Inset essential content to prevent clipping: center content 
+*Inset full-width buttons: use rounded corners when full length at bottom of screen
+*Don’t mask or call special attention to key display features: don’t hide rounded corners, sensor housing or indicator for accessing home screen
+*Be mindful of status bar height
+*If your app currently hides the status bar, reconsider that decision for full-screen iphones
+*Allow auto-hiding of the indicator for accessing the home screen sparingly.  Should only be enabled for playing videos or photo slideshows
+
 
 ### Animation
 
