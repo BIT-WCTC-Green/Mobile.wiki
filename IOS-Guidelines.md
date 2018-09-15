@@ -83,7 +83,7 @@ Dynamic Type sizes
 * Prioritize content when responding to text-size changes (cases of visually impaired)
 * Use correct font variant in interface mockups
 
-###Video
+### Video
 * 
 
 -------------------------------------------------------------
