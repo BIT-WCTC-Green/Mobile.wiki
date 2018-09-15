@@ -61,7 +61,7 @@ A search bar allows people to search through a large collection of values by typ
 
 **Consider providing helpful shortcuts and other content below a search bar.** Use the area under a search bar to help people get to content faster. Safari, for example, shows your bookmarks as soon as you tap the search field. Select one to go right to it without entering any search terms. Stocks shows a list of results as you type into the search field. Tap one at any time without typing any more characters.
 
-###Scope Bars
+### Scope Bars
 A scope bar can be added to a search bar to let people refine the scope of a search.
 
 ![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ScopeBar_2x.png)
