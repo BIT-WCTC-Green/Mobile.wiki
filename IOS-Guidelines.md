@@ -1,10 +1,10 @@
-# iOS Human Interface Guidelines
+*# iOS Human Interface Guidelines
 -------------------------------------------------------------
 
 ## Visual Design
 
 ### Adaptivity and layout
-*Configuring to automatically change shape and size depending on the device
+* Configuring to automatically change shape and size depending on the device
 *Provide positive experience in any environment or format
 ### Auto Layout
 *Development tool for constructing adaptive interfaces
