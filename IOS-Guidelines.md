@@ -72,6 +72,20 @@
 ### Terminology
 
 ### Typography
+* San Francisco (SF) is system typeface in iOS. For legibility, clarity, and consistency
+* Emphasize important info: font weight, size and color to highlight
+* If possible use a single typeface: mixing typefaces and make app seem sloppy.  
+* Use built-in text styles whenever possible: these are visually distinct and keep legibility.  
+* Make sure custom fonts are legible: best to stick with system fonts, make sure its readable (Even at small sizes)
+* Implement accessibility features for custom fonts: 
+Dynamic Type sizes
+* San Francisco typeface legible in small and large sizes.  
+* Prioritize content when responding to text-size changes (cases of visually impaired)
+* Use correct font variant in interface mockups
+
+###Video
+* 
+
 -------------------------------------------------------------
 
 ## Icons and Images
