@@ -484,7 +484,7 @@ Consider temporarily hiding the navigation bar when displaying full-screen conte
 ### Navigation Bar Titles
 Consider showing the title of the current view in the navigation bar. In most cases, a title helps people understand what they’re looking at. However, if titling a navigation bar seems redundant, you can leave the title empty. For example, Notes doesn’t title the current note because the first line of content supplies all the context needed.
 
-https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Standard_2x.png
+![]https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Standard_2x.png
 Standard title
 
  
