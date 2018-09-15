@@ -473,3 +473,4 @@ Show the appropriate keyboard type. iOS provides several different keyboard type
 
 For related guidance, see [Custom Keyboards](https://developer.apple.com/design/human-interface-guidelines/ios/extensions/custom-keyboards/).
 
+# Bars
