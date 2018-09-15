@@ -89,8 +89,64 @@ The status bar appears along the upper edge of the screen and displays useful in
 * Use a navigation bar in your app, which automatically displays a status bar background and ensures that content doesn’t appear under the status bar.
 * Display a custom image, like a gradient or solid color, behind the status bar.
 * Place a blurred view behind the status bar.
+
 **Consider temporarily hiding the status bar when displaying full-screen media.** A status bar can be distracting when users are trying to focus on media. Temporarily hide these elements to provide a more immersive experience. The Photos app, for example, hides the status bar and other interface elements when the user browses full-screen photos.
 
 **Avoid permanently hiding the status bar.** Without a status bar, people must leave your app to check the time or see if they have a Wi-Fi connection. Let people redisplay a hidden status bar by using a simple, discoverable gesture. When browsing full-screen photos in the Photos app, a single tap shows the status bar again.
 
 **Use the status bar to denote network activity.** When your app uses the network, especially for lengthy operations, show the network activity status bar indicator so people know activity is occurring. See Network Activity Indicators.
+
+## Tab Bars
+* Appears at the bottom of an app screen
+* Provides the ability to quickly switch between different sections of an app
+* Translucent, may have a background tint, maintain the same height in all screen orientations, and are hidden when a keyboard is displayed.
+* May contain any number of tabs, but the number of visible tabs varies based on the device size and orientation.
+* If some tabs can’t be displayed due to limited horizontal space, the final visible tab becomes a More tab, which eveals the additional tabs in a list on a separate screen.
+
+**In general, use a tab bar to organize information at the app level**
+**Use a tab bar strictly for navigation.**
+* Should not be used to perform actions. If you need to provide controls that act on elements in the current view, use a toolbar instead.
+* Avoid having too many tabs.
+* Include essential tabs only, and use the minimum tabs necessary for your information hierarchy.
+* In general, use between three and five tabs on iPhone. A few more are acceptable on iPad.
+
+**Don’t remove or disable a tab when its function is unavailable.**
+* Ensure that all tabs are always enabled, and explain why a tab’s content is unavailable. For example, if there are no songs on an iOS device, the My Music tab in the Music app explains how to download songs.
+
+**Always switch contexts in the attached view.**
+* Selecting a tab should always affect the view that’s directly attached to the tab bar, not another view elsewhere on screen.
+* Selecting a tab in a popover shouldn’t cause the view behind the popup to change.
+
+**Make sure tab bar icons are visually consistent and balanced.**
+
+**Use badging to communicate unobtrusively.** You can display a badge—a red oval containing white text and either a number or an exclamation point—on a tab to indicate that new information is associated with that view or mode.
+
+**TAB BAR VS TOOLBAR**
+* A tab bar lets the user switch quickly between different sections of an app, such as the Alarm, Stopwatch, and Timer tabs in the Clock app.
+* A toolbar contains buttons for performing actions related to the current context, like creating an item, deleting an item, adding an annotation, or taking a photo.
+* Tab bars and toolbars never appear together in the same view.
+
+## Toolbars
+* Appears at the bottom of an app screen and contains buttons for performing actions relevant to the current view or content within it.
+* Translucent, may have a background tint, and often hide when people are unlikely to need them.
+* Hidden when a keyboard is onscreen.
+
+**Provides relevant toolbar buttons.**
+* Should contain frequently used commands that make sense in the current context.
+
+**Consider whether icons or text-titled buttons are right for your app.**
+
+* Icons work well when you need more than three toolbar buttons.
+* When you have three buttons or fewer, text can sometimes be clearer.
+
+**Avoid using a segmented control in a toolbar.**
+
+* Segmented controls let people switch contexts, whereas a toolbar is specific to the current screen.
+
+* If you need to provide a way to switch contexts, consider using a tab bar instead.
+
+**Give text-titled buttons enough room.**
+
+If your toolbar includes multiple buttons, the text of those buttons may appear to run together, making the buttons
+
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ToolBar_Bottom_2x.png)
