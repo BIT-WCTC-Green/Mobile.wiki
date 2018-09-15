@@ -60,6 +60,12 @@
 
 
 ### Branding
+* Provide enough branding to give context, but not a distracting amount
+* Incorporate refined, unobtrusive branding: people use app for entertainment, information, a task.  Subtly incorporate brand
+* Don’t let branding get in way of app design: make it feel like an iOS app.  Intuitive, easy to navigate
+* Defer to content over branding:  real estate is short on an app so make way for viewing content.  Try a custom color scheme instead of your brand logo fixed on the screen
+* Resist the temptation to display your logo throughout your app: only do so if it is necessary for context (in navigation bars)
+* Adhere to apple’s trademark guidelines.  Apple trademarks should not appear in app name or imagery
 
 ### Color
 
