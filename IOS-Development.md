@@ -40,29 +40,31 @@ A search bar allows people to search through a large collection of values by typ
 
 **Enable the Cancel button when appropriate.** Most dedicated search bars include a Cancel button that immediately terminates the search.
 
-**Clear button**
+**Clear button Preview**
 
 ![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Clear_2x.png)
  
-**Cancel button**
+**Cancel button Preview**
 
 ![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Cancel_2x.png)
 
 **If necessary, provide hints and context in a search bar.** A search bar's field can contain placeholder text—like “Search Clothing, Shoes and Accessories” or simply “Search”—as a reminder of the context being searched. A succinct, one-line prompt with appropriate punctuation can also appear directly above a search bar to provide guidance. Stocks uses a prompt to let people know they can enter a company name or stock symbol.
 
  
-Placeholder text
+**Placeholder text**
 
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Placeholder_2x.png)
  
-Introductory text
+**Introductory text**
+
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sentenceSearch_bar_2x.png)
 
 **Consider providing helpful shortcuts and other content below a search bar.** Use the area under a search bar to help people get to content faster. Safari, for example, shows your bookmarks as soon as you tap the search field. Select one to go right to it without entering any search terms. Stocks shows a list of results as you type into the search field. Tap one at any time without typing any more characters.
 
-For developer guidance, see UISearchController and UISearchBar.
-
-Scope Bars
+###Scope Bars
 A scope bar can be added to a search bar to let people refine the scope of a search.
 
- 
-Favor improving search results over including a scope bar. A scope bar can be useful when there are clearly defined categories in which to search. However, it’s best to improve search results so scoping isn’t necessary.
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ScopeBar_2x.png)
+
+**Favor improving search results over including a scope bar.** A scope bar can be useful when there are clearly defined categories in which to search. However, it’s best to improve search results so scoping isn’t necessary.
  
