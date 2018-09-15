@@ -52,6 +52,12 @@
 
 
 ### Animation
+* Used to convey status, provide feedback, enhance sense of direct manipulation and help visualize the results of their actions
+* Use animation and motion judiciuosly: have purpose when using motion.  Can be distracting otherwise.  Requires more testing to see if they work well
+* Strive for realism and credibility: should make sense and not defy physical laws.  (slide up to view, slide down to close, slidings should match)
+* Use consistent animation: strie for fluid changes and physics based scrolling.  
+* Make animations optional: Accessibility preferences should minimize or eliminate application animations
+
 
 ### Branding
 
