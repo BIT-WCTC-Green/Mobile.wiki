@@ -84,7 +84,12 @@ Dynamic Type sizes
 * Use correct font variant in interface mockups
 
 ### Video
-* 
+* Two viewing modes: full-screen(aspect fill) and fit-to-screen(aspect).  The system selects mode based on video’s aspect ratio
+* Full screen aspect-fill viewing mode: video scales to fill display (some edge cropping may occur) This is the default viewing mode for wide video (2:1 through 2.40:1). 
+* Fit-to-Screen(aspect) viewing mode: Entire video is visible on screen.  Letterboxing or pillarboxing will occur.  This is the default viewing mode for standard video (4:3, 16:9, and anything up to 2:1) and ultra-wide video (anything above 2.40:1).
+* Make sure custom video players behave as expected: Filling display could lead to too much cropping and if it does you should fit to screen instead.  People should be allowed to switch viewing modes
+* Allow display video content at its original aspect ratio:  when used with embedded letterbox iOS is unable to correctly scale video.  Padding embedded can cause videos to appear smaller
+
 
 -------------------------------------------------------------
 
