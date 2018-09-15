@@ -485,11 +485,11 @@ A navigation bar appears at the top of an app screen, below the status bar, and 
 
 **Standard Title Preview**
 
-![Standard Title](https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Standard_2x.png)
+![Standard Title](https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Standard.png)
 
 **Large Title Preview**
 
-![Large Title](https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Large_2x.png)
+![Large Title](https://developer.apple.com/design/human-interface-guidelines/ios/images/NavigationBar_Large.png)
 
 **Use a large title when you need to provide extra emphasis on context.** In some apps, the big, bold text of a large title can help orient people as they browse and search. In a tabbed layout, for example, large titles can help clarify the active tab and inform the user when they've scrolled to the top. Phone uses this approach, while Music uses large titles to differentiate content areas like albums, artists, playlists, and radio. A large title transitions to a standard title as the user begins scrolling content. Large titles don't make sense in all apps and should never compete with content. Although the Clock app has a tabbed layout, large titles are unnecessary because each tab has a distinct, recognizable layout.
 
@@ -507,7 +507,7 @@ A navigation bar appears at the top of an app screen, below the status bar, and 
 ## Search Bars
 A search bar allows people to search through a large collection of values by typing text into a field. A search bar can be displayed alone, or in a navigation bar or content view. When displayed in a navigation bar, a search bar can be pinned to the navigation bar so it's always accessible, or it can be collapsed until the user swipes down to reveal it.
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/SearchBar_Prominent_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/SearchBar_Prominent.png)
 
 **Use a search bar instead of a text field to implement search.** A text field doesn’t have the standard search bar appearance that people expect.
 
@@ -517,29 +517,29 @@ A search bar allows people to search through a large collection of values by typ
 
 **Clear button Preview**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Clear_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Clear.png)
  
 **Cancel button Preview**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Cancel_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Cancel.png)
 
 **If necessary, provide hints and context in a search bar.** A search bar's field can contain placeholder text—like “Search Clothing, Shoes and Accessories” or simply “Search”—as a reminder of the context being searched. A succinct, one-line prompt with appropriate punctuation can also appear directly above a search bar to provide guidance. Stocks uses a prompt to let people know they can enter a company name or stock symbol.
 
  
 **Placeholder text**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Placeholder_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/search_Placeholder.png)
  
 **Introductory text**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sentenceSearch_bar_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/sentenceSearch_bar.png)
 
 **Consider providing helpful shortcuts and other content below a search bar.** Use the area under a search bar to help people get to content faster. Safari, for example, shows your bookmarks as soon as you tap the search field. Select one to go right to it without entering any search terms. Stocks shows a list of results as you type into the search field. Tap one at any time without typing any more characters.
 
 ### Scope Bars
 A scope bar can be added to a search bar to let people refine the scope of a search.
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ScopeBar_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ScopeBar.png)
 
 **Favor improving search results over including a scope bar.** A scope bar can be useful when there are clearly defined categories in which to search. However, it’s best to improve search results so scoping isn’t necessary.
 
@@ -551,11 +551,11 @@ The status bar appears along the upper edge of the screen and displays useful in
  
 **Light status bar**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/StatusBar_Light_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/StatusBar_Light.png)
  
 **Dark status bar**
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/StatusBar_Dark_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/StatusBar_Dark.png)
 
 **Coordinate the status bar style with your app design.** The visual style of the status bar’s text and indicators is either light or dark, and can be set globally for your app or individually for different screens. A dark status bar works well above light-colored content and a light status bar works well above dark-colored content.
 
@@ -624,4 +624,4 @@ The status bar appears along the upper edge of the screen and displays useful in
 
 If your toolbar includes multiple buttons, the text of those buttons may appear to run together, making the buttons
 
-![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ToolBar_Bottom_2x.png)
+![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ToolBar_Bottom.png)
