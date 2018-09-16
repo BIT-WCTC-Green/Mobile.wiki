@@ -53,3 +53,15 @@ When a user interacts with your app, they are interacting with the view layer. T
 * * **Network Code**. The shape should be something like this. Ideally, you’d only use a single class for network communication across your entire app.
 * * **Persistence Code**. You would implement this with Core Data or simply by saving an NSData blob directly to disk.
 * * **Parsing Code**. Any objects that parse network responses and the like should be included in the Model layer as well.
+
+## Android Activities
+The Activity class defines the following call backs i.e. events. You don't need to implement all the callbacks methods. However, it's important that you understand each one and implement those that ensure your app behaves the way users expect.
+
+**Android Activities**
+* **`onCreate()`** - This is the first callback and called when the activity is first created.
+* **`onStart()`** - This callback is called when the activity becomes visible to the user.
+* **`onResume()`** -  This is called when the user starts interacting with the application.
+* **`onPause()`** -  The paused activity does not receive user input and cannot execute any code and called when the current activity is being paused and the previous activity is being resumed.
+* **`onStop()`** -  This callback is called when the activity is no longer visible.
+* **`onDestroy()`** -  This callback is called before the activity is destroyed by the system.
+* **`onRestart()`** - This callback is called when the activity restarts after stopping it.
