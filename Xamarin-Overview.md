@@ -1,1 +1,55 @@
-TBD
+# What is Xamarin?
+A Microsoft-owned San Francisco-based software company founded in 2011 by the engineers that created Mono, a cross-platform implementations of the Common Language Infrastructure (CLI) and Common Language Specifications (Microsoft .NET).
+
+## Visual Studio Tools for Xamarin
+Deliver native Android, iOS, and Windows apps with a single shared .NET code base.
+
+## Target all platforms
+* Single shared codebase for Android, iOS, and Windows
+* Share code everywhere. Use the same language, APIs and data structures for 75+% of app code across all mobile development platforms.
+
+## Develop on PC or Mac
+* World-class IDEs on your preferred OS
+* Use Visual Studio, a fully-featured and extensible IDE on Windows. Or, use Visual Studio for Mac, a rich IDE for macOS. Both offer UI designers, efficient code editing, debugging and publishing tools, and more.
+
+* **Complete Binding for the underlying SDKs** – Xamarin contains bindings for nearly the entire underlying platform SDKs in both iOS and Android.
+* * Objective-C, Java, C, and C++ Interop – Xamarin provides facilities for directly invoking Objective-C, Java, C, and C++ libraries, giving you the power to use a wide array of 3rd party code that has already been created. 
+* **Modern Language Constructs** – Xamarin applications are written in C#, a modern language that includes significant improvements over Objective-C and Java such as Dynamic Language Features , Functional Constructs such as Lambdas , LINQ , Parallel Programming features, sophisticated Generics , and more.
+* **Base Class Library (BCL)** – Xamarin applications use the .NET BCL, a massive collection of classes that have comprehensive and streamlined features such as powerful XML, Database, Serialization, IO, String, and Networking support, just to name a few.
+* **Integrated Development Environment (IDE)** – Xamarin uses Visual Studio for Mac on Mac OS X and Visual Studio on Windows.  
+* **Mobile Cross Platform Support** – Xamarin offers sophisticated cross-platform support for the three major mobile platforms of iOS, Android, and Windows Phone.
+
+## How Does Xamarin Work?
+* Xamarin offers two commercial products: Xamarin.iOS and Xamarin.Android. They’re both built on top of Mono, an open-source version of the .NET Framework based on the published .NET ECMA standards. Mono has been around almost as long as the .NET framework itself, and runs on nearly every imaginable platform including Linux, Unix, FreeBSD, and Mac OS X.
+* On iOS, Xamarin’s Ahead-of-Time ( AOT) Compiler compiles Xamarin.iOS applications directly to native ARM assembly code. On Android, Xamarin’s compiler compiles down to Intermediate Language ( IL), which is then Just-in-Time ( JIT) compiled to native assembly when the application launches.
+* In both cases, Xamarin applications utilize a runtime that automatically handles things such as memory allocation, garbage collection, underlying platform interop, etc.
+
+## Apple’s MVC Pattern
+The Model-View-Controller (MVC) design pattern assigns objects in an application one of three roles: model, view, or controller. The pattern defines not only the roles objects play in the application, it defines the way objects communicate with each other. 
+
+* The Model is where your data resides. Things like persistence, model objects, parsers and networking code normally live there.
+* The View layer is the face of your app. Its classes are typically reusable, since there aren’t any domain-specific logic in them. For example, a UILabel is a view that presents text on the screen, and it’s easily reusable.
+* The Controller mediates between the view and the model, typically via the delegation pattern. In the ideal scenario, the controller entity won’t know the concrete view it’s dealing with. Instead, it will communicate with an abstraction via a protocol. A classic example is the way a UITableView communicates with its data source via the UITableViewDataSource protocol.
+
+### The View Layer
+When a user interacts with your app, they are interacting with the view layer. The view is considered the “dumb” part of your app, since it shouldn’t contain any business logic. In code terms, you’ll normally see:
+* UIView subclasses. These range from a basic UIView to complex custom UI controls.
+* A UIViewController (arguably). Since a UIViewController is strongly coupled with its own root UIView and its different cycles (loadView, viewDidLoad), I personally consider it to be part of this layer, but not everyone agrees.
+* Animations and UIViewController transitions.
+* Classes that are part of UIKit/AppKit, Core Animation and Core Graphics.
+
+### The Controller Layer
+* The controller layer is the least reusable part of your app, because it involves your domain-specific rules. It should be no surprise that what makes sense in your app probably wouldn’t make sense in someone else’s.
+* Usually, you’ll see classes from this layer deciding things like:
+* * What should be accessed first: the persistence or the network?
+* * How often should you refresh the app?
+* * What should the next screen be and in what circumstances?
+* * If the app goes to the background, what should be cleaned?
+
+### The Model Layer
+* The model layer is not as self-explanatory as it may seem.
+* As you would expect, it will have your model objects, potentially covering most of the layer surface.
+* I find the following components to also be part of the model layer:
+* * **Network Code**. The shape should be something like this. Ideally, you’d only use a single class for network communication across your entire app.
+* * **Persistence Code**. You would implement this with Core Data or simply by saving an NSData blob directly to disk.
+* * **Parsing Code**. Any objects that parse network responses and the like should be included in the Model layer as well.
