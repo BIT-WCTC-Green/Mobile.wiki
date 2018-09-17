@@ -95,15 +95,163 @@ Dynamic Type sizes
 
 ## Icons and Images
 
+
 ### Image size and resolution
+High resolution (assuming 1920x1080) artwork must be supplied with the app so that it supports all devices
+De-interlaced PNG files, JPEG for photos, PDFs for glyphs
+Use the 8-bit color palette for PNG graphics that don’t require full 24-bit color.
+Optimize JPEG files to find a balance between size and quality
+Provide alternative text labels for images and icons for VoiceOver
+
 
 ### App Icon
+Embrace simplicity and use a single object that captures app use
+Single, centered focus point
+No transparency, and keep background simple
+Icons are square
+No replicas
+No words unless part of logo
+No photos, screenshots or interface elements
+
 
 ### Custom Icons
+When creating icons, make them recognizable and simple. Some tips to follow include designing icons as glyphs and prepare them with a scale factor of @2x and save them as PDFs. Also make sure the icons are consistent, legible, contain no text, and an provide alternative text label.
+Icon sizes should conform to the chart below.
+Target sizes
+Maximum sizes
+72px × 72px (24pt × 24pt @3x)
+84px × 84px (28pt × 28pt @3x)
+48px × 48px (24pt × 24pt @2x)
+56px × 56px (28pt × 28pt @2x)
+Tab Bar Icon Size
+In portrait orientation, tab bar icons appear above tab titles. In landscape orientation, the icons and titles appear side-by-side. Depending on the device and orientation, the system displays either a regular or compact tab bar. Your app should include custom tab bar icons for both sizes.
+Attribute
+Regular tab bars
+Compact tab bars
+Target width and height (circular glyphs)
+75px × 75px (25pt × 25pt @3x)
+54px × 54px (18pt × 18pt @3x)
+
+
+50px × 50px (25pt × 25pt @2x)
+36px × 36px (18pt × 18pt @2x)
+Target width and height (square glyphs)
+69px × 69px (23pt × 23pt @3x)
+51px × 51px (17pt × 17pt @3x)
+
+
+46px × 46px (23pt × 23pt @2x)
+34px × 34px (17pt × 17pt @2x)
+Target width (wide glyphs)
+93px (31pt @3x)
+69px (23pt @3x)
+
+
+62px (31pt @2x)
+46px (23pt @2x)
+Target height (tall glyphs)
+84px (28pt @3x)
+60px (20pt @3x)
+
+
+56px (28pt @2x)
+40px (20pt @2x)
+
 
 ### Launch Screen
+A launch screen appears instantly when your app starts up. The launch screen is quickly replaced with the first screen of your app, giving the impression that your app is fast and responsive. The launch screen isn’t an opportunity for artistic expression. It’s solely intended to enhance the perception of your app as quick to launch and immediately ready for use. Every app must supply a launch screen.
+When creating a launch screen, design one that’s nearly identical to the first screen of your application. Some other things to be aware of are avoid including text on your launch screen, don’t bring too much attention to the launch screen, and don’t advertise.
+ 
+ 
+ 
+ 
+Launch Screen Sizes:
+Device
+Portrait size
+Landscape size
+12.9" iPad Pro
+2048px × 2732px
+2732px × 2048px
+10.5" iPad Pro
+1668px × 2224px
+2224px × 1668px
+9.7" iPad
+1536px × 2048px
+2048px × 1536px
+7.9" iPad mini 4
+1536px × 2048px
+2048px × 1536px
+iPhone XS Max
+1242px × 2688px
+2688px × 1242px
+iPhone XS
+1125px × 2436px
+2436px × 1125px
+iPhone XR
+828px × 1792px
+1792px × 828px
+iPhone X
+1125px × 2436px
+2436px × 1125px
+iPhone 8 Plus
+1242px × 2208px
+2208px × 1242px
+iPhone 8
+750px × 1334px
+1334px × 750px
+iPhone 7 Plus
+1242px × 2208px
+2208px × 1242px
+iPhone 7
+750px × 1334px
+1334px × 750px
+iPhone 6s Plus
+1242px × 2208px
+2208px × 1242px
+iPhone 6s
+750px × 1334px
+1334px × 750px
+iPhone SE
+640px × 1136px
+1136px × 640px
+
+
 
 ### System Icons
+Use all system icons appropriately and effectively. Provide alternative text for icons to help people with visual impairments to better navigate. In the case where you can’t find an appropriate icon for your needs, create one rather then mis-use an existing icon. Text can also be used in place of icons when there is no effective icons to represent action. Example below: Cancel.
+
+There are 3 category of icons for iOS:
+•	Navigation Bar and Toolbar Icons
+•	Tab Bar Icons
+•	Home Screen Quick Action Icons
+
+
+
+Navigation Bar & Toolbar Icons 
+
+
+
+
+
+
+
+
+
+
+
+
+Tab Bar Icons
+
+
+
+
+
+
+
+
+Home Screen Quick Action Icons
+
+
 -------------------------------------------------------------
 
 ## Bars
