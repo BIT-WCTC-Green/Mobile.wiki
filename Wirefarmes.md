@@ -31,3 +31,22 @@ A text field is a single-line, fixed-height field, often with rounded corners, t
 
 ## Keyboards
 Show the appropriate keyboard type. iOS provides several different keyboard types, each designed to facilitate a different type of input. To streamline data entry, the keyboard displayed when editing a text field should be appropriate for the type of content in the field. If your app asks for an email address, for example, it should display the email address keyboard. For a complete list of available keyboard types, see the UIKeyboardType constant of UITextInputTraits.
+
+Wireframe blue print of the app.
+
+The process is to be complete and precise. Start with pencil and pencil and draw the app to think through the flow.  Sticky notes can be used to make each screen.
+
+Design what the main thing your app will do.  Think about your user and what they need.  Find the user delight.
+
+Wireframe helps track the steps which you want to be easy an logical. Paths need to be short. 
+
+What, why and how of wireframing? 
+
+User flow -simple 
+Low fidelity wire frame- brain dump how app will work
+Mid fidelity wire frame-hierachy and content
+High fidelity- as close as possible to app, add copy and icons.  
+
+Why?  Helps spot potential issues.  Easier to change a wireframe than a mock up.
+
+How? Look for a template that looks like you want.  Copy the screens over to start the mock up.
