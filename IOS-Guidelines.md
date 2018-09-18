@@ -70,6 +70,14 @@
 ### Color
 
 ### Terminology
+* Use familiar, understandable words and phrases. Avoid acronyms and technical jargon. 
+* Keep interface text clear and concise. Keep it short and simple so the user doesn't have to read too much.
+* Identify interactive elements appropriately. Use action verbs such as connect, send, and add.
+* Avoid language that might sound patronizing. Avoid we, our, me, and my.
+* Strive for an informal, friendly tone. Use you and your to address the user directly.
+* Be careful when using humor. Remember that humor in one culture doesn't necessarily translate well to other cultures.
+* Use relevant and consistent language and imagery. You tap, flick, swipe, pinch, and drag content on the touchscreen. You press physical buttons and content that responds to 3D Touch. You rotate and shake the device.
+* Refer to dates accurately. Generally, dates should reflect the time zone of the person viewing the event. An exception to this would be for flight tracking.
 
 ### Typography
 * San Francisco (SF) is system typeface in iOS. For legibility, clarity, and consistency
