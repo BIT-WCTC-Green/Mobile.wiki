@@ -88,4 +88,4 @@ A window will popup with a QR code. On your phone go into the Xamarin Live Playe
 In Visual Studio close the window with the QR code on it. Click the drop down box next to the green arrow to run the program. Select your mobile device as the device you wish to test your app on.
 
 ### Step 5:
-Run the program, and your device will simulate the app you created on your mobile device.
+In visual studio click the green arrow (or F5) to run the program. Your mobile device will now simulate the app you created on your Windows PC or Mac.
