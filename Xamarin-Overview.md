@@ -65,3 +65,27 @@ The Activity class defines the following call backs i.e. events. You don't need 
 * **`onStop()`** -  This callback is called when the activity is no longer visible.
 * **`onDestroy()`** -  This callback is called before the activity is destroyed by the system.
 * **`onRestart()`** - This callback is called when the activity restarts after stopping it.
+
+
+# Visual Studio Xamarin Live Player
+Xamarin Live Player is a new tool addition to visual studio that allows windows users to test their app on their phone device. To use this feature you must first have:
+* 2017 Visual Studio
+* Xamarin addon package
+* A Windows PC or Mac
+* An iPhone or Android
+
+### Step 1:
+On your phone download the Xamarin Live Player app
+
+### Step 2:
+In Visual Studio go to Tools > Options > Xamarin > Other > and select the checkbox to enable Xamarin Live Player
+
+### Step 3:
+In Visual Studio go to Tools > Xamarin Live Player > Manage Devices...
+A window will popup with a QR code. On your phone go into the Xamarin Live Player app and scan the QR code. It should say that your device is connected to Visual Studio.
+
+### Step 4:
+In Visual Studio close the window with the QR code on it. Click the drop down box next to the green arrow to run the program. Select your mobile device as the device you wish to test your app on.
+
+### Step 5:
+Run the program, and your device will simulate the app you created on your mobile device.
