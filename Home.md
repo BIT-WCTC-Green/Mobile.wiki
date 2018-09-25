@@ -19,3 +19,7 @@ Explore the entire life cycle of creating and distributing a mobile app, from UI
 ## Linked Critical Life Skill(s): 
 Citizenship Skills: Demonstrate local and global awareness, social responsibility, and effective engagement with diverse populations.
 
+Visual studios will have project tested for universal application which includes I phone iPad apps apple watch apps and apple to. Xmarian.ios has been a C#. controller to the model and from the controller to the view is one way so the notification that will happen for the model to interact with the controller controllers in views will always be present as will the model which is sharable We do all the code in c# and we get a native android android id tells that you want it to generate a new id. Care of assigning a unique integer value to it the integer value is what really gets assigned to the view id    
+
+
+
