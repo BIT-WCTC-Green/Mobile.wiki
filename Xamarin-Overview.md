@@ -89,3 +89,7 @@ In Visual Studio close the window with the QR code on it. Click the drop down bo
 
 ### Step 5:
 In visual studio click the green arrow (or F5) to run the program. Your mobile device will now simulate the app you created on your Windows PC or Mac.
+
+# SDK Setup
+I found setting up the SDK as a not very intuitive process.  Here is a step by step link on how to install for visual studio on windows:
+https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-sdk?tabs=vswin
