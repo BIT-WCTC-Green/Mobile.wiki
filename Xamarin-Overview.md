@@ -93,3 +93,8 @@ In visual studio click the green arrow (or F5) to run the program. Your mobile d
 # SDK Setup
 I found setting up the SDK as a not very intuitive process.  Here is a step by step link on how to install for visual studio on windows:
 https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-sdk?tabs=vswin
+
+#Other Resources
+MOSH Video About Xamarin - https://www.youtube.com/watch?v=93ZU6j59wL4
+Xamarin's YouTube Channel - https://www.youtube.com/channel/UCe-f02uZgEXdHmHpC3loAQg
+
