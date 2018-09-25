@@ -98,3 +98,26 @@ https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/androi
 MOSH Video About Xamarin - https://www.youtube.com/watch?v=93ZU6j59wL4
 Xamarin's YouTube Channel - https://www.youtube.com/channel/UCe-f02uZgEXdHmHpC3loAQg
 
+## Inside the Project to see each Folder and its purpose:
+
+* **Properties** – Contains the AndroidManifest.xml file that describes all of the requirements for the Xamarin.Android application, including name, version number, and permissions. The Properties folder also houses AssemblyInfo.cs, a .NET assembly metadata file. It is a good practice to fill this file with some basic information about your application.
+
+* **References** – Contains the assemblies required to build and run the application. If you expand the References directory, you'll see references to .NET assemblies such as System, System.Core, and System.Xml, as well as a reference to Xamarin's Mono.Android assembly.
+
+* **Assets** – Contains the files the application needs to run including fonts, local data files, and text files. Files included here are accessible through the generated Assets class. 
+
+* **Resources** – Contains application resources such as strings, images, and layouts. You can access these resources in code through the generated Resource class. The Android Resources guide provides more details about the Resources directory. The application template also includes a concise guide to Resources in the AboutResources.txt file.
+
+
+## Resources
+The Resources directory contains four folders named drawable, layout, mipmap and values, as well as a file named Resource.designer.cs.
+
+* **drawable** – The drawable directories house drawable resources such as images and bitmaps.
+
+* **mipmap** – The mipmap directory holds drawable files for different launcher icon densities. In the default template, the drawable directory houses the application icon file, Icon.png.
+
+* **layout** – The layout directory contains Android designer files (.axml) that define the user interface for each screen or Activity. The template creates a default layout called Main.axml.
+
+* **values** – This directory houses XML files that store simple values such as strings, integers, and colors. The template creates a file to store string values called Strings.xml.
+
+* **Resource.designer.cs** – Also known as the Resource class, this file is a partial class that holds the unique IDs assigned to each resource. It is automatically created by the Xamarin.Android tools and is regenerated as necessary. This file should not be manually edited, as Xamarin.Android will overwrite any manual changes made to it.
