@@ -8,6 +8,10 @@ Deliver native Android, iOS, and Windows apps with a single shared .NET code bas
 * Single shared codebase for Android, iOS, and Windows
 * Share code everywhere. Use the same language, APIs and data structures for 75+% of app code across all mobile development platforms.
 
+## Xamarin offers 100% API Coverage
+* **Xamarin.IOS -** MapKit, UIKit, iBeacon, CoreGraphics, CoreMotion, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
+* **Xamarin.Android -** Text-to-Speech, Toolbar, Printing Framework, RenderScript, NFC, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
+
 ## Develop on PC or Mac
 * World-class IDEs on your preferred OS
 * Use Visual Studio, a fully-featured and extensible IDE on Windows. Or, use Visual Studio for Mac, a rich IDE for macOS. Both offer UI designers, efficient code editing, debugging and publishing tools, and more.
