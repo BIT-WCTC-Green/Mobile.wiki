@@ -50,3 +50,12 @@ High fidelity- as close as possible to app, add copy and icons.
 Why?  Helps spot potential issues.  Easier to change a wireframe than a mock up.
 
 How? Look for a template that looks like you want.  Copy the screens over to start the mock up.
+
+## Pre-App Development
+There is a bunch of good reasons to start off an app with a wireframe. You may decide that certain functionality should go elsewhere, and before coding it, you can see a visual representation on where it should go. This helps create a streamlined process and a visual model that helps the developers know what the finished product should look similar to. You should also take note of the reasons you are building and what functionality should be expected such as:
+- Who are your users?
+- Where are they when using your app?
+- What are they doing?
+- What are they thinking?
+- What are their pressures?
+- What are their pleasures?
