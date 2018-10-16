@@ -112,7 +112,6 @@ Xamarin's YouTube Channel - https://www.youtube.com/channel/UCe-f02uZgEXdHmHpC3l
 
 * **Resources** – Contains application resources such as strings, images, and layouts. You can access these resources in code through the generated Resource class. The Android Resources guide provides more details about the Resources directory. The application template also includes a concise guide to Resources in the AboutResources.txt file.
 
-
 ## Resources
 The Resources directory contains four folders named drawable, layout, mipmap and values, as well as a file named Resource.designer.cs.
 
