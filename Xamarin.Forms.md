@@ -34,8 +34,7 @@ namespace Phoneword_iOS
 ```
 Once the application has defined its Window, it can begin loading the user interface.
 
-##iOS Packages
-Packages - The packages directory contains ready-made NuGet packages.
+## iOS Packages Packages - The packages directory contains ready-made NuGet packages.
 
 NuGet Packages are: nuget.org. NuGet is a free and open-source package manager designed for the Microsoft development platform (formerly known as NuPack). Since its introduction in 2010, NuGet has evolved into a larger ecosystem of tools and services. NuGet is distributed as a Visual Studio extension.
 
@@ -43,6 +42,4 @@ Put simply, a NuGet package is a single ZIP file with the .nupkg extension that 
 
 Because NuGet supports private hosts alongside the public nuget.org host, you can use NuGet packages to share code that's exclusive to an organization or a work group. You can also use NuGet packages as a convenient way to factor your own code for use in nothing but your own projects. In short, a NuGet package is a shareable unit of code, but does not require nor imply any particular means of sharing.
 
-NuGet provides the central nuget.org repository with support for private hosting.
-NuGet provides the tools developers need for creating, publishing, and consuming packages.
-Most importantly, NuGet maintains a reference list of packages used in a project and the ability to restore and update those packages from that list.
+NuGet provides the central nuget.org repository with support for private hosting. NuGet provides the tools developers need for creating, publishing, and consuming packages. Most importantly, NuGet maintains a reference list of packages used in a project and the ability to restore and update those packages from that list.
