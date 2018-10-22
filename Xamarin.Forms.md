@@ -34,7 +34,7 @@ namespace Phoneword_iOS
 ```
 Once the application has defined its Window, it can begin loading the user interface.
 
-## iOS Packages Packages 
+## iOS Packages 
 * The packages directory contains ready-made NuGet packages.
 
 * NuGet Packages are: nuget.org. NuGet is a free and open-source package manager designed for the Microsoft development platform (formerly known as NuPack). Since its introduction in 2010, NuGet has evolved into a larger ecosystem of tools and services. NuGet is distributed as a Visual Studio extension.
