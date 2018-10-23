@@ -45,3 +45,35 @@ Once the application has defined its Window, it can begin loading the user inter
 * Because NuGet supports private hosts alongside the public nuget.org host, you can use NuGet packages to share code that's exclusive to an organization or a work group. You can also use NuGet packages as a convenient way to factor your own code for use in nothing but your own projects. In short, a NuGet package is a shareable unit of code, but does not require nor imply any particular means of sharing.
 
 * NuGet provides the central nuget.org repository with support for private hosting. NuGet provides the tools developers need for creating, publishing, and consuming packages. Most importantly, NuGet maintains a reference list of packages used in a project and the ability to restore and update those packages from that list.
+
+Why use XAML?
+
+XAML stands for eXtensible Application Markup Language (XAML), and it is a language created by Microsoft specifically to create user interface definitions. In this video, we'll discuss the benefits of XAML and compare Xamarin.Forms XAML to other Microsoft platforms.
+
+Xamarin.Forms XAML vs. MS XAML
+
+Xamarin.Forms XAML is based on the Microsoft 2009 XAML specification; however, this only defines the syntax of the language. Just like WPF, Silverlight, UWP, and Windows Workflow - all of which use XAML, the things you declare in the XAML will change. This means that the layout panels and controls are unique to Xamarin.Forms. This video gives a brief history of XAML and then summarizes some differences between the UWP and Xamarin.Forms implementations.
+
+What is the XAML Standard?
+
+In May 2017, Microsoft announced the XAML Standard initiative. This is a standards-based effort to unify the XAML dialects across all the XAML-based technologies including UWP and Xamarin.Forms.
+
+XAML Standard is a specification that defines a common vocabulary which all the platforms will use. This includes a standard set of controls and XAML features which you will be able to leverage across all of the platforms which support the standard. This will allow you to write a XAML version of a UI page and have it be shared across UWP and Xamarin.Forms. For example, you could define a Settings.xaml page, where you have some text, toggle switches and some buttons. You'd only need to design and create one XAML file to describe this UI and it could be used everywhere.
+
+It's important to understand that this is just a specification which the frameworks will conform to; you can continue to use the same UI controls you have always used in both frameworks even after the standard is implemented.
+
+The XAML Standard v1 draft spec is being defined as open source and is expected to be finalized by the end of 2017. Until it is completed and implemented by each platform, you will need to use the specific controls defined by Xamarin.Forms.
+
+Markup extensions
+
+Much of your XAML definition will be known at compile time; we often know where elements should be positioned and what colors and fonts will be used, and we either set literal values onto the properties, or we let the platform make those decisions for us. However, sometimes we want to set a property value to something that cannot be determined at compile time; a value that can only be known when the program is running. In these cases, we need to use an object that can provide a value to XAML at runtime. Microsoft has defined the Markup Extension for that purpose.
+
+Platform-specific values in XAML
+
+You will often need to fine-tune your UI for each platform. The Device.OS property lets you select a unique value for each platform. The OnPlatform class is part of the Xamarin.Forms infrastructure. It lets you specify values to be used on iOS, Android, and Windows; it then automatically selects the correct value at runtime based on the executing platform.
+
+Reusing XAML views
+
+If you ever find yourself copying-pasting XAML, you might want to consider packaging your XAML and the associated code-behind into a unit that you can reuse on other pages or other applications.
+
+Here we will look at a built-in control, the ContentView to achieve this. A ContentView is a reusable XAML block, which can then be included on one or more screens. It is similar to a UserControl in the Windows world, or a Fragment in Android. ContentView works very much like ContentPage – it consists of a XAML markup file which describes the UI fragment you are building, and an associated code behind file where you can interact with that UI. The difference is this isn't a complete page – it's just a part of the page. You can include custom properties and events in the ContentView to allow the consumer of the view to customize the information or receive updates in the form of events.
