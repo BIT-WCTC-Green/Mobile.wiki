@@ -179,3 +179,26 @@ What will happen here? When the Activity stops existing, since it is hold throug
 SoftReference: think of a SoftReference as a stronger WeakReference. Whereas a WeakReference will be collected immediately, a SoftReference will beg to the GC to stay in memory unless there is no other option. The Garbage Collector algorithms are really thrilling and something you can dive in for hours and hours without getting tired. But basically, they say “I will always reclaim the WeakReference. If the object is a SoftReference, I will decide what to do based on the ecosystem conditions”. This makes a SoftReference very useful for the implementation of a cache: as long as the memory is plenty, we do not have to worry of manually removing objects. If you want to see an example in action, you can check this example of a cache implemented with SoftReference.
 
 PhantomReference: Ah, PhantomReferences! I think I can count on the fingers of one hand how often I saw them used in a production environment. An Object that has only being referenced through a PhantomReference them can be collected whenever the Garbage Collector wants. No further explanations, no “call me back”. This makes it hard to characterise. Why would we like to use such a thing? Are the other ones not problematic enough? Why did I choose to be a programmer? PhantomReference can be used exactly to detect when an object has been removed from memory. Being fully transparent, I recall two occasions when I had to use a PhantomReference in my entire professional career. So do not get stressed if they are hard to understand now.
+User interface
+There are two techniques to create user interfaces in Xamarin.Forms:
+
+Create the user-interface entirely with C# source code.
+Extensible Application Markup Language (XAML), a declarative markup language that is used to describe user interfaces.
+The same results can be achieved regardless of which method you use (and both are explained below). For more information about Xamarin.Forms XAML, see XAML Basics.
+
+# User interface
+There are two techniques to create user interfaces in Xamarin.Forms:
+
+* Create the user-interface entirely with C# source code.
+* Extensible Application Markup Language (XAML), a declarative markup language that is used to describe user interfaces.
+* The same results can be achieved regardless of which method you use
+* Views and layouts
+* There are four main control groups used to create the user interface of a Xamarin.Forms application.
+
+* Pages – Xamarin.Forms pages represent cross-platform mobile application screens. 
+* Layouts – Xamarin.Forms layouts are containers used to compose views into logical structures. 
+* Views – Xamarin.Forms views are the controls displayed on the user interface, such as labels, buttons, and text entry boxes. 
+* Cells – Xamarin.Forms cells are specialized elements used for items in a list, and describe how each item in a list should be drawn.
+At runtime, each control will be mapped to its native equivalent, which is rendered on the screen.
+
+Controls are hosted inside of a layout. The StackLayout class – a commonly used layout used layout
