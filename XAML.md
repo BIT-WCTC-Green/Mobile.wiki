@@ -58,17 +58,17 @@ By default, the object instance that is created in an object graph by processing
 Markup extensions are dynamic placeholders for attribute values in XAML. They resolve the value of a property at runtime. Markup extensions are surrouded by curly braces (Example: Background="{StaticResource NormalBackgroundBrush}"). WPF has some built-in markup extensions, but you can write your own, by deriving from MarkupExtension. These are the built-in markup extensions:
 
 *Binding
->To bind the values of two properties together.
+To bind the values of two properties together.
 *StaticResource
->One time lookup of a resource entry
+One time lookup of a resource entry
 *DynamicResource
->Auto updating lookup of a resource entry
+Auto updating lookup of a resource entry
 *TemplateBinding
->To bind a property of a control template to a dependency property of the control
+To bind a property of a control template to a dependency property of the control
 *x:Static
->Resolve the value of a static property.
+Resolve the value of a static property.
 *x:Null
->Return null
+Return null
 
 The first identifier within a pair of curly braces is the name of the extension. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
  
