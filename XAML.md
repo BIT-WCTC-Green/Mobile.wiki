@@ -54,21 +54,22 @@ Reusing XAML views
 
 By default, the object instance that is created in an object graph by processing a XAML object element does not possess a unique identifier or object reference. In contrast, if you call a constructor in code, you almost always use the constructor result to set a variable to the constructed instance, so that you can reference the instance later in your code.
 
-**Markup Extensions**
+## # Markup Extensions
+***
 Markup extensions are dynamic placeholders for attribute values in XAML. They resolve the value of a property at runtime. Markup extensions are surrouded by curly braces (Example: Background="{StaticResource NormalBackgroundBrush}"). WPF has some built-in markup extensions, but you can write your own, by deriving from MarkupExtension. These are the built-in markup extensions:
 
-*Binding
-To bind the values of two properties together.
-*StaticResource
+* Binding
+ To bind the values of two properties together.
+* StaticResource
 One time lookup of a resource entry
-*DynamicResource
-Auto updating lookup of a resource entry
-*TemplateBinding
-To bind a property of a control template to a dependency property of the control
-*x:Static
-Resolve the value of a static property.
-*x:Null
-Return null
+* DynamicResource
+ Auto updating lookup of a resource entry
+* TemplateBinding
+ To bind a property of a control template to a dependency property of the control
+* x:Static
+ Resolve the value of a static property.
+* x:Null
+ Return null
 
 The first identifier within a pair of curly braces is the name of the extension. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
  
