@@ -1,4 +1,5 @@
-## Structure your app to support localized content. Create separate user-visible text and images from your executable code. When you translate these elements into your desired languages, you can integrate the content back into your app as separate localized resource files stored within your app’s bundle.
+## Structure your app to support localized content.
+ Create separate user-visible text and images from your executable code. When you translate these elements into your desired languages, you can integrate the content back into your app as separate localized resource files stored within your app’s bundle.
 
 Use Apple APIs to correctly express user-visible or dynamically generated values across different locales (e.g., dates, lengths, weights, prices, and currency symbols). Ensure your app accepts user-generated text in any language and in multiple languages at once, independent of the language of the user interface.
 
