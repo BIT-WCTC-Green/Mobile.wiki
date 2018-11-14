@@ -1,1 +1,50 @@
-TBD
+# Team Ian, Nolan, Mike, Pheng
+
+## Skills that will be needed to complete the project:
+
+### Lists
+Menu/Navigation
+Database/CRUD
+Forms
+Delete button
+Submit button
+Back button
+
+### Lists:
+TodoListPageCS.cs
+LINE 29 – Logic/method for main list of entries
+
+### Menu/Navigation:
+TodoListPageCS.cs 
+LINE 17 – “+” is instantiated to navigate to the next page
+LINE 20 – Navigation logic/method to go to ADD page
+
+### Database/CRUD:
+See TodoItemDatabase.cs (SELECT statement, WHERE) 
+CRUD executions also here
+
+See TodoItem.cs
+Get and Set column names and data types (primary key is auto incremented here)
+
+Will need to add column for date
+
+### Forms:
+
+TodoItemPage.xaml
+This is the page where the forms are instantiated, as well as the switch, and buttons
+
+### Delete button:
+TodoItemPage.CS LINE 28
+
+### Submit button:
+TodoItemPage.CS LINE 20
+
+### Back button:
+TodoItemPage.CS LINE 36
+
+## Unknown skills?
+How to retrieve date from database
+
+
+
+
