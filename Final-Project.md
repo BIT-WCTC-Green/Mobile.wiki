@@ -37,7 +37,7 @@ d) Lines 43 - 46 TodoItemDatabase.cs  | Lines 20 - 25 TodoItemPage.xaml.cs
 e) Lines 17 -20 TodoItemDatabase.cs | Lines 29 - 83 TodoListPageCS.cs
 f) Lines 3-11 - TodoListPage.xaml | Lines 11 - 27 TodoListPageCS.cs
 
-
 Skills not demonstrated in the ToDoApp
+
 a) Need to figure out how to grab a date from apple or android device
 -------------------------------------------------------------------------------
