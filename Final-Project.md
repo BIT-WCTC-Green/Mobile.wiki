@@ -128,7 +128,6 @@ App.cs Line 14 – When launching the app, it directs what the “welcome screen
 * Welcome screen
 * Adding images to a post
 * Geolocate for tagging post
-* User account
 
 ## Identify File and Line Number in the ToDo App that demonstrates how to do the needed skill 
 ### Switching Between Pages
@@ -143,4 +142,3 @@ App.cs Line 14 – When launching the app, it directs what the “welcome screen
 * Welcome screen
 * Adding images to a post
 * Geolocate for tagging post
-* User account
