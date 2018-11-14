@@ -21,21 +21,21 @@ By: Sean, Mitch, Eric
 
 Skills needed:
 
-a) Know how to switch between pages
-b) Know how to create a local database in Xamarin
-c) Know how to add items to the database
-d) Know how to delete items from the database
-e) Know how to list items from the database
-f) Know how to add a toolbar to the app
+* Know how to switch between pages
+* Know how to create a local database in Xamarin
+* Know how to add items to the database
+* Know how to delete items from the database
+* Know how to list items from the database
+* Know how to add a toolbar to the app
 
 Where in the ToDo App that demonstrates each needed skill: (Line and File)
 
-a) Lines 20 - 26 TodoListPageCS.cs | Lines 23 - 40 TodoListPage.xaml.cs
-b) Lines 12 / 27-38 App.cs | Lines 9 - 15 TodoItemDatabase.cs
-c) Lines 32 - 41 TodoItemDatabase.cs  | Lines 13 - 18 TodoItemPage.xaml.cs
-d) Lines 43 - 46 TodoItemDatabase.cs  | Lines 20 - 25 TodoItemPage.xaml.cs
-e) Lines 17 -20 TodoItemDatabase.cs | Lines 29 - 83 TodoListPageCS.cs
-f) Lines 3-11 - TodoListPage.xaml | Lines 11 - 27 TodoListPageCS.cs
+* Lines 20 - 26 TodoListPageCS.cs | Lines 23 - 40 TodoListPage.xaml.cs
+* Lines 12 / 27-38 App.cs | Lines 9 - 15 TodoItemDatabase.cs
+* Lines 32 - 41 TodoItemDatabase.cs  | Lines 13 - 18 TodoItemPage.xaml.cs
+* Lines 43 - 46 TodoItemDatabase.cs  | Lines 20 - 25 TodoItemPage.xaml.cs
+* Lines 17 -20 TodoItemDatabase.cs | Lines 29 - 83 TodoListPageCS.cs
+* Lines 3-11 - TodoListPage.xaml | Lines 11 - 27 TodoListPageCS.cs
 
 Skills not demonstrated in the ToDoApp
 
