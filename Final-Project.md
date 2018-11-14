@@ -121,23 +121,26 @@ App.cs Line 14 – When launching the app, it directs what the “welcome screen
 # Team: Tom, Chris, Scott, Jake
 
 ## List of the skills that will be needed to complete the project 
-1. Switching between pages
-2. Order by descending
-3. CRUD operations
-4. Database creation
-5. Welcome screen
-6. Adding images to a post
-7. Geolocate for tagging post
-8. User account
+* Switching between pages
+* Order by descending
+* CRUD operations
+* Database creation
+* Welcome screen
+* Adding images to a post
+* Geolocate for tagging post
+* User account
 
 ## Identify File and Line Number in the ToDo App that demonstrates how to do the needed skill 
-1. TodoListPage.xaml.cs, line 23 - 29
-3. TodoItemPage.xaml.cs, pretty much entire file
-4. TodoItemDatabase.cs, also entire file.
+### Switching Between Pages
+* TodoListPage.xaml.cs, line 23 - 29
+### CRUD Operations
+* TodoItemPage.xaml.cs, pretty much entire file
+### Database Creation
+* TodoItemDatabase.cs, also entire file.
 
 ## List needed skills that are not demonstrated in the ToDo App
-2. Order by descending
-5. Welcome screen
-6. Adding images to a post
-7. Geolocate for tagging post
-8. User account
+* Order by descending
+* Welcome screen
+* Adding images to a post
+* Geolocate for tagging post
+* User account
