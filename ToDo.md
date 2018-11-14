@@ -3,12 +3,12 @@
 ## Skills that will be needed to complete the project:
 
 ### Lists
-Menu/Navigation
-Database/CRUD
-Forms
-Delete button
-Submit button
-Back button
+* Menu/Navigation
+* Database/CRUD
+* Forms
+* Delete button
+* Submit button
+* Back button
 
 ## Skills examples found in ToDo app:
 
