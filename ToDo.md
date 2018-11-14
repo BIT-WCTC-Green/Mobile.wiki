@@ -13,7 +13,7 @@
 ## Skills examples found in ToDo app:
 
 ### Lists:
-TodoListPageCS.cs
+TodoListPageCS.cs. 
 LINE 29 – Logic/method for main list of entries
 
 ### Menu/Navigation:
