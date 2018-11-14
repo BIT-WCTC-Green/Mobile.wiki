@@ -10,6 +10,8 @@ Delete button
 Submit button
 Back button
 
+## Skills examples found in ToDo app:
+
 ### Lists:
 TodoListPageCS.cs
 LINE 29 – Logic/method for main list of entries
@@ -44,7 +46,6 @@ TodoItemPage.CS LINE 36
 
 ## Unknown skills?
 How to retrieve date from database
-
 
 
 
