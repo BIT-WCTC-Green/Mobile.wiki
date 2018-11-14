@@ -39,5 +39,6 @@ f) Lines 3-11 - TodoListPage.xaml | Lines 11 - 27 TodoListPageCS.cs
 
 Skills not demonstrated in the ToDoApp
 
-a) Need to figure out how to grab a date from apple or android device
+* Need to figure out how to grab a date from apple or android device
+
 -------------------------------------------------------------------------------
