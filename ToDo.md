@@ -46,5 +46,14 @@ TodoItemPage.CS LINE 36
 
 ## Unknown skills?
 How to retrieve date from database
+Date/Time
 
+### Local Database (CRUD)
+Todoitem.cs (Whole class)
+TodoitemDatabase.cs (Whole class)
+TodoitemPageCS.cs(Whole Class)
+
+### Text-To-Speech
+iTextToSpeech.CS (For IOS)
+TextToSpeech_Android.cs (For Android)
 
