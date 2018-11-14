@@ -113,3 +113,31 @@ App.cs Line 14 – When launching the app, it directs what the “welcome screen
 1.	The order needs to be based on newest to oldest date.
 2.	An actual welcome screen
 3.	Images
+
+
+------------------------------------------------------------------------------------------------------
+
+
+# Team: Tom, Chris, Scott, Jake
+
+## List of the skills that will be needed to complete the project 
+1. Switching between pages
+2. Order by descending
+3. CRUD operations
+4. Database creation
+5. Welcome screen
+6. Adding images to a post
+7. Geolocate for tagging post
+8. User account
+
+## Identify File and Line Number in the ToDo App that demonstrates how to do the needed skill 
+1. TodoListPage.xaml.cs, line 23 - 29
+3. TodoItemPage.xaml.cs, pretty much entire file
+4. TodoItemDatabase.cs, also entire file.
+
+## List needed skills that are not demonstrated in the ToDo App
+2. Order by descending
+5. Welcome screen
+6. Adding images to a post
+7. Geolocate for tagging post
+8. User account
