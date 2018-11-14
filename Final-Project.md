@@ -95,7 +95,7 @@ How to retrieve date from database
 
 --------------------------------------------------------------------------------------------
 
-#Skills That Need To Be Completed
+# Skills That Need To Be Completed
 1.	Save to database, local storage
 2.	Be in descending order
 3.	Sorting in conjunction with the descending order
