@@ -94,3 +94,22 @@ How to retrieve date from database
 
 
 --------------------------------------------------------------------------------------------
+
+#Skills That Need To Be Completed
+1.	Save to database, local storage
+2.	Be in descending order
+3.	Sorting in conjunction with the descending order
+4.	Create, edit, delete
+5.	Welcome Screen
+
+# File & Line Numbers
+TodoItem.cs Line 8, and TodoItemDatabase.cs – Descending order is based on a hidden ID number and stores each item into a table (1, 2, and 3)
+
+TodoItemDatabase.cs – Does CRUD functionality by doing methods and allowing adding, editing, and deleting items. (4)
+
+App.cs Line 14 – When launching the app, it directs what the “welcome screen” will be and sets the colors. (5)
+
+# Not Listed In Todo App
+1.	The order needs to be based on newest to oldest date.
+2.	An actual welcome screen
+3.	Images
