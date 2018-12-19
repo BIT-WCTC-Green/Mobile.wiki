@@ -14,3 +14,6 @@ Localize your app name and update your App Store metadata, such as your app desc
 
 ## Reach a local audience through your marketing.
  Well-localized marketing materials make it easier for users to learn about your app, and will help to ensure that your app appears relevant to your audience. Research local social networks in which to spread the word about your app, as these may vary significantly across markets.
+
+## Basic Guidelines to Follow
+When it comes to Internationalization, developers need to keep plenty of things in mind. Whether it is just a neighboring country or somewhere across the globe, there are many different cultures and meanings to certain words or phrases that may be appropriate in the US, but may be offensive somewhere else or downright insulting. When developing applications for mobile devices, web applications, or just developing a website, the developer needs to keep in mind what kind of user they are going to be and from what country. A good example of doing this is looking at a global business such as McDonald’s. They change the layout, the style, and even the food displayed depending on the certain country you are in.
