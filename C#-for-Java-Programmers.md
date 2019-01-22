@@ -535,3 +535,85 @@ calc.b = 7;
 // calculate the result
 var answer = calc.Calculate();
 ```
+
+# Overriding Equals and Hash Code
+When creating classes, it might be beneficial to define how an object would equal another object, since the default behavior for equals might not give the desired result. When overriding any method, the signature should be the same as the original method. Java has a utility class called Objects that contains null-safe methods for operating on objects.
+
+When overriding the equals method, it is required to override the hash code method as well, so that the objects can be compared appropriately at runtime. Other aspects of Java and C#, such as List, use the hash code to compare for equality.
+
+## Java
+```Java
+
+// import the Objects class
+
+import java.util.Objects;
+
+public class Movie {
+    private String name;
+    private Rating rating;
+    private Genre genre;
+
+    ...
+
+	// Note that the signature matches the equals method of the super  class Object.
+    @Override
+    public boolean equals(Object o) {
+		// does this equal itself?
+        if (this == o) return true;
+		// is this an instance of this Class?
+        if (!(o instanceof Movie)) return false;
+		// cast the Object o to a Movie object.
+        Movie movie = (Movie) o;
+		// using the Objects.equals method, compare the fields for each object for equality.
+        return Objects.equals(getName(), movie.getName()) &&
+               Objects.equals(getRating(), movie.getRating()) &&
+               Objects.equals(getGenre(), movie.getGenre());
+    }
+
+	// Note that the signature matches the hashCode method of the super class Object.
+    @Override
+    public int hashCode() {
+		// using the Objects.hash method, pass in the fields that are commpared in the equals method to get a hash for all of those fields.
+        return Objects.hash(getName(), getRating(), getGenre());
+    }
+}
+```
+
+## C#
+```C#
+using System;
+namespace Movie
+{
+    public class Movie
+    {
+        public String Name { get; set; }
+        public Rating Rating { get; set; }
+        public Genre Genre { get; set; }
+
+	// using the override modifier, not annotations. Otherwise, the signature is the same as the Base class' Equals method
+    public override bool Equals(Object obj)
+        {
+			// does this equal itself?
+            if (this == obj) return true;
+			// is this an instance of this Class?
+            if (!(obj is Movie)) return false;
+			// cast the Object obj to a Movie object.
+            Movie movie = (Movie)obj;
+			// compare each field for equality
+            return Name == movie.Name &&
+                   Rating == movie.Rating &&
+                   Genre == movie.Genre;
+        }
+
+	// using the override modifier, not annotations. Otherwise, the signature is the same as the Base class' GetHashCode method
+	// Without a utility class, calculate the hash using a prime number, such as 397, while get the hash code for each field.
+    public override int GetHashCode()
+        {
+            int result = (Name != null ? Name.GetHashCode() : 0);
+            result = (result * 397) ^ Rating.GetHashCode();
+            result = (result * 397) ^ Genre.GetHashCode();
+            return result;
+        }
+}
+```
+
