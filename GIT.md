@@ -39,6 +39,6 @@ Fork is a handy GIT client, allowing you to manage your changes, branches, and o
 ### Installation
 * Go to https://git-fork.com/ and click the download button for the proper version for your computer
 
-![Information image](https://i.gyazo.com/c4d225f2594e0d02daeaa2635a83facd.png)
+![Information Image](https://i.gyazo.com/c4d225f2594e0d02daeaa2635a83facd.png)
 * After the download has completed, run the installer and enter the required information
   - Remember to change to your User/source/repos/ directory (or whatever you may have set it to in Visual Studio) so Fork can recognize your repositories
