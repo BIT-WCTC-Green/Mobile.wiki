@@ -274,6 +274,19 @@ All the code will be written in static void main.  All the different data types 
 }
 ```
 # Looping :
+##Java
+*Note: 'while' loops function as they do in Java as demonstrated in C# as in the C# example
+```Java
+//For each in java over a string
+String randStr = "A random String";
+for(char c : randStr.toCharArray()) {
+    System.out.print(c);
+}
+```
+###Output:
+A random String
+
+##C#
 ```C#
  int i = 0;
  
