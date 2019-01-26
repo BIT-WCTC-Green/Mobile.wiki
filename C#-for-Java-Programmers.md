@@ -67,6 +67,14 @@ if (myClass instanceof MyClass)
 //executed
 }
 ```
+C# equivalent
+```C#
+MyClass myClass= new MyClass();
+if (myClass.GetType() == typeof(MyClass) )
+{
+//executed
+}
+```
 ### C# Keyword
 is
 ```C#
