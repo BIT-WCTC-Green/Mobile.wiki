@@ -46,5 +46,5 @@ Fork is a handy GIT client, allowing you to manage your changes, branches, and o
 ## Clone repo in Mac Terminal
 * Use the Mac app Terminal to clone a repo down to your local machine.
 - Open Terminal
-- In the command line, specify the directory where the repo will be clone: cd desktop/gitFolder
+- In the command line, specify the directory where the repo will be cloned: cd desktop/gitFolder
 - Next, enter the git command to clone repo: git clone git@github.com:BIT-WCTC-Green/Mobile.git
