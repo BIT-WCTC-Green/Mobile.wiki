@@ -42,3 +42,9 @@ Fork is a handy GIT client, allowing you to manage your changes, branches, and o
 ![Information Image](https://i.gyazo.com/c4d225f2594e0d02daeaa2635a83facd.png)
 * After the download has completed, run the installer and enter the required information
   - Remember to change to your User/source/repos/ directory (or whatever you may have set it to in Visual Studio) so Fork can recognize your repositories
+
+## Clone repo in Mac Terminal
+* Use the Mac app Terminal to clone a repo down to your local machine.
+- Open Terminal
+- In the command line, specify the directory where the repo will be clone: cd desktop/gitFolder
+- Next, enter the git command to clone repo: git clone git@github.com:BIT-WCTC-Green/Mobile.git
