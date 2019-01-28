@@ -108,7 +108,9 @@ constInt = 6;
 ### C# Keyword
 readonly
 ```C#
-//with readonly the assignment to the field can happen both on declaration (first piece of code) and only once within any constructor in the same class level as readonly
+//with readonly the assignment to the field can happen both on declaration 
+//(first piece of code) and only once within any constructor 
+//in the same class level as readonly
 
 //first part of example
 
