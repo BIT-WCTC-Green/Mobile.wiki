@@ -675,7 +675,7 @@ namespace Movie
         }
 }
 
-## Switch Case
+# Switch Case
 The switch case syntax for both Java and C# is the same:
 switch (caseSwitch)
       {
