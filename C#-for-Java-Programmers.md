@@ -96,6 +96,7 @@ const int conistInt = 5;
 constInt = 6;
 ```
 C# equivalent
+```C#
 //legal initialization
 public const int conistInt = 5;
 //also viable
