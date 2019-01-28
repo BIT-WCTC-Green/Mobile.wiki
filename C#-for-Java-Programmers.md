@@ -171,7 +171,44 @@ A **float** is a 32 bit number with a maximum value of 3.402823E+38 with 7 decim
 
 A **double** is a 32 bit number with a maximum value of 1.797693134E+308 with 15 decimals of precision
 
+## **String**
 
+ - A **string** is a collection of char objects
+ - String is NOT a primitive data type
+ - Strings are immutable
+	 - Modifying a string will result in a new String object
+ - C# allows for string comparison with the == operator
+	
+### **C#** 
+```c#
+string str1 = "apple";
+string str2 = "app";
+str2 += "le";
+
+Console.WriteLine(String.ReferenceEquals(str1, str2));
+Console.WriteLine(str1 == str2);
+Console.WriteLine(str1.Equals(str2));
+```
+Output
+```
+false
+true
+true
+```
+### **Java**
+```Java
+String str1 = "apple";  
+String str2 = "app";  
+str2 += "le";  
+  
+System.out.println(str1 == str2);  
+System.out.println(str1.equals(str2));
+```
+Output
+```
+false
+true
+```
 
 # Object Creation
 
