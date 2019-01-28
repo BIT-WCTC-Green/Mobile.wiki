@@ -95,14 +95,43 @@ const int conistInt = 5;
 //side-effect variable
 constInt = 6;
 ```
+C# equivalent
+//legal initialization
+public const int conistInt = 5;
+//also viable
+private const int privateConistInt = 5;
+//illegal attempt to 
+//side-effect variable
+constInt = 6;
+```
 ### C# Keyword
 readonly
 ```C#
+//with readonly the assignment to the field can happen both on declaration (first piece of code) and only once within any constructor in the same class level as readonly
+
+//first part of example
+
 //legal initalization
 readonly int constInt = 5;
 //illegal attempt to 
 //side-effect variable
 constInt = 6;
+
+//second part of example
+
+class Age
+{
+    readonly int year;
+    Age(int year)
+    {
+        this.year = year;
+    }
+    void ChangeYear()
+    {
+        //year = 1967; // Compile error if uncommented.
+    }
+}
+//code used from: https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/readonly#readonly-field-example 
 ```
 ### Functionality:
 Used as a class modifier, meaning that the class cannot be subclassed. In Java, a method can also be declared final, which means that a subclass cannot override the behavior.
