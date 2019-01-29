@@ -19,6 +19,7 @@ A contained button is assigned values for a specific color, shape, and type fami
 * The color is #6200EE
 * The text is 14pt, Roboto, Medium, and all caps
 * The corners have a rounded radii of 4dp
+
 Notifications
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
 * Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
