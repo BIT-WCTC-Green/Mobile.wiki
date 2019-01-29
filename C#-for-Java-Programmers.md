@@ -768,7 +768,7 @@ switch (caseSwitch)
               break;
       }
 ```
-#Ternary Operator
+# Ternary Operator
 Conditional Operator that acts as a shorthand If-Else statement. This is done using the question mark after the condition, and the colon key as the else operator.
 The syntax for both C# and Java is the same.
 ```C#
