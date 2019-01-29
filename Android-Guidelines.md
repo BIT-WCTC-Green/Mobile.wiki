@@ -28,6 +28,27 @@ The app uses notifications only to:
 * Indicate a change in context relating to the user personally (such as an incoming message), or
 Expose information/controls relating to an ongoing event (such as music playback or a phone call).
 
+# Buttons: floating action button (FAB)
+
+## Usage
+- It appears in front of all screen content
+- Usually a circular shape
+* FABs come in three types 
+	1. regular
+	2. mini
+	3. extended
+
+- It should represent the primary action of the app to do a constructive action (create, share explore)
+- They are not required on every screen of the app
+- There should not be multiple FABs on the screen
+	- Two FAB's are ok if they perform distinct, yet equally important, actions.
+
+## Anatomy
+1. Container
+2. Icon
+
+
+
 # Functionality
 Link to functionality: 
 https://developer.android.com/docs/quality-guidelines/core-app-quality#fn	
