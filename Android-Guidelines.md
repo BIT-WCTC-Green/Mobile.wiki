@@ -1,18 +1,18 @@
 # Visual Design and User Interaction
-Menu Placement / Action Bar
+## Menu Placement / Action Bar
 * Menu is placed on the top left of the screen.
 * Action bar is on the top right of the screen and can be used to navigate between pages of the app. These pages are by default set as a triple vertical dot icon, but it can be replaced by images or text.
 
-Standard Design
+## Standard Design
 * The app does not redefine the expected function of a system icon (such as the Back button).
 * The app does not replace a system icon with a completely different icon if it triggers the standard UI behavior.
 * If the app provides a customized version of a standard system icon, the icon strongly resembles the system icon and triggers the standard system behavior.
 *The app does not redefine or misuse Android UI patterns, such that icons or behaviors could be misleading or confusing to users.
 
-Navigation
-* The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissible using the Back button.
+## Navigation
+* The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
 
-Contained Buttons
+## Contained Buttons
 
 Buttons must:
 * Buttons should indicate that they can trigger an action.
@@ -26,18 +26,9 @@ A contained button is assigned values for a specific color, shape, and type fami
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
 * Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
 
+## Floating Action Button (FAB)
 
-Notifications
-* Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
-* Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
-
-The app uses notifications only to:
-* Indicate a change in context relating to the user personally (such as an incoming message), or
-Expose information/controls relating to an ongoing event (such as music playback or a phone call).
-
-# Buttons: Floating Action Button (FAB)
-
-## Usage
+### Usage
 - It appears in front of all screen content
 - Usually appears as a circular shape
 * FABs come in three types 
@@ -50,9 +41,19 @@ Expose information/controls relating to an ongoing event (such as music playback
 - There should not be multiple FABs on the screen
 	- Two FAB's are ok if they perform distinct, yet equally important, actions.
 
-## Anatomy
+### Anatomy
 1. Container
 2. Icon
+
+## Notifications
+* Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
+* Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
+
+The app uses notifications only to:
+* Indicate a change in context relating to the user personally (such as an incoming message), or
+Expose information/controls relating to an ongoing event (such as music playback or a phone call).
+
+
 
 
 
