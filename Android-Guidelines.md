@@ -121,17 +121,17 @@ Some other key security points include that the app does not dynamically load co
 * Ensure that the app strictly adheres to the terms of the Google Play Developer Content Policy.
 * App maturity level is appropriately set.
 * Power management features are supported. (Android 6.0+)
+**Note:** In the case where core functionality is disrupted by power management, only qualified apps may request an exemption.
 ## App Details Page
 ### Featured graphic follows guidelines.
 * High quality
 * Does not resemble an advertisement
 * Doesn’t contain device images or screenshots
 * Legible on smallest targeted screen size
+Screenshots and videos must not show or reference non-Android devices or represent the experience of your app in a misleading way.
 ## User Support
 * User reported bugs are addressed if they are reproducible and occur on many devices, or if the app is popular or new.
-	
-
-
+If a bug occurs on only a few devices, you should still address it if those devices are particularly popular or new.
 # Testing Procedures
 These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
 
