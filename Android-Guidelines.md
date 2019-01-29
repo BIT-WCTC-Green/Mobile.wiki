@@ -80,19 +80,19 @@ When cryptography is used within the app, the app should use strong, platform-pr
 
 Some other key security points include that the app does not dynamically load code from outside the app's APK. Also, all libraries, SDKs, and dependencies should be up to date.
 
-#Google Play
+# Google Play
 Policies 
-	Ensure that the app strictly adheres to the terms of the Google Play Developer Content Policy.
-	App maturity level is appropriately set.
-	Power management features are supported. (Android 6.0+)
+* Ensure that the app strictly adheres to the terms of the Google Play Developer Content Policy.
+* App maturity level is appropriately set.
+* Power management features are supported. (Android 6.0+)
 App Details Page
-	Featured graphic follows guidelines.
+* Featured graphic follows guidelines.
 I.	High quality
 II.	Does not resemble an advertisement
 III.	Doesn’t contain device images or screenshots
 IV.	Legible on smallest targeted screen size
 User Support
-	User reported bugs are addressed if they are reproducible and occur on many devices, or if the app is popular or new.
+* User reported bugs are addressed if they are reproducible and occur on many devices, or if the app is popular or new.
 	
 
 
