@@ -775,3 +775,31 @@ The syntax for both C# and Java is the same.
 //condition       if true       if false
 ifConditionTrue ? doThisThing : doThatThing
 ```
+
+# LINQ (Language Integrated Queries)
+Linq Statements, like lambda expressions, fundamentally change the way code is written in C# and make it much easier to access collection information.
+## C#
+```C#
+class IntroToLINQ
+{        
+    static void Main()
+    {
+        // The Three Parts of a LINQ Query:
+        // 1. Data source.
+        int[] numbers = new int[7] { 0, 1, 2, 3, 4, 5, 6 };
+
+        // 2. Query creation.
+        // numQuery is an IEnumerable<int>
+        var numQuery =
+            from num in numbers
+            where (num % 2) == 0
+            select num;
+
+        // 3. Query execution.
+        foreach (int num in numQuery)
+        {
+            Console.Write("{0,1} ", num);
+        }
+    }
+}
+```
