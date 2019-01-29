@@ -136,8 +136,21 @@ If a bug occurs on only a few devices, you should still address it if those devi
 These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
 
 
-### Core Suite 
-Feasibly navigate to the app from different situations. These situations could be accessing the app while the phone from landscape mode, from home screen, while the phone is plugged in, ect.
+### Core Suite
+Navigate to all parts of the app – all screens, dialogs, settings and all user flows
+•	App allows for editing or content creation make sure to enter those flows to create or modify content
+•	Introduce transient changes in network connectivity, battery function, GPS, system load, etc…
+Press Home Key, then relaunch the app
+Switch to another running app and switch back to test app under Recents app switcher
+Press Back Button 
+Rotate device between landscape and portrait orientation at least three times
+Test “Running” tab – switch to another app and test app into the background. Setting and check whether the test app has any services running while in the background
+Press the power button to put device to sleep and again to wake up
+Lock the device when power button is pressed, Press the power to sleep, then press the Power again to wake, then unlock the device
+Slide-out keyboard, slide the keyboard in and out at least once
+Text external display ports
+Trigger and observe notifications of all types the app can display
+
 
 ### Install on SD Card
 Repeat Core Suite while running the app of an SD card
