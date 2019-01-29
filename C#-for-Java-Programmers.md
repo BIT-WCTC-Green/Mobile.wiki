@@ -259,6 +259,27 @@ it.Value = 2;
 Console.WriteLine(it.Value);
 ```
 
+#Getters and Setters
+##Java
+```java
+public class Thing{
+    private String thingName;
+}
+public String GetThingName(){
+    return this.thingName;
+}
+public String SetThingName(String thingName){
+    this.thingName = thingName;
+}
+```
+
+##C#
+```C#
+public class Thing{
+    public string thingName { get; set; }
+}
+```
+
 # Capitalization Rules for Identifiers
 ## PascalCasing
 * Used for all identifiers except parameter names, capitalizes the first character of each word (including acronyms over two letters in length)
