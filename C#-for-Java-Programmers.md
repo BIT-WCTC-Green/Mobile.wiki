@@ -313,13 +313,13 @@ int? i4=null;
 
 C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list. 
 
-##C#:
+## C#:
 
 ```C# 
 using System.Collections.Generic;
 if (i >= 0 && i < Movies.Count){}
 ```
-##Java:
+## Java:
 
 
 ```Java
