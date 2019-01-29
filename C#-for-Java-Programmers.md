@@ -309,6 +309,28 @@ int? i3=1; //ok
 int? i4=null; 
 ```
 
+# Lists
+
+C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list. 
+
+##C#:
+
+```C# 
+using System.Collections.Generic;
+if (i >= 0 && i < Movies.Count){}
+```
+##Java:
+
+
+```Java
+import java.util.List;
+import java.util.ArrayList;
+if (i>=0 && i<movies.size()) {}
+```
+
+
+
+
 # Lambda  Expressions
 * An Anonymous function (function literal, lambda abstraction, or Lambda Expression) is a function definition that is not bound to an identifier. 
 * Often arguments being passed to higher-order functions, or used for constructing the result of a higher-order function that needs to return a function.
@@ -746,4 +768,3 @@ switch (caseSwitch)
               break;
       }
 ```
-
