@@ -19,18 +19,19 @@ Create scope to avoid name collisions, group classes, and so on.
 ### Java Keyword
 package
 ```Java
-namespace MySpace
+//package must be first keyword in class file
+package MySpace;
+public class MyClass;
 {
 }
 ```
 ### C# Keyword
 Namespace
 ```C#
-//package must be first keyword in class file
-package MySpace;
-public class MyClass;
+namespace MySpace
 {
 }
+
 ```
 ### Functionality:
 Operator that references the closest base class when used inside a method or accesser. Used to call a super's constructor or other method.
