@@ -259,8 +259,8 @@ it.Value = 2;
 Console.WriteLine(it.Value);
 ```
 
-#Getters and Setters
-##Java
+# Getters and Setters
+## Java
 ```java
 public class Thing{
     private String thingName;
@@ -273,7 +273,7 @@ public String SetThingName(String thingName){
 }
 ```
 
-##C#
+## C#
 ```C#
 public class Thing{
     public string thingName { get; set; }
