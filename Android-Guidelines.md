@@ -13,7 +13,8 @@ Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissible using the Back button.
 
 Contained Buttons
-* Buttons must:
+
+Buttons must:
 * Buttons should indicate that they can trigger an action.
 * Buttons should be easy to find among other elements, including other buttons.
 * A button’s action and state should be clear.
