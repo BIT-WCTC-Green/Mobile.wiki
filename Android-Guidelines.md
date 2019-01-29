@@ -13,12 +13,18 @@ Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissible using the Back button.
 
 Contained Buttons
+Buttons must:
+•	Buttons should indicate that they can trigger an action.
+•	Buttons should be easy to find among other elements, including other buttons.
+•	A button’s action and state should be clear.
 
 A contained button is assigned values for a specific color, shape, and type family. By default, contained buttons have the following default values:
+•	The color is #6200EE
+•	The text is 14pt, Roboto, Medium, and all caps
+•	The corners have a rounded radii of 4dp Notifications
+•	Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
+•	Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
 
-* The color is #6200EE
-* The text is 14pt, Roboto, Medium, and all caps
-* The corners have a rounded radii of 4dp
 
 Notifications
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
