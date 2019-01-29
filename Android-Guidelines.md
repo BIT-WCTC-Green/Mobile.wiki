@@ -13,7 +13,9 @@ Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissible using the Back button.
 
 Contained Buttons
+
 A contained button is assigned values for a specific color, shape, and type family. By default, contained buttons have the following default values:
+
 * The color is #6200EE
 * The text is 14pt, Roboto, Medium, and all caps
 * The corners have a rounded radii of 4dp
