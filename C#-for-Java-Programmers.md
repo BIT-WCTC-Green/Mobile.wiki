@@ -322,7 +322,9 @@ To read numeric data types use in.next___() and fill in blank with numerical dat
 Console.ReadLine(); //returns a string containing the next line of characters. May be converted to numeric data types using Convert class or TryParse
 ```
 
-All the code will be written in static void main.  All the different data types were provided in the review.  The video included all of the following in the tutorial; User input,Data Types, Math, Casting, If, Switch, Ternary Operator, While, Do While, For Loops, Foreach, Strings, Formatting Strings, StringBuilder, Arrays, Lists, Exception Handling, Converting to Data Types, Classes, Objects, Getters, Setters, Constructors, Static, Overloading Methods, Object Initializer, Inheritance, Calling Superclass Methods, Overriding Class Methods, Abstract Classes, Interfaces, Generics, Enums, Structs, Anonymous Methods, Lambda Expressions, and File I/O.  It is an excellent resource to refer to when I can’t remember the programming.  
+All the code will be written in static void main.  All the different data types were provided in the review.  The video included all of the following in the tutorial;
+User input,Data Types, Math, Casting, If, Switch, Ternary Operator, While, Do While, For Loops, Foreach, Strings, Formatting Strings, StringBuilder, Arrays, Lists, Exception Handling, Converting to Data Types, Classes, Objects, Getters, Setters, Constructors, Static, Overloading Methods, Object Initializer, Inheritance, Calling Superclass Methods, Overriding Class Methods, Abstract Classes, Interfaces, Generics, Enums, Structs, Anonymous Methods, Lambda Expressions, and File I/O.
+It is an excellent resource to refer to when I can’t remember the programming.  
 
 # Overriding :
 ## Java
