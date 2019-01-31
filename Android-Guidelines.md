@@ -170,6 +170,7 @@ Repeat Core Suite across normal battery cycles
 
 ### Security 
 Review the process of data transfer
+Review the data stored in external storage areas such as cloud storage and SD cards.
 
 ### Google Play 
 Review access to user’s Google Play accounts
