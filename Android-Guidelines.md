@@ -173,6 +173,8 @@ Review the process of data transfer
 
 Review the data stored in external storage areas such as cloud storage and SD cards.
 
+For each WebView, attempt to navigate to sites and content that are outside of your control.
+
 ### Google Play 
 Review access to user’s Google Play accounts
 
