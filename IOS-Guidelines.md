@@ -323,7 +323,17 @@ Help an user refine the search of the search bars, search results should be bett
 
 ### Tab Bars
 
-### Tool Bars
+### Toolbars
+Toolbars appear at the bottom of the screen, containing buttons for performing actions relevant to the current view or the content within it. Toolbars should be translucent, may have a background tint, and should auto-hide when the user is not likely to need it. For example, hide while scrolling or when a keyboard is open.
+###### Toolbar buttons should be relevant
+Frequently used commands that make sense for the current context.
+###### Consider whether icons or text-titled buttons are right for your app
+If less than three buttons are needed, text might be clearer to use instead of icons. Text allows for badges, such as inbox count in an email app.
+###### Avoid using a segmented control
+Segmented controls let people switch contexts, where a toolbar should only apply to the current screen.
+###### Give text-titled buttons enough room
+Add fixed space between the buttons to prevent text-titled buttons from overlapping. 
+
 -------------------------------------------------------------
 
 ### Action Sheet
