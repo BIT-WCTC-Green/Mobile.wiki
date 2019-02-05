@@ -3,7 +3,7 @@
 
 ## User Interaction
 ### 3D Touch
-Touching the screen with slightly more force
+Sensors that detect how deeply users press the display
 
 * On home screen, a 3D Touch displays quick actions for the app
 * "Peek and Pop" allows previews of images and links
@@ -16,7 +16,7 @@ An Apple stylus
 * Determine between Apple Pencil interaction and finger touch
 
 ### Audio
-Manipulate of sound 
+Manipulation of sound 
 
 * Volume buttons to affect all sound systemwide
 * Silence switch to disable nonessential sounds
