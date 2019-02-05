@@ -1,4 +1,4 @@
-*# iOS Human Interface Guidelines
+# iOS Human Interface Guidelines
 -------------------------------------------------------------
 
 ## User Interaction
