@@ -842,3 +842,16 @@ The status bar appears along the upper edge of the screen and displays useful in
 If your toolbar includes multiple buttons, the text of those buttons may appear to run together, making the buttons
 
 ![](https://developer.apple.com/design/human-interface-guidelines/ios/images/ToolBar_Bottom.png)
+
+# App Architecture
+## Accessibility
+
+**Provide alternative text labels for images, icons, and interface elements.** Alternative text labels aren’t visible onscreen, but they let VoiceOver audibly describe what's onscreen, making navigation easier for people with visual impairments.
+
+**Respond to accessibility preferences.** Your app should also check and respond to accessibility preferences when appropriate, such as when the option to reduce motion is enabled.
+
+**Test your app with accessibility features.** In addition to text and motion changes, accessibility options can change contrast, invert colors, reduce transparency, and more.
+
+**Include closed captions and audio descriptions.** Closed captions allow the deaf and hard-of-hearing to perceive spoken dialogue and other audible content in videos.
+
+**Use sufficient color contrast ratios.** Strive for a minimum contrast ratio of 4.5:1, although 7:1 is preferred because it meets more stringent accessibility standards.
