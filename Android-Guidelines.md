@@ -13,11 +13,11 @@
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
 
 ## Menus
-##### Menu Principles:
+##### Menu Principles
 * Nimble - Menus should be easily opened, closed, and interacted with.
 * Contextual - Menu content should be based on user needs.
 * Scannable - The user must be able to easily scan menu items.
-##### Menu Types:
+##### Menu Types
 * Dropdown - Displays a list of options that is visible only when triggered by an icon, button, or other action.
 * Exposed dropdown - Displays currently selected option above the list of options. Some variations may include user input.
 ##### Menu Placement
