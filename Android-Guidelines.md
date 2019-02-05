@@ -124,6 +124,8 @@ Sufficient spacing between text and surrounding elements.
 # Security
 App data storage should always be stored internally. When external data is being accessed, it should first be verified. Also, no personal or sensitive user data should be logged to the system or app-specific log.
 
+If sensitive or user data is required for the application to run the app must get the users permission first to access the data. Furthermore any data transferred between user and application must be encrypted to protect the user from anyone snooping on the network.
+
 Guidelines for WebViews include to disable JavaScript (if possible) as well as only loading whitelisted content.
 
 Network security guidelines include encrypting all network traffic via SSL/TLS and that the application itself declares a network security configuration.
