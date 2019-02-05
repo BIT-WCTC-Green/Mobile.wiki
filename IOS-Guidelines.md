@@ -1,6 +1,48 @@
 *# iOS Human Interface Guidelines
 -------------------------------------------------------------
 
+## User Interaction
+### 3D Touch
+Touching the screen with slightly more force
+
+* On home screen, a 3D Touch displays quick actions for the app
+* "Peek and Pop" allows previews of images and links
+* On a Live Photo, 3D Touch plays the video and sound
+
+### Apple Pencil
+An Apple stylus 
+
+* Support expected behaviors, for mark-making and drawing
+* Determine between Apple Pencil interaction and finger touch
+
+### Audio
+Manipulate of sound 
+
+* Volume buttons to affect all sound systemwide
+* Silence switch to disable nonessential sounds
+* Headphone controls to reroute automatically when pluggin in/out
+* Onscreen volume slider
+
+| Category        | Meaning                                                                                                                                                                                       | Behavior                                                                                                            |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------|
+| Solo Ambient    | Sound isn’t essential, but it silences other audio. For example, a game with a soundtrack.                                                                                                    | Responds to the silence switch. Doesn’t mix with other sounds. Doesn’t play in the background.                      |
+| Ambient         | Sound isn’t essential, and it doesn’t silence other audio. For example, a game that lets people play music from another app during gameplay in place of the game’s soundtrack.                | Responds to the silence switch. Mixes with other sounds. Doesn’t play in the background.                            |
+| Playback        | Sound is essential and might mix with other audio. For example, an audiobook or educational app that teaches a foreign language, which people might want to listen to after leaving the app.  | Doesn’t respond to the silence switch. May or may not mix with other sounds. Can play in the background.            |
+| Record          | Sound is recorded. For example, a note-taking app that offers an audio recording mode. An app of this nature might switch its category to playback if it lets people play the recorded notes. | Doesn’t respond to the silence switch. Doesn’t mix with other sounds. Can record in the background.                 |
+| Play and record | Sound is recorded and played, potentially simultaneously. For example, an audio messaging or video calling app.                                                                               | Doesn’t respond to the silence switch. May or may not mix with other sounds. Can record and play in the background. |
+
+
+### Authentication
+### Data Entry
+### Drag and Drop
+### Feedback
+### File Handling
+### Gestures
+### Near Field Communication
+### Undo and Redo
+
+
+
 ## Visual Design
 
 ### Adaptivity and layout
