@@ -298,6 +298,19 @@ Consider using a segmented control in a navigation bar to flatten your app's inf
 ### Search Bars
 
 ### Status Bars
+# Use the system-provided status bar
+- Keep it consistent system-wide.
+# Coordinate the status bar style with your app design
+- Dark status bar goes well above light-colored content, and vice versa
+# Obscure content under the status bar
+- Keep the status bar readable: Blur data beneath, use a navigation bar or display a solid-color image beneath the status bar.
+# Consider temporarily hiding the status bar when displaying full-screen media
+- Reduce user distractions.
+# Avoid permanently hiding the status bar
+- Use a gesture to reveal the status bar if hidden to keep users from having to leave your app to access status bar information.
+# Use the status bar to denote network activity
+- Use the network activity indicators if your application uses the network.
+
 
 ### Tab Bars
 
