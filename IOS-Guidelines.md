@@ -296,6 +296,15 @@ Give text-titled buttons enough room. If your navigation bar includes multiple t
 Consider using a segmented control in a navigation bar to flatten your app's information hierarchy. If you use a segmented control in a navigation bar, do so only at the top level of your hierarchy and be sure to choose accurate back-button titles at lower levels.
 
 ### Search Bars
+Search Bars
+Search bar allows a user to search a large collection of values of typing text into a field. Displayed alone, or in navigation bar or content view. Can be pinned to the navigation bar or collapsible until the user swipes down to reveal it.
+•	Search Bar instead of text field for better appearance
+•	Clear Button that erases the contents
+•	Cancel Button for most dedicated search bars to cancel searches
+•	Use Hints or Placeholder text to help Search and remind the user what should be searched
+•	Shortcuts and other content under The Search bar to allow user to get to that content faster
+Scope Bars
+Help an user refine the search of the search bars, search results should be better than a scope bar included.
 
 ### Status Bars
 # Use the system-provided status bar
