@@ -34,6 +34,7 @@ Manipulation of sound
 
 ### Authentication
 ### Data Entry
+When possible, present choices. Make data entry as efficient as possible. Consider using a picker or table instead of a text field, for example, because it’s easier to choose from a list of predefined options than to type a response.
 ### Drag and Drop
 ### Feedback
 ### File Handling
