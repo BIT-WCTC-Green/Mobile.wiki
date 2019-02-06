@@ -7,7 +7,7 @@
 - Both C# and Java are _Pure_ Object-Oriented Languages
 - Single Inheritance
 
-## Diferences
+## Differences
 - Java will run on _Any_ operating system
 - C# and Java's ability to exchange information
 - C# is a more complex language than Java
