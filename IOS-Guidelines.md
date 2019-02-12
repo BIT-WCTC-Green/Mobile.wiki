@@ -38,6 +38,11 @@ When possible, present choices. Make data entry as efficient as possible. Consid
 ### Drag and Drop
 ### Feedback
 ### File Handling
+* **AutoSave** - Make the user aware that their work is being saved and preserved. AutoSave at regular increments.
+* **Cloud-Based** - Do not provide option to save files locally. Users want files on all devices, and cloud-based storage ensures this.
+* **File Browsing** - Use system document picker. Custom file browsers need to be intuitive, efficient, and graphical.
+* **File Preview** - Allow users to preview documents without leaving your app. See [Quick Look](https://developer.apple.com/design/human-interface-guidelines/ios/system-capabilities/quick-look/).
+* **File Sharing** - Your app can share files with other apps when appropriate. See [Document Provider](https://developer.apple.com/design/human-interface-guidelines/ios/extensions/document-providers/).
 ### Gestures
 ### Near Field Communication
 ### Undo and Redo
