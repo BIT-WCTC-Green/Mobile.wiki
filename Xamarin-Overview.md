@@ -69,10 +69,8 @@ The Activity class defines the following call backs i.e. events. You don't need 
 * **`onStop()`** -  This callback is called when the activity is no longer visible.
 * **`onDestroy()`** -  This callback is called before the activity is destroyed by the system.
 * **`onRestart()`** - This callback is called when the activity restarts after stopping it.
-
 ## Maximizing shared code
 Developing with Xamarin will always include platform specific code, averaging between 15-30%. Using Xamarin Forms reduces this platform specific code by sharing the UI definition.
-
 ### What is sharable?
 In general, a method that does not depend on a platform or device is sharable, including: 
 * Business or processing logic
@@ -80,7 +78,6 @@ In general, a method that does not depend on a platform or device is sharable, i
 * Web service access code
 * Database work
 * Async tasks
-
 ### What is NOT sharable?
 * Accessing system information
 * Accessing files and/or folders on the device
@@ -88,10 +85,6 @@ In general, a method that does not depend on a platform or device is sharable, i
 * Using external devices
 
 Providing an abstraction over the specific API will allow you to call the method from shared code.
-
-
-
-
 # Visual Studio Xamarin Live Player
 Xamarin Live Player is a new tool addition to visual studio that allows windows users to test their app on their phone device. To use this feature you must first have:
 * 2017 Visual Studio
