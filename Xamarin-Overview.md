@@ -37,7 +37,7 @@ The Model-View-Controller (MVC) design pattern assigns objects in an application
 * The Controller mediates between the view and the model, typically via the delegation pattern. In the ideal scenario, the controller entity won’t know the concrete view it’s dealing with. Instead, it will communicate with an abstraction via a protocol. A classic example is the way a UITableView communicates with its data source via the UITableViewDataSource protocol.
 
 ### The View Layer
-When a user interacts with your app, they are interacting with the view layer. The view is considered the “dumb” part of your app, since it shouldn’t contain any business logic. In code terms, you’ll normally see:
+When a user interacts with your app, they are interacting with the view layer. The view is considered the “dumb” part of your app, since it shouldn’t contain any business logic. In addition to points of interaction, the view is responsible for presenting data to the user that has been operated on (or not) from the models and controllers. In code terms, you’ll normally see:
 * UIView subclasses. These range from a basic UIView to complex custom UI controls.
 * A UIViewController (arguably). Since a UIViewController is strongly coupled with its own root UIView and its different cycles (loadView, viewDidLoad), I personally consider it to be part of this layer, but not everyone agrees.
 * Animations and UIViewController transitions.
