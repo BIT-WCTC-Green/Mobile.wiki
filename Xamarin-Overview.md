@@ -1,4 +1,5 @@
 # What is Xamarin?
+
 A Microsoft-owned San Francisco-based software company founded in 2011 by the engineers that created Mono, a cross-platform implementations of the Common Language Infrastructure (CLI) and Common Language Specifications (Microsoft .NET).
 
 ## Visual Studio Tools for Xamarin
