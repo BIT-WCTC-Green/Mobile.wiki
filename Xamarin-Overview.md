@@ -89,12 +89,12 @@ In general, a method that does not depend on a platform or device is sharable, i
 
 Providing an abstraction over the specific API will allow you to call the method from shared code. When you run into a situation where you need to use a platform-specific feature from your shared code, you will need to create an abstraction over the feature. Before you go through that effort however, you should look to see if an abstraction already exists. Here are some good places to look:
 
-*Xamarin.Social	- The Xamarin.Social component provides an abstraction for popular social networking frameworks such as Facebook and Twitter.
-*Xamarin.Auth - Xamarin.Auth provides a cross-platform implementation for client-side OAuth interactions.
-*Xamarin.Mobile - Xamarin.Mobile provides an abstraction for common mobile services such as the camera.
-*Open source plugins - A big list of community-created cross-platform plug-ins.
-*.NET Foundation - The .NET Foundation has a bunch of open-source code.
- *NuGet	- NuGet is the place to find shared binary components
+* Xamarin.Social	- The Xamarin.Social component provides an abstraction for popular social networking frameworks such as Facebook and Twitter.
+* Xamarin.Auth - Xamarin.Auth provides a cross-platform implementation for client-side OAuth interactions.
+* Xamarin.Mobile - Xamarin.Mobile provides an abstraction for common mobile services such as the camera.
+* Open source plugins - A big list of community-created cross-platform plug-ins.
+* .NET Foundation - The .NET Foundation has a bunch of open-source code.
+* NuGet	- NuGet is the place to find shared binary components
 
 # Visual Studio Xamarin Live Player
 Xamarin Live Player is a new tool addition to visual studio that allows windows users to test their app on their phone device. To use this feature you must first have:
