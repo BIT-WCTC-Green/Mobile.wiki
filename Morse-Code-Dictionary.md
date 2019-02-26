@@ -1,3 +1,4 @@
+```C#
 IDictionary<string, string> morse = new Dictionary<string, string>();
 morse.Add(".-", "A");
             morse.Add("-...", "B");
@@ -34,3 +35,4 @@ morse.Add(".-", "A");
             morse.Add("---..", "8");
             morse.Add("----.", "9");
             morse.Add("-----", "0");
+```
