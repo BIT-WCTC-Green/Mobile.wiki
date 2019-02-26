@@ -109,6 +109,23 @@ In Visual Studio close the window with the QR code on it. Click the drop down bo
 ### Step 5:
 In visual studio click the green arrow (or F5) to run the program. Your mobile device will now simulate the app you created on your Windows PC or Mac.
 
+# Installing Xamarin
+## Windows
+Done from Visual Studio installer during initial install or relaunch the installer.
+
+Check Mobile Development with .Net
+
+Apple licensing requires the app be built on a Mac. Instead of compiling from a Mac, Xamarin provides a network connected Mac called the Xamarin Mac Agent to perform the build and simulation. *(Remote login must be enabled on the Mac)*
+
+## Mac
+Latest XCode is required, meaning the latest MacOS is likely required.
+
+Download Xamarin Unified Installer from [Xamarin.com](https://www.xamarin.com) or [Microsoft](https://visualstudio.microsoft.com/xamarin/). Or download Visual Studio for Mac, which includes Android SDK Tools. 
+
+
+
+
+
 # SDK Setup
 I found setting up the SDK as a not very intuitive process.  Here is a step by step link on how to install for visual studio on windows:
 https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-sdk?tabs=vswin
