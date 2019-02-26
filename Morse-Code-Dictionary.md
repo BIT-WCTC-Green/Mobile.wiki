@@ -1,6 +1,8 @@
 ```C#
+//Outside constructor
 IDictionary<string, string> morse = new Dictionary<string, string>();
-morse.Add(".-", "A");
+//Inside constructor
+            morse.Add(".-", "A");
             morse.Add("-...", "B");
             morse.Add("-.-.", "C");
             morse.Add("-..", "D");
