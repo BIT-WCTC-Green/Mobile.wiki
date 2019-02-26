@@ -130,7 +130,10 @@ Apple licensing requires the app be built on a Mac. Instead of compiling from a 
 ## Mac
 Latest XCode is required, meaning the latest MacOS is likely required.
 
-Download Xamarin Unified Installer from [Xamarin.com](https://www.xamarin.com) or [Microsoft](https://visualstudio.microsoft.com/xamarin/). Or download Visual Studio for Mac, which includes Android SDK Tools. 
+Download Xamarin Unified Installer from [Xamarin.com](https://www.xamarin.com) or [Microsoft](https://visualstudio.microsoft.com/xamarin/). Or download Visual Studio for Mac, which includes Android SDK Tools.
+
+## Linux
+Unfortunately there is no current distribution of Xamarin for Linux. According to Miguel de Icaza, a member of the Xamarin team, "The problem with supporting Linux is that we would need to create a self-contained Mono packaging for all of the bits we ship since most Linux distributions are slightly off when it comes to Mono." This is a conscious decision by the dev team and there is no current plan to do so. However, the Wine emulator available to most Linux distributions can be used as a workaround.
 
 
 
