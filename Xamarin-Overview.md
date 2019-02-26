@@ -1,18 +1,45 @@
+# Table of Contents
+1. [What is Xamarin?](#what-is-xamarin)
+   1. [Visual Studio Tools for Xamarin](#visual-studio-tools-for-xamarin)
+   1. [Target All Platforms](#target-all-platforms)
+   1. [Xamarin Offers 100% API Coverage](#xamarin-offers-100-api-coverage)
+   1. [Develop on PC or Mac](#develop-on-pc-or-mac)
+   1. [How Does Xamarin Work?](#how-does-xamarin-work)
+   1. [Apple's MVC Pattern](#apples-mvc-pattern)
+      1. [The View Layer](#the-view-layer)
+      1. [The Controller Layer](#the-controller-layer)
+      1. [The Model Layer](#the-model-layer)
+   1. [Android Activities](#android-activities)
+   1. [Maximizing Shared Code](#maximizing-shared-code)
+1. [Visual Studio Xamarin Live Player](#visual-studio-xamarin-live-player)
+1. [Installing Xamarin](#installing-xamarin)
+   1. [Windows](#windows)
+   1. [Mac](#mac)
+   1. [Linux](#linux)
+1. [SDK Setup](#sdk-setup)
+   1. [Inside the Project to See Each Folder and Its Purpose](#inside-the-project-to-see-each-folder-and-its-purpose)
+   1. [Resources](#resources)
+
+<span id="what-is-xamarin"></span>
 # What is Xamarin?
 
 A Microsoft-owned San Francisco-based software company founded in 2011 by the engineers that created Mono, a cross-platform implementations of the Common Language Infrastructure (CLI) and Common Language Specifications (Microsoft .NET).
 
+<span id="visual-studio-tools-for-xamarin"></span>
 ## Visual Studio Tools for Xamarin
 Deliver native Android, iOS, and Windows apps with a single shared .NET code base.
 
+<span id="target-all-platforms"></span>
 ## Target all platforms
 * Single shared codebase for Android, iOS, and Windows
 * Share code everywhere. Use the same language, APIs and data structures for 75+% of app code across all mobile development platforms.
 
+<span id="xamarin-offers-100-api-coverage"></span>
 ## Xamarin offers 100% API Coverage
 * **Xamarin.IOS -** MapKit, UIKit, iBeacon, CoreGraphics, CoreMotion, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
 * **Xamarin.Android -** Text-to-Speech, Toolbar, Printing Framework, RenderScript, NFC, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
 
+<span id="develop-on-pc-or-mac"></span>
 ## Develop on PC or Mac
 * World-class IDEs on your preferred OS
 * Use Visual Studio, a fully-featured and extensible IDE on Windows. Or, use Visual Studio for Mac, a rich IDE for macOS. Both offer UI designers, efficient code editing, debugging and publishing tools, and more.
@@ -24,11 +51,13 @@ Deliver native Android, iOS, and Windows apps with a single shared .NET code bas
 * **Integrated Development Environment (IDE)** – Xamarin uses Visual Studio for Mac on Mac OS X and Visual Studio on Windows.  
 * **Mobile Cross Platform Support** – Xamarin offers sophisticated cross-platform support for the three major mobile platforms of iOS, Android, and Windows Phone.
 
+<span id="how-does-xamarin-work"></span>
 ## How Does Xamarin Work?
 * Xamarin offers two commercial products: Xamarin.iOS and Xamarin.Android. They’re both built on top of Mono, an open-source version of the .NET Framework based on the published .NET ECMA standards. Mono has been around almost as long as the .NET framework itself, and runs on nearly every imaginable platform including Linux, Unix, FreeBSD, and Mac OS X.
 * On iOS, Xamarin’s Ahead-of-Time ( AOT) Compiler compiles Xamarin.iOS applications directly to native ARM assembly code. On Android, Xamarin’s compiler compiles down to Intermediate Language ( IL), which is then Just-in-Time ( JIT) compiled to native assembly when the application launches.
 * In both cases, Xamarin applications utilize a runtime that automatically handles things such as memory allocation, garbage collection, underlying platform interop, etc.
 
+<span id="apples-mvc-pattern"></span>
 ## Apple’s MVC Pattern
 The Model-View-Controller (MVC) design pattern assigns objects in an application one of three roles: model, view, or controller. The pattern defines not only the roles objects play in the application, it defines the way objects communicate with each other. 
 
@@ -36,6 +65,7 @@ The Model-View-Controller (MVC) design pattern assigns objects in an application
 * The View layer is the face of your app. Its classes are typically reusable, since there aren’t any domain-specific logic in them. For example, a UILabel is a view that presents text on the screen, and it’s easily reusable.
 * The Controller mediates between the view and the model, typically via the delegation pattern. In the ideal scenario, the controller entity won’t know the concrete view it’s dealing with. Instead, it will communicate with an abstraction via a protocol. A classic example is the way a UITableView communicates with its data source via the UITableViewDataSource protocol.
 
+<span id="the-view-layer"></span>
 ### The View Layer
 When a user interacts with your app, they are interacting with the view layer. The view is considered the “dumb” part of your app, since it shouldn’t contain any business logic. In addition to points of interaction, the view is responsible for presenting data to the user that has been operated on (or not) from the models and controllers. In code terms, you’ll normally see:
 * UIView subclasses. These range from a basic UIView to complex custom UI controls.
@@ -43,6 +73,7 @@ When a user interacts with your app, they are interacting with the view layer. T
 * Animations and UIViewController transitions.
 * Classes that are part of UIKit/AppKit, Core Animation and Core Graphics.
 
+<span id="the-controller-layer"></span>
 ### The Controller Layer
 * The controller layer is the least reusable part of your app, because it involves your domain-specific rules. It should be no surprise that what makes sense in your app probably wouldn’t make sense in someone else’s.
 * Usually, you’ll see classes from this layer deciding things like:
@@ -51,6 +82,7 @@ When a user interacts with your app, they are interacting with the view layer. T
 * * What should the next screen be and in what circumstances?
 * * If the app goes to the background, what should be cleaned?
 
+<span id="the-model-layer"></span>
 ### The Model Layer
 * The model layer is not as self-explanatory as it may seem.
 * As you would expect, it will have your model objects, potentially covering most of the layer surface.
@@ -59,6 +91,7 @@ When a user interacts with your app, they are interacting with the view layer. T
 * * **Persistence Code**. You would implement this with Core Data or simply by saving an NSData blob directly to disk.
 * * **Parsing Code**. Any objects that parse network responses and the like should be included in the Model layer as well.
 
+<span id="android-activities"></span>
 ## Android Activities
 The Activity class defines the following call backs i.e. events. You don't need to implement all the callbacks methods. However, it's important that you understand each one and implement those that ensure your app behaves the way users expect.
 
@@ -70,8 +103,11 @@ The Activity class defines the following call backs i.e. events. You don't need 
 * **`onStop()`** -  This callback is called when the activity is no longer visible.
 * **`onDestroy()`** -  This callback is called before the activity is destroyed by the system.
 * **`onRestart()`** - This callback is called when the activity restarts after stopping it.
+
+<span id="maximizing-shared-code"></span>
 ## Maximizing shared code
 Developing with Xamarin will always include platform specific code, averaging between 15-30%. Using Xamarin Forms reduces this platform specific code by sharing the UI definition.
+
 ### What is sharable?
 In general, a method that does not depend on a platform or device is sharable, including: 
 * Business or processing logic
@@ -79,7 +115,6 @@ In general, a method that does not depend on a platform or device is sharable, i
 * Web service access code
 * Database work
 * Async tasks
-
 
 ### What is NOT sharable?
 * Accessing system information
@@ -96,6 +131,7 @@ Providing an abstraction over the specific API will allow you to call the method
 * .NET Foundation - The .NET Foundation has a bunch of open-source code.
 * NuGet	- NuGet is the place to find shared binary components
 
+<span id="visual-studio-xamarin-live-player"></span>
 # Visual Studio Xamarin Live Player
 Xamarin Live Player is a new tool addition to visual studio that allows windows users to test their app on their phone device. To use this feature you must first have:
 * 2017 Visual Studio
@@ -119,7 +155,10 @@ In Visual Studio close the window with the QR code on it. Click the drop down bo
 ### Step 5:
 In visual studio click the green arrow (or F5) to run the program. Your mobile device will now simulate the app you created on your Windows PC or Mac.
 
+<span id="installing-xamarin"></span>
 # Installing Xamarin
+
+<span id="windows"></span>
 ## Windows
 Done from Visual Studio installer during initial install or relaunch the installer.
 
@@ -127,18 +166,17 @@ Check Mobile Development with .Net
 
 Apple licensing requires the app be built on a Mac. Instead of compiling from a Mac, Xamarin provides a network connected Mac called the Xamarin Mac Agent to perform the build and simulation. *(Remote login must be enabled on the Mac)*
 
+<span id="mac"></span>
 ## Mac
 Latest XCode is required, meaning the latest MacOS is likely required.
 
 Download Xamarin Unified Installer from [Xamarin.com](https://www.xamarin.com) or [Microsoft](https://visualstudio.microsoft.com/xamarin/). Or download Visual Studio for Mac, which includes Android SDK Tools.
 
+<span id="linux"></span>
 ## Linux
 Unfortunately there is no current distribution of Xamarin for Linux. According to Miguel de Icaza, a member of the Xamarin team, "The problem with supporting Linux is that we would need to create a self-contained Mono packaging for all of the bits we ship since most Linux distributions are slightly off when it comes to Mono." This is a conscious decision by the dev team and there is no current plan to do so. However, the Wine emulator available to most Linux distributions can be used as a workaround.
 
-
-
-
-
+<span id="sdk-setup"></span>
 # SDK Setup
 I found setting up the SDK as a not very intuitive process.  Here is a step by step link on how to install for visual studio on windows:
 https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-sdk?tabs=vswin
@@ -147,6 +185,7 @@ https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/androi
 MOSH Video About Xamarin - https://www.youtube.com/watch?v=93ZU6j59wL4
 Xamarin's YouTube Channel - https://www.youtube.com/channel/UCe-f02uZgEXdHmHpC3loAQg
 
+<span id="inside-the-project-to-see-each-folder-and-its-purpose"></span>
 ## Inside the Project to see each Folder and its purpose:
 
 * **Properties** – Contains the AndroidManifest.xml file that describes all of the requirements for the Xamarin.Android application, including name, version number, and permissions. The Properties folder also houses AssemblyInfo.cs, a .NET assembly metadata file. It is a good practice to fill this file with some basic information about your application.
@@ -157,6 +196,7 @@ Xamarin's YouTube Channel - https://www.youtube.com/channel/UCe-f02uZgEXdHmHpC3l
 
 * **Resources** – Contains application resources such as strings, images, and layouts. You can access these resources in code through the generated Resource class. The Android Resources guide provides more details about the Resources directory. The application template also includes a concise guide to Resources in the AboutResources.txt file.
 
+<span id="resources"></span>
 ## Resources
 The Resources directory contains four folders named drawable, layout, mipmap and values, as well as a file named Resource.designer.cs.
 
