@@ -72,12 +72,12 @@ One time lookup of a resource entry
 
 The first identifier within a pair of curly braces is the name of the extension. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
 
-Disadvantages of XAML:
-XAML cannot contain code. All event handlers must be defined in a code file.
-XAML cannot contain loops for repetitive processing. (However, several Xamarin.Forms visual objects—most notably ListView —can generate multiple children based on the objects in its ItemsSource collection.)
-XAML cannot contain conditional processing (However, a data-binding can reference a code-based binding converter that effectively allows some conditional processing.)
-XAML generally cannot instantiate classes that do not define a parameterless constructor. (However, there is sometimes a way around this restriction.)
-XAML generally cannot call methods. (Again, this restriction can sometimes be overcome.)
+Disadvantages of XAML:<br>
+XAML cannot contain code. All event handlers must be defined in a code file.<br>
+XAML cannot contain loops for repetitive processing. (However, several Xamarin.Forms visual objects—most notably ListView —can generate multiple children based on the objects in its ItemsSource collection.)<br>
+XAML cannot contain conditional processing (However, a data-binding can reference a code-based binding converter that effectively allows some conditional processing.)<br>
+XAML generally cannot instantiate classes that do not define a parameterless constructor. (However, there is sometimes a way around this restriction.)<br>
+XAML generally cannot call methods. (Again, this restriction can sometimes be overcome.)<br>
  
 `<TextBox x:Name="textBox"/>`<br>
 `<Label Content="{Binding Text, ElementName=textBox}"/>`
