@@ -84,4 +84,17 @@ XAML generally cannot call methods. (Again, this restriction can sometimes be ov
 `<TextBox x:Name="textBox"/>`<br>
 `<Label Content="{Binding Text, ElementName=textBox}"/>`
 
+For some objects you can declare new values using inner text that's used as initialization values for construction. In XAML, this technique and syntax is called initialization text. Conceptually, initialization text is similar to calling a constructor that has parameters. Initialization text is useful for setting initial values of certain structures.
+
+You can set properties on objects that you declared by using object element syntax. There are multiple ways to set properties in XAML:
+
+By using attribute syntax.
+By using property element syntax.
+By using element syntax where the content (inner text or child elements) is setting the XAML content property of an object.
+By using a collection syntax (which is usually the implicit collection syntax).
+
+Setting an attribute value is the typical means by which you set a property value in a markup language, for example in XML or HTML. Setting XAML attributes is similar to how you set attribute values in XML. The attribute name is specified at any point within the tags following the element name, separated from element name by at least one whitespace. The attribute name is followed by an equals sign. The attribute value is contained within a pair of quotes. The quotes can be either double quotes or single quotes so long as they match and enclose the value. The attribute value itself must be expressible as a string. The string often contains numerals, but to XAML, all attribute values are string values until the XAML parser gets involved and does some basic value conversion.
+<Rectangle Name="rectangle1" Width="100" Height="100" Fill="Blue" />
+
+
 
