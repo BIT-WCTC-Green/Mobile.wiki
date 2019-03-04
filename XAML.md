@@ -69,6 +69,8 @@ One time lookup of a resource entry
  Resolve the value of a static property.
 * **x:Null**<br>
  Return null
+* **x:Array**<br>
+ Provides support for XAML to accept arrays of objects.
 
 The first identifier within a pair of curly braces is the name of the extension. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
 
