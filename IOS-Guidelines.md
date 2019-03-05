@@ -337,7 +337,7 @@ Avoid crowding a navigation bar with too many controls. In general, a navigation
 
 Use the standard back button. People know that the standard back button lets them retrace steps through a hierarchy of information. However, if you implement a custom back button, make sure it still looks like a back button, behaves intuitively, matches the rest of your interface, and is consistently implemented throughout your app. If you replace the system-provided back button chevron with a custom image, supply a custom mask image too. iOS uses this mask to animate the button title during transitions.
 
-Don’t include multisegment breadcrumb paths. The back button always performs a single action—returning to the previous screen. If you think people might get lost without the full path to the current screen, consider flattening your app’s hierarchy.
+Don’t include multi segment breadcrumb paths. The back button always performs a single action—returning to the previous screen. If you think people might get lost without the full path to the current screen, consider flattening your app’s hierarchy.
 
 Give text-titled buttons enough room. If your navigation bar includes multiple text buttons, the text of those buttons may appear to run together, making the buttons indistinguishable. Add separation by inserting a fixed space item between the buttons. 
 
@@ -355,15 +355,15 @@ Scope Bars
 Help an user refine the search of the search bars, search results should be better than a scope bar included.
 
 ### Status Bars
-# Use the system-provided status bar
+###### Use the system-provided status bar
 - Keep it consistent system-wide.
-# Coordinate the status bar style with your app design
+###### Coordinate the status bar style with your app design
 - Dark status bar goes well above light-colored content, and vice versa
-# Obscure content under the status bar
+###### Obscure content under the status bar
 - Keep the status bar readable: Blur data beneath, use a navigation bar or display a solid-color image beneath the status bar.
-# Consider temporarily hiding the status bar when displaying full-screen media
+###### Consider temporarily hiding the status bar when displaying full-screen media
 - Reduce user distractions.
-# Avoid permanently hiding the status bar
+###### Avoid permanently hiding the status bar
 - Use a gesture to reveal the status bar if hidden to keep users from having to leave your app to access status bar information.
 # Use the status bar to denote network activity
 - Use the network activity indicators if your application uses the network.
