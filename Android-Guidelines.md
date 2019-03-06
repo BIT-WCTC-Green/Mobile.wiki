@@ -155,18 +155,28 @@ These main procedures help discover various types of quality issues with your ap
 
 
 ### Core Suite
-Navigate to all parts of the app – all screens, dialogs, settings and all user flows
+Navigate to all parts of the app – all screens, dialog's, settings and all user flows
+
 •	App allows for editing or content creation make sure to enter those flows to create or modify content
+
 •	Introduce transient changes in network connectivity, battery function, GPS, system load, etc…
+
 Press Home Key, then relaunch the app
-Switch to another running app and switch back to test app under Recents app switcher
+
+Switch to another running app and switch back to test app under Recent app switcher
+
 Press Back Button 
+
 Rotate device between landscape and portrait orientation at least three times
+
 Test “Running” tab – switch to another app and test app into the background. Setting and check whether the test app has any services running while in the background
+
 Press the power button to put device to sleep and again to wake up
 Lock the device when power button is pressed, Press the power to sleep, then press the Power again to wake, then unlock the device
 Slide-out keyboard, slide the keyboard in and out at least once
+
 Text external display ports
+
 Trigger and observe notifications of all types the app can display
 
 
