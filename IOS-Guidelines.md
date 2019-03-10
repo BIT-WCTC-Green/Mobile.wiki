@@ -46,7 +46,11 @@ When possible, present choices. Make data entry as efficient as possible. Consid
 ### Gestures
 ### Near Field Communication
 ### Undo and Redo
-
+* In many apps you can shake the screen to undo and redo certain operations, such as typing or deleting. When this is done an alert asks the user to confirm or cancel the undo or redo operation.
+* **Briefly and precisely describe the operation to be undone or redone.**
+* **If you use the shake gesture for undo and redo, don’t use it for other actions.**
+* **Provide undo and redo buttons sparingly.**
+* **Perform undo and redo operations in the current context only.**
 
 
 ## Visual Design
