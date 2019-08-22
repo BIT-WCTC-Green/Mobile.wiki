@@ -1,7 +1,7 @@
 
 # Introduction
 ## Similarities:
-- All Objects are References
+- All Objects are References.
 - Garbage Collection
 - Both C# and Java are Type-Safe Languages
 - Both C# and Java are _Pure_ Object-Oriented Languages
