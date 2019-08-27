@@ -1,3 +1,55 @@
+# Xamarin.Forms Requirements
+
+_Platform and development system requirements for Xamarin.Forms_
+
+### Target platforms
+
+Xamarin.Forms applications can be written for the following operating systems:
+* iOS 8 or higher
+* Android 5.0 (API 21) or higher
+* Windows 10 Universal Windows Platform
+
+### Additional platform support
+
+Visit [Xamarin.Forms GitHub](https://github.com/xamarin/Xamarin.Forms/wiki/Platform-Support) for information regarding the status of the following platforms:
+* Samsung Tizen
+* macOS
+* GTK#
+* WPF
+
+### Android
+
+You should have the latest Android SDK Tools and Android API platform installed. You can update to the latest versions using the [Android SDK Manager](https://docs.microsoft.com/en-us/xamarin/android/get-started/installation/android-sdk).
+
+Additionally the target/compile version for Android projects **must** be seet to _Use latest installed platform_. However the minimum version can be set to API 19 so you can continue to support devices that use Android 4.4 and newer. These values are set in the **Project Options**
+
+## Development system requirements
+
+Xamarin.Forms apps can be developed on macOS and Windows. However, Windows and Visual Studio are required to produce Windows versions of the app.
+
+## Mac System requirements
+
+You can use Visual Studio for Mac to develop Xamarin.Forms apps on macOS High Sierra (10.13) or newer. To develop iOS apps, we recommend having at least the iOS 10 SDK and Xcode 9 installed. 
+
+## Windows system requirements
+
+Xamarin.Forms apps for iOS and Android can be built on any Windows installation that supports Xamarin development. This requires Visual Studio 2017 or newer running on Windows 7 or higher. A networked Mac is required for iOS development.
+
+### Universal Windows Platform (UWP)
+
+Developing Xamarin.Forms apps for UWP requires:
+* Windows 10 (latest version recommended, Fall Creators minimum)
+* Visual Studio 2019 recommended (Visual Studio 2017 version 15.8 minimum)
+* [Windows 10 SDK](https://dev.windows.com/downloads/windows-10-sdk)
+
+You can [add a Universal Windows Platform (UWP) App](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/platform/windows/installation/index) to an existing Xamarin.Forms solution at any time.
+
+## Deprecated platforms
+
+These platforms are not supported when using Xamarin.Forms 3.0 or newer:\
+* _Windows 8.1 / Windows Phone 8.1 WinRT_
+* _Windows Phone 8 Silverlight_
+
 # ** NUGET**
 
 An essential tool for any modern development platform is a mechanism through which developers can create, share, and consume useful code. Often such code is bundled into "packages" that contain compiled code (as DLLs) along with other content needed in the projects that consume these packages.
