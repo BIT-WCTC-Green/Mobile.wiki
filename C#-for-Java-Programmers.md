@@ -811,7 +811,7 @@ class IntroToLINQ
     }
 }
 ```
-#Using Enums
+# Using Enums
 Using Enumeration types in both C# and Java are pretty similar, the difference between them simply lies in the syntax. The example below will show the differences.
 ## Java
 ```Java
