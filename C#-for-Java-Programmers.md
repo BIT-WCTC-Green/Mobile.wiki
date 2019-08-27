@@ -613,6 +613,28 @@ class FileIOTest
 }
 ```
 
+## Keyword - Throws
+
+# Java
+You either need to handle an exception or mark the method, using the throws keyword, as one that may throw it.
+
+If you wanted to handle it and then re-throw you can do the following:
+
+```Java
+try
+{
+  // throws an exception
+}
+catch(NullPointerException e)
+{
+  // handles the exception
+  throw;
+}
+```
+
+# C#
+It does not have the throws keyword or an equivalent one, as in Java. If you don't handle the exception, it would keep getting passed off, until it is either caught or if it's not caught it will terminate the program.
+
 # Integration of library-defined types
 C# allows library-defined types to be integrated with existing types and operators by using custom implicit/explicit conversions and operator overloading as illustrated by the following example:
 
