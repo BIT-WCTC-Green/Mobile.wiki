@@ -833,8 +833,13 @@ public class MyClass {
 
 ## C#
 ```C#
-enum Day { Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday };
-Day today = Day.Wednesday;
-Console.WriteLine(today);
-
+public class MyClass
+{
+    enum Day { Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday };
+    public static void Main(string[] args)
+    {
+        Day today = Day.Wednesday;
+        Console.WriteLine(today);
+    }
+}
 ```
