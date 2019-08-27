@@ -811,3 +811,30 @@ class IntroToLINQ
     }
 }
 ```
+#Using Enums
+Using Enumeration types in both C# and Java are pretty similar, the difference between them simply lies in the syntax. The example below will show the differences.
+## Java
+```Java
+public class MyClass { 
+  enum Day{
+    SUNDAY,
+    MONDAY,
+    TUESDAY,
+    WEDNESDAY
+    // etcetera
+  }
+
+  public static void main(String[] args) { 
+    Day today = Day.WEDNESDAY; 
+    System.out.println(today); 
+  } 
+}
+```
+
+## C#
+```C#
+enum Day { Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday };
+Day today = Day.Wednesday;
+Console.WriteLine(today);
+
+```
