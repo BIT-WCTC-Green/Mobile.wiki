@@ -334,12 +334,20 @@ if (i>=0 && i<movies.size()) {}
 # Lambda  Expressions
 * An Anonymous function (function literal, lambda abstraction, or Lambda Expression) is a function definition that is not bound to an identifier. 
 * Often arguments being passed to higher-order functions, or used for constructing the result of a higher-order function that needs to return a function.
+* Can be used to run queries inside of your code, either with or without using a database. To do so you will need to import System.Linq.
+* Using these queries can replace lines of code that would otherwise be an if/if else/else block.
 
 ```C# 
 // the first int is the x' type
 // the second int is the return type
 Func<int,int> foo = x => x*x;
 Console.WriteLine(foo(7));
+
+//lambda query for finding an element using a Color enum
+public List<Object> GetAllObjectsByColor(Color c)
+        {
+            return object.Where(o => o.Color == c).ToList();
+        }
 ```
 
 # Importing Libraries
