@@ -169,9 +169,7 @@ Xamarin can be installed as part of a new Visual Studio 2019 installation, with 
 4. When you are ready to begin Visual Studio 2019 installation, click the Install button in the lower right-hand corner:
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-click-install.png)
 
-If Visual Studio 2019 is already installed, add Xamarin by re-running the Visual Studio 2019 installer to modify workloads (see Modify Visual Studio for details). Next, follow the steps listed above to install Xamarin.
-
-For more information about downloading and installing Visual Studio 2019, see Install Visual Studio 2019.
+If Visual Studio 2019 is already installed, add Xamarin by re-running the Visual Studio 2019 installer to modify workloads. Next, follow the steps listed above to install Xamarin.
 
 Apple licensing requires the app be built on a Mac. Instead of compiling from a Mac, Xamarin provides a network connected Mac called the Xamarin Mac Agent to perform the build and simulation. *(Remote login must be enabled on the Mac)*
 
