@@ -825,6 +825,9 @@ class IntroToLINQ
             where (num % 2) == 0
             select num;
 
+        //The same query can be written using lambda expressions
+        numQuery = numbers.Where(n => n % 2 == 0);
+
         // 3. Query execution.
         foreach (int num in numQuery)
         {
