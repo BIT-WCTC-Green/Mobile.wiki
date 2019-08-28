@@ -243,6 +243,9 @@ false
 true
 ```
 
+### **string vs. System.String
+In C#, the string keyword is an alias for String. Therefore, String and string are equivalent, and you can use whichever naming convention you prefer. The String class provides many methods for safely creating, manipulating, and comparing strings. In addition, the C# language overloads some operators to simplify common string operations.
+
 # Object Creation
 
 ## Java
@@ -909,4 +912,45 @@ class TestArraysClass
         jaggedArray[0] = new int[4] { 1, 2, 3, 4 };
     }
 }
+```
+
+# Indexers
+***
+
+* Indexers enable objects to be indexed in a similar manner to arrays.
+* A `get` accessor returns a value. A `set` accessor assigns a value.
+* The `this` keyword is used to define the indexer.
+* The `value` keyword is used to define the value being assigned by the `set` indexer.
+* Indexers do not have to be indexed by an integer value; it is up to you how to define the specific look-up mechanism.
+* Indexers can be overloaded.
+* Indexers can have more than one formal parameter, for example, when accessing a two-dimensional array.
+
+## C#
+```C#
+using System;
+
+class SampleCollection<T>
+{
+   // Declare an array to store the data elements.
+   private T[] arr = new T[100];
+
+   // Define the indexer to allow client code to use [] notation.
+   public T this[int i]
+   {
+      get { return arr[i]; }
+      set { arr[i] = value; }
+   }
+}
+
+class Program
+{
+   static void Main()
+   {
+      var stringCollection = new SampleCollection<string>();
+      stringCollection[0] = "Hello, World";
+      Console.WriteLine(stringCollection[0]);
+   }
+}
+// The example displays the following output:
+//       Hello, World.
 ```
