@@ -161,9 +161,17 @@ In visual studio click the green arrow (or F5) to run the program. Your mobile d
 
 <span id="windows"></span>
 ## Windows
-Done from Visual Studio installer during initial install or relaunch the installer.
+Xamarin can be installed as part of a new Visual Studio 2019 installation, with the following steps:
+1. Download Visual Studio 2019 Community, Visual Studio Professional, or Visual Studio Enterprise from the Visual Studio page (download links are provided at the bottom).
+2. Double-click the downloaded package to start installation.
+3. Select the Mobile development with .NET workload from the installation screen:
+![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-mobile-dev-workload-sml.png)
+4. When you are ready to begin Visual Studio 2019 installation, click the Install button in the lower right-hand corner:
+![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-click-install.png)
 
-Check Mobile Development with .Net
+If Visual Studio 2019 is already installed, add Xamarin by re-running the Visual Studio 2019 installer to modify workloads (see Modify Visual Studio for details). Next, follow the steps listed above to install Xamarin.
+
+For more information about downloading and installing Visual Studio 2019, see Install Visual Studio 2019.
 
 Apple licensing requires the app be built on a Mac. Instead of compiling from a Mac, Xamarin provides a network connected Mac called the Xamarin Mac Agent to perform the build and simulation. *(Remote login must be enabled on the Mac)*
 
