@@ -16,6 +16,7 @@
    1. [Windows](#windows)
    1. [Mac](#mac)
    1. [Linux](#linux)
+1. [Android Emulator Troubleshoot/ Hardware Acceleration](#accelerate)
 1. [SDK Setup](#sdk-setup)
    1. [Inside the Project to See Each Folder and Its Purpose](#inside-the-project-to-see-each-folder-and-its-purpose)
    1. [Resources](#resources)
@@ -175,6 +176,25 @@ Download Xamarin Unified Installer from [Xamarin.com](https://www.xamarin.com) o
 <span id="linux"></span>
 ## Linux
 Unfortunately there is no current distribution of Xamarin for Linux. According to Miguel de Icaza, a member of the Xamarin team, "The problem with supporting Linux is that we would need to create a self-contained Mono packaging for all of the bits we ship since most Linux distributions are slightly off when it comes to Mono." This is a conscious decision by the dev team and there is no current plan to do so. However, the Wine emulator available to most Linux distributions can be used as a workaround.
+
+<span id="accelerate"></span>
+# Android Emulator Troubleshoot/ Hardware Acceleration
+
+* In the event that an android device is not available for USB connection, Visual Studio offers the convenience of Android emulation. However, as running an emulation may tax the computer's performance, you will need to utilize hardware acceleration on your computer. Without it, the emulation will not run as smoothly or may not run at all when debugging. 
+
+* We can achieve a smooth emulation by utilizing Window's virtualization feature. (Virtualization is the creation of a virtual version of a device, like a server, storage device, or this instance a mobile android device).
+
+* As it is the preferred accelerating hardware, Microsoft's Hyper-V is what should be checked for on the computer first: within the command prompt, enter "systeminfo". At the bottom of the results, if your hardware comes equipped with Hyper-V, you will see next to "Hyper-V Requirements", VM Monitor Mode Extensions, Virtualization Enabled in Firmware, Second Level Address Translation, and Data Execution Prevention Available all set to the value of "YES". 
+
+* At this point, the final step would be to check the Hyper-V option, (along with the Hyper-V platform, Hyper-V Hypervisor, and Hyper-V Services which are found via droplist) within the "Turn Windows features on or off", found by Windows searching Windows features. You will be prompted to restart your computer.
+
+### If HYPER-V is NOT available:
+
+* If the Hyper-V requirements are not present, you can accelerate using HAXM (Intel's Hardware Accelerated Execution Manager). To begin, check to see if you might have it installed by `sc query intelhaxm` within the command prompt. Under the SERVICE_NAME, if you see the name, it's clear that you're already equipped with the hardware accelerator. 
+
+* Otherwise, you'll have to install it via https://github.com/intel/haxm/releases/tag/v7.5.2 .
+
+*Note, you may have to turn on Virtualization via BIOS on your device.
 
 <span id="sdk-setup"></span>
 # SDK Setup
