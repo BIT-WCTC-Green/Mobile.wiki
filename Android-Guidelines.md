@@ -28,7 +28,8 @@
   * Can appear to the left, right, or above the generating element if menu is cut off by the browser or screen edge.
 
 ## Contained Buttons
-Selection:
+
+Selection
 Selection should be obvious to users and recognizable. Selections can show something like a circle being filled in, or color changing darker to indicate that selection is happening. Without an indicator like this it can be difficult for users to know the functionality exists, or how to use it. Selections can be check boxes, radio buttons, or a switch in most cases. Selections can be used to add, delete, share, and do other actions to items within an application.
 
 Mobile
@@ -41,9 +42,6 @@ Desktop
 * Desktops should not display check boxes unless selection mode is activated, unless the menu is only for selecting items. 
 * For example you should only display check boxes if your app is composed mainly of a checklist of items to do and you are checking them off as done.
 * If your app just displays something like music in a playlist it should have no check boxes, unless you select and item first. This could enable the user to select a song, then check more songs they may want to add or delete to their playlist.
-
-
-
 
 Buttons must:
 * Buttons should indicate that they can trigger an action.
