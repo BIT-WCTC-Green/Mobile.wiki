@@ -210,3 +210,9 @@ Review transaction methods and access
 
 ### StrictMode 
 StrictMode is used to test app performance and alerts you if background processes are affected 
+
+# Usability
+## Accessibility
+One part of usability for Android is making apps accessible to people with different disabilities like hearing impairment, loss of vision, broken hand, etcetera.
+_Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of this ahead of time, not as an after thought); 3) Use specific, assistive tools to make things easier
+
