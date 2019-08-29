@@ -216,3 +216,24 @@ StrictMode is used to test app performance and alerts you if background processe
 One part of usability for Android is making apps accessible to people with different disabilities like hearing impairment, loss of vision, broken hand, etcetera.
 _Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of this ahead of time, not as an after thought); 3) Use specific, assistive tools to make things easier
 
+ 
+# Material Environment 
+Material Design reflects the qualities of the real world. So, whatever you have in mind for designing, consider what it would actually look like and how you would interact with it if there were a physical model that you were dealing with. 
+### Depth 
+Just as in real life, material deals with 3 dimensions of depth, x,y, and z. 
+The x and y dimensions can be manipulated, but always treat the z dimension as a uniform size. DO NOT make things "deeper" or thicker. Imagine dealing with pieces of paper: if you want something to appear on top, the paper would be stacked atop the others. That's what Material Design is shooting for. 
+
+*Additionally, resist the urge to add artificial shadows to make something appear to be "on top".Don't try to use shadows if you're not elevating a surface.
+
+### Attributes
+material surfaces behave like rigid surfaces (that remain the same size), are Stretchable(use your imagination), and are Pannable (surface pans across content until limit is set,then it behaves like a rigid object)
+ 
+### Layout
+3 things you should focus on are predictability (user shouldn't have to think twice about where to find things), Consistency, and Responsiveness. More over, the grid layout is similar to CSSGRID: where you have columns, and gutters. Unlike cssgrid however, you don't have the rows (at least explicitly). The rows are created by manipulating the gutters and having them split the columns horizontally. 
+##spacing
+the grid should follow an 8dp grid--to translate well to mobile, tablet, or desktop. 
+- use 4dp for iconography, typography, and other similar components. 
+
+
+
+
