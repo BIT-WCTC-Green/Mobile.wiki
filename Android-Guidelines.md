@@ -249,6 +249,28 @@ material surfaces behave like rigid surfaces (that remain the same size), are St
 the grid should follow an 8dp grid--to translate well to mobile, tablet, or desktop. 
 - use 4dp for iconography, typography, and other similar components. 
 
+## Color
+Needs to be applied to UI elements in a meaningful way.
 
+### Consistency
+Color should be consistent and compatible with the brand its representing.
 
+### Distinction
+Color should be used in a way that elements are distant by having sufficient contrast.
 
+### Intentionality
+Color should be used purposefully to convey a meaning by way of relationship between elements.
+
+### Dark Theme Principles
+
+- Darken with grey
+Dark grey should be used, rather than black, for elevation when a wide range of depth is needed.
+
+- Color with accents
+Colored accents should be limited as the majority of space should be dark surfaces.
+
+- Conserve energy
+Reduce the use of light pixels in order to conserve battery life.
+
+- Enhanced accessibility
+Accessibility color contrast standards must be met in order to accommodate users with low vision.
