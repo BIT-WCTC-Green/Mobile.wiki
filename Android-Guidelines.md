@@ -231,7 +231,26 @@ StrictMode is used to test app performance and alerts you if background processe
 One part of usability for Android is making apps accessible to people with different disabilities like hearing impairment, loss of vision, broken hand, etcetera.
 _Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of this ahead of time, not as an after thought); 3) Use specific, assistive tools to make things easier
 
- 
+# Assistive technology
+Assistive technology helps increase, maintain, or improve the funcitonal capabilities of individuals with disabilities, through devices like screen readers, magnification tools, and hearing aids.
+
+## Screen readers
+A **screen reader** is a program that uses a braille display or reads text aloud, such as Google's screen reader [TalkBack](https://support.google.com/accessibility/android/answer/6283677?hl=en&amp;ref_topic=3529932). Content can be labelled for those who use screen readers or experience a text-only version of your UI.
+
+### Navigation with a screen reader
+Screen readers give users multiple ways to navigate a screen, including:
+* **Explore by touch:** Touch interface screen readers allow users to run their finger over the screen to hear what is directly underneath. This provides the user a quick sense of an entire interface. Or the user can quickly move to a UI element from muscle memory. In TalkBack, this feature is called “explore by touch”. To select an item, the user double taps.
+* **Linear navigation:** Users may also move focus by swiping backwards or forwards on screen to read pages linearly, from top to bottom. This allows users to hone in on certain elements. In TalkBack, this is called linear navigation.
+
+Users can switch between both “explore by touch” and “linear navigation” modes.
+
+### Navigation by landmark
+Some assistive technologies allow users to navigate between page landmarks, such as headings, when these landmarks use the appropriate semantic markup.
+
+## Directional controllers
+
+Hardware or software directional controllers (such as a D-pad, trackball, or keyboard) allow users to jump from selection to selection in a linear fashion.
+
 # Material Environment 
 Material Design reflects the qualities of the real world. So, whatever you have in mind for designing, consider what it would actually look like and how you would interact with it if there were a physical model that you were dealing with. 
 ### Depth 
