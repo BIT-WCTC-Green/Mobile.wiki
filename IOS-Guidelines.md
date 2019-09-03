@@ -951,3 +951,6 @@ If your toolbar includes multiple buttons, the text of those buttons may appear 
 **Include closed captions and audio descriptions.** Closed captions allow the deaf and hard-of-hearing to perceive spoken dialogue and other audible content in videos.
 
 **Use sufficient color contrast ratios.** Strive for a minimum contrast ratio of 4.5:1, although 7:1 is preferred because it meets more stringent accessibility standards.
+
+## Multitasking
+All IOS apps need to be able to quickly switch to different apps altogether because of multitasking. An app written for IOS should be able to "pause" to be in the background once views are switched. Along with this, the app should be able to do split view on iPads with other apps by not taking up too much CPU, memory, screen space, or other system resources. **Be prepared for interruptions** and keep in mind that the app should be able to resume when the user is ready, be adaptable for different view sizes, and adjust volume appropriately- that means if the user gets a call while the app is running, stop the app audio for the call and resume when it is over.
