@@ -244,10 +244,26 @@ The x and y dimensions can be manipulated, but always treat the z dimension as a
 material surfaces behave like rigid surfaces (that remain the same size), are Stretchable(use your imagination), and are Pannable (surface pans across content until limit is set,then it behaves like a rigid object)
  
 ### Layout
+Understanding layout - Material Design layouts encourage consistency across platforms, environments and screen sizes by using uniform elements and spacing.
+
 3 things you should focus on are predictability (user shouldn't have to think twice about where to find things), Consistency, and Responsiveness. More over, the grid layout is similar to CSSGRID: where you have columns, and gutters. Unlike cssgrid however, you don't have the rows (at least explicitly). The rows are created by manipulating the gutters and having them split the columns horizontally. 
-##spacing
+## spacing
 the grid should follow an 8dp grid--to translate well to mobile, tablet, or desktop. 
 - use 4dp for iconography, typography, and other similar components. 
+
+## Pixel Density
+Screen density = Screen width or height in pixels/ Screen width or height in inches.
+
+Density-independent pixels, often written as dp but pronounced "dips" are flexible units that scale to have uniform dimensions on any screen. They provide a flexible way to accommodate a design across platforms.
+
+## Scalable pixels(sp)
+serve the same purpose as density-independent pixels, but for fonts. The primary reason difference between an sp and a dp is to preserve a user's font settings. Users who have larger text settings for accessibility will see font sizes match their text size preferences.
+
+### Responsive layout grid 
+The responsive layout grid adapts to screen size and orientation ensuring consistency across layouts.
+
+## breakpoints 
+a breakpoint is the range of predetermined screen sizes that have specific layout requirements. At a given breakpoint range, the layouts adjust to suit the screen size and orientation.
 
 ## Color
 Needs to be applied to UI elements in a meaningful way.
