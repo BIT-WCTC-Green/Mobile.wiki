@@ -263,14 +263,10 @@ Color should be used purposefully to convey a meaning by way of relationship bet
 
 ### Dark Theme Principles
 
-- Darken with grey
-Dark grey should be used, rather than black, for elevation when a wide range of depth is needed.
+- Darken with grey - Dark grey should be used, rather than black, for elevation when a wide range of depth is needed.
 
-- Color with accents
-Colored accents should be limited as the majority of space should be dark surfaces.
+- Color with accents - Colored accents should be limited as the majority of space should be dark surfaces.
 
-- Conserve energy
-Reduce the use of light pixels in order to conserve battery life.
+- Conserve energy - Reduce the use of light pixels in order to conserve battery life.
 
-- Enhanced accessibility
-Accessibility color contrast standards must be met in order to accommodate users with low vision.
+- Enhanced accessibility - Accessibility color contrast standards must be met in order to accommodate users with low vision.
