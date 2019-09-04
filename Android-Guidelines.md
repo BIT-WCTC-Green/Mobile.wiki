@@ -308,3 +308,173 @@ Color should be used purposefully to convey a meaning by way of relationship bet
 - Conserve energy - Reduce the use of light pixels in order to conserve battery life.
 
 - Enhanced accessibility - Accessibility color contrast standards must be met in order to accommodate users with low vision.
+
+
+# Components
+
+## Image Lists
+Image lists represent a collection of items in a repeated pattern. They help improve the visual comprehension of the content they hold.
+#### Actions
+Image lists items may be tapped, dragged, filtered, or sorted.
+
+### Types
+* Standard image lists are best for items of equal importance. They have a uniform container size, ratio, and padding.
+* Quilted image lists emphasize certain items over others in a collection. They create hierarchy using varied container sizes and ratios.
+* Woven image lists facilitate the browsing of peer content. They display content in containers of varying ratios to create a rhythmic layout.
+* Masonry image lists facilitate the browsing of uncropped peer content. Container heights are sized based on the image size.
+
+### Anatomy
+Image lists are comprised of containers that are set at a certain aspect ratio. Each item in an image list can display optional text and iconography below or above the image container.
+* Image container - The image container displays an image list item’s image or illustration.
+* Text Labels (optional) - Text labels display one line of text related to an image list item.
+* Actionable Iconography (optional) - Actionable iconography can represent related actions.
+* Text Protection (optional) - Text protection is a semi-opaque scrim placed in front of imagery to keep text above it legible.
+* Image list item - Image list items represent individual items in an image list.
+
+
+## Lists
+Lists are a continuous group of text or images. They are composed of items containing primary and supplemental actions, which are represented by icons and text.
+
+### Types
+* Single-line list - contains maximum of one line of text
+* Two-line list - contains maximum of two lines of text
+* Three-line list - contains maximum of three lines of text
+
+### Anatomy
+Lists are optimized for reading comprehension. A list consists of a single continuous column of subdivisions called rows that contain items of content.
+* List
+* Row
+* List item content
+
+
+## Menus
+A menu displays a list of choices on a temporary surface. They appear when users interact with a button, action, or other control.
+
+### Types
+Menus allow users make a selection from multiple options. They are less prominent and take up less space than selection controls, such as a set of radio buttons.
+* Dropdown menus - Dropdown menus display a list of options, triggered by an icon, button, or action. Their placement varies based on the element that opens them.
+* Exposed dropdown menus - Exposed dropdown menus display the currently selected menu item above the list of options. Some variations can accept user-entered input.
+
+### Anatomy
+Menus display lists of related options (which can be grouped together) as well as unrelated options. Menus appear when a user taps an interactive UI element such as an icon, button, action, or content, such as selected items or text.
+
+
+## Navigation drawer
+Navigation drawers provide access to destinations and app functionality, such as switching accounts. They can either be permanently on-screen or controlled by a navigation menu icon.
+
+### Types
+* Standard drawer - Standard navigation drawers allow users to simultaneously access drawer destinations and app content. They are often co-planar with app content and affect the screen’s layout grid.Standard drawers can be permanently visible or opened and closed by tapping a navigation menu icon. They can be used on tablet and desktop only. On mobile, modal drawers are used instead.
+
+### Anatomy
+Navigation drawers contain a list embedded within a sheet. They can be enhanced with headers and dividers to organize longer lists.
+
+
+## Pickers
+Date pickers let users select a date or range of dates. They should be suitable for the context in which they appear.
+Date pickers can be embedded into:
+* Dialogs on mobile
+* Text field dropdowns on desktop
+
+### Types
+* Mobile date input pickers - Mobile date input pickers allow the manual entry of dates using the numbers on a keyboard. Users can input a date or a range of dates in a dialog.
+* Desktop date pickers - Desktop date pickers allow the selection of a specific date and year. The desktop date picker displays a date input field by default, and a dropdown calendar appears when the user taps on the input field. The user can interact with either form of date entry. Desktop date pickers are ideal for navigating dates in both the near future (or past) and the distant future (or past), as they provide multiple ways to select dates.
+
+
+## Progress indicators
+Progress indicators inform users about the status of ongoing processes, such as loading an app, submitting a form, or saving updates. They communicate an app’s state and indicate available actions, such as whether users can navigate away from the current screen.
+
+### Types
+#### Linear and circular
+Material Design offers two visually distinct types of progress indicators: linear and circular progress indicators. Only one type should represent each kind of activity in an app. For example, if a refresh action displays a circular indicator on one screen, that same action shouldn’t use a linear indicator elsewhere in the app.
+
+### Anatomy
+Linear progress indicators are composed of two required elements:
+* Track - The track is a fixed width rule, with set boundaries for the indicator to travel along.
+* Indicator - The indicator animates along the length of the track.
+
+
+## Selection controls
+Selection controls allow users to complete tasks that involve making choices such as selecting options, or switching settings on or off. Selection controls are found on screens that ask users to make decisions or declare preferences such as settings or dialogs.
+
+### Types
+* Radio buttons - Use radio buttons to select a single option from a list or expose all available options
+* Checkboxes - Use checkboxes to select one or multiple items from a list, present a list containing sub-selections or to turn an option on or off
+* Switches - Use switches to toggle a single option on or off, or immediately activate or deactivate something
+
+
+## Sheets: bottom
+Bottom sheets are surfaces containing supplementary content that are anchored to the bottom of the screen.
+
+### Types
+* Standard bottom sheets display content that complements the screen’s primary content. They remain visible while users interact with the primary content.
+* Modal bottom sheets are an alternative to inline menus or simple dialogs on mobile and provide room for additional items, longer descriptions, and iconography. They must be dismissed in order to interact with the underlying content.
+* Expanding bottom sheets provide a small, collapsed surface that can be expanded by the user to access a key feature or task. They offer the persistent access of a standard sheet with the space and focus of a modal sheet.
+
+
+## Sheets: side
+Side sheets are surfaces containing supplementary content that are anchored to the left or right edge of the screen.
+
+### Types
+* Standard side sheets - Display content that complements the screen’s primary content. They remain visible while users interact with primary content.
+* Modal side sheets - Used on mobile instead of standard side sheets, due to limited screen size. They can display the same types of content as standard side sheets, but must be dismissed in order to interact with the underlying content
+
+
+## Sliders
+Sliders reflect a range of values along a bar, from which users may select a single value. They are ideal for adjusting settings such as volume, brightness, or applying image filters.
+
+Sliders can have icons on both ends of the bar that reflect a range of values.
+
+#### Immediate effects
+Changes made with sliders are immediate, allowing a user to make slider adjustments until finding their preference. They shouldn’t be paired with settings that have even minor delays in providing user feedback.
+
+#### Current state
+Sliders reflect the current state of the settings they control.
+
+### Types
+* Continuous sliders - Continuous sliders allow users to select a value along a subjective range.
+* Discrete sliders - Discrete sliders can be adjusted to a specific value by referencing its value indicator. Possible selections may be organized through the use of tick marks, which a slider thumb will snap to (or to which an input will round up or down).
+
+### Anatomy
+* Track - The track shows the range available for user selection. For left-to-right (LTR) languages, the smallest value appears on the far left, and the largest value on the far right. For right-to-left (RTL) languages this orientation is reversed, with the smallest value on the far right and the largest value on the far left.
+* Thumb - The thumb slides along the track, displaying the selected value through its position.
+* Value label (optional) - A value label displays the currently selected, specific numerical value.
+* Tick mark (optional) - Tick marks represent predetermined values to which the user can move the slider.
+
+
+## Snackbars
+Snackbars inform users of a process that an app has performed or will perform. They appear temporarily, towards the bottom of the screen. They shouldn’t interrupt the user experience, and they don’t require user input to disappear.
+#### Frequency
+Only one snackbar may be displayed at a time.
+#### Actions
+A snackbar can contain a single action. Because they disappear automatically, the action shouldn’t be “Dismiss” or “Cancel.”
+
+
+## Tabs
+Tabs organize and allow navigation between groups of content that are related and at the same level of hierarchy.
+####Tabs in a set
+Each tab should contain content that is distinct from other tabs in a set. For example, tabs can present different sections of news, different genres of music, or different themes of documents.
+
+### Types
+* Fixed tabs - Fixed tabs display all tabs on one screen, with each tab at a fixed width. The width of each tab is determined by dividing the number of tabs by the screen width. They don’t scroll to reveal more tabs; the visible tab set represents the only tabs available.
+* Scrollable tabs - Scrollable tabs are displayed without fixed widths. They are scrollable, such that some tabs will remain off-screen until scrolled.
+
+
+## Text fields
+Text fields allow users to enter text into a UI. They typically appear in forms and dialogs.
+
+### Types
+Text fields come in two types:
+* Filled text fields
+* Outlined text fields
+Both types of text fields use a container to provide a clear affordance for interaction, making the fields discoverable in layouts.
+
+
+## Tooltips
+When activated, tooltips display a text label identifying an element, such as a description of its function.
+
+### Behavior
+A tooltip is displayed upon tapping and holding a screen element or component (on mobile) or hovering over it (desktop). Continuously display the tooltip as long as the user long-presses or hovers over the element.
+#### Timing
+Display the tooltip for 1.5 seconds. If the user takes another action before that time ends, the tooltip will disappear.
+#### Motion
+Over 150ms, tooltips fade in and scale up using the deceleration curve. They fade out over 75ms.
