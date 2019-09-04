@@ -11,6 +11,7 @@
 
 ## Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
+* Multiple forms of navigation should not be used in conjunction with each other (such as having one bottom navigation menu and a separate right menu). A common exception to this is having a "more" icon in the app bar which open a side pane that includes further options.
 
 ## Menus
 ##### Menu Principles
@@ -26,6 +27,7 @@
 * Position - Relative to the edge of the screen or browser.
   * Usually appears next to (or in front of) the element that generated their display.
   * Can appear to the left, right, or above the generating element if menu is cut off by the browser or screen edge.
+* Menu should not be activated by a button placed away from it (a button on the right should not open a side menu on the left)
 
 ## Contained Buttons
 
@@ -74,6 +76,7 @@ A contained button is assigned values for a specific color, shape, and type fami
 ### Anatomy
 1. Container
 2. Icon
+  * Non-standard icons should not be used (do not use a settings icon to access the homepage content)
 
 ## Notifications
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
