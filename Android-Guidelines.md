@@ -78,6 +78,11 @@ A contained button is assigned values for a specific color, shape, and type fami
 2. Icon
   * Non-standard icons should not be used (do not use a settings icon to access the homepage content)
 
+Positioning:
+When present, FABs are displayed on bottom app bars in one of two ways:
+* Overlap: The FAB is at a higher elevation than the bottom app bar, and has no effect on the bar’s shape.
+* Inset: The FAB is at the same elevation as the bottom app bar, and the bar shape transforms to let the FAB dock in a notch carved into the bottom app bar.
+
 ## Notifications
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
 * Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
