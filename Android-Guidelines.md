@@ -312,6 +312,179 @@ Color should be used purposefully to convey a meaning by way of relationship bet
 
 # Components
 
+## App bars: bottom
+#### Usage
+Bottom app bars are 
+* Actionable - highlight important screen actions and raise awareness of the floating action button
+* Flexible - its layout and actions change based on the needs of the screen
+* Ergonomic - easy to reach from a handheld position on a mobile device
+
+When to use: 
+* Bottom app bars should be used for mobile devices only, access to a bottom navigation drawer, and screens with two to five actions.
+* Bottom app bars shouldn't be used for apps with a bottom navigation bar and screens with one or no actions.
+
+#### Anatomy
+Bottom app bars have three different layouts based on the presence of a FAB (floating action button) and its position in the bar.
+* Centered FAB: Use buttom app bars on home screens that feature a navigation menu control and a prominent action (such as a FAB). A minimum of one and a maximum of two additional actions can be placed on the opposite side of the bar.
+* End FAB: Use a FAB on secondary screens that require a floating action button and three to four additional actions.
+* No FAB: When no floating action button is needed, the bottom app bar  can accommodate a navigation menu icon and up to four actions aligned on the opposite edge.
+* Landscape: Actions remain aligned to screen edges for easy handheld access.
+
+#### Behavior
+* Elevation: The bottom app bar can be covered by keyboards and other temporary surfaces. If your app requires frequent obstruction of the bar, another component should be used instead. Do not attach a bottom app bar to the top of those components.
+* Placement: 
+  * Navigation: Provide navigation outside of a bottom app bar that allows users to return to the previous app screen. Do not place navigation actions in a bottom app bar, as they can be covered by temporary surfaces (such as keyboards).
+  * Pairing with a top app bar:
+    - Place a single navigation menu control in a bottom app bar (for reachability)
+    - Place a single overflow menu control as the trailing action
+    - Place actions, like Search, in a consistent location throughout the app
+    - Place destructive actions, such as “Delete,” in the top app bar
+  * Snackbars: To avoid obstruction, snackbars and toasts should animate in place vertically above a bottom app bar. 
+
+## App bars: top
+The top app bar displays information and actions relating to the current screen.
+
+#### Usage
+Top app bars are:
+* Persistent - appear at the top of each screen in an app, and can disappear upon scroll
+* Guiding - provide a reliable way to guide users through an app
+* Consistent - have a consistent position and content to increase familiarity
+
+Types:
+* Regular 
+* Contextual action bar: provide actions for selected items
+
+#### Anatomy
+The recommended placement of elements in a top app bar for left-to-right languages is:
+* Place navigation on the far left
+* Place any titles to the right of navigation
+* Place contextual actions to the right of navigation
+* Place an overflow menu (if used) to the far right
+
+The bar holds the content of the top app bar. A variety of bar heights are available:
+* Regular
+* Prominent: recommended for longer titles or image use because they provide more space 
+* Dense (Desktop only)
+* Prominent dense (Desktop only)
+
+Navigation icon (optional) usually aligned on the left of the bar. It can take any of the following forms:
+* A menu icon, which opens a navigation drawer
+* An up arrow, which navigating up an app’s hierarchy
+* A back arrow, which returns to the previous screen
+
+Titles (optional) are left-aligned on desktop and can be used to describe:
+* The screen a user is currently on
+* The section the user is currently in
+* The app being used
+
+Action items and overflow menu (optional) are placed on the right side of an app bar, either as icons or in an overflow menu. 
+
+#### Contextual action bar
+A top app bar can transform into a contextual action bar to provide contextual actions to selected items. 
+When a top app bar transforms into a contextual action bar, the following changes occur:
+* The bar color changes
+* Navigation icon is replaced with a close icon
+* Top app bar title text converts to contextual action bar text
+* Top app bar actions are replaced with contextual actions
+Upon closing, the contextual action bar transforms back into a top app bar.
+
+Anatomy: 
+* Close button (instead of a navigation icon)
+* Contextual title
+* Contextual actions
+* Overflow menu (optional)
+
+## Backdrop
+A backdrop appears behind all other surfaces in an app, displaying contextual and actionable content.
+
+#### Usage
+A backdrop is composed of two surfaces: a back layer and a front layer. The back layer displays actions and context, and these control and inform the front layer’s content.
+
+A backdrop is:
+* Relevant - Its back layer is persistent, displaying controls and content that relate to the front layer.
+* Immediate - Its back layer can be accessed from any scroll position.
+* Contextual - focus attention on one layer at a time
+
+#### Anatomy
+* Back layer: contains components for navigation or filtration, such as navigation, steppers, text fields or selection controls.
+* Front layer: can contain browsing components, such as text lists, image lists, cards, or text.
+* Subheader (optional): a fixed area on the front layer that contains a title and optional iconography.
+
+## Banners
+
+#### Usage
+* A banner displays a prominent message and provides actions for users to address (or dismiss the banner). It requires a user's action to be dismissed.
+* Banners should be displayed at the top of the screen, below a top app bar. They are persistent and nonmodal, allowing the user to either ignore them or interact with them at any time.
+* Banners are
+  * Appropriately interruptive - their level of interruption should match the information they contain and the context in which they appear.
+  * Clear - communicate a succinct message and what will happen if users interact with them
+  * Focused - contain a single message and specific actions a user can take
+
+#### Anatomy
+* Supporting illustration (optional)
+* Container: is rectangular, extending the full width of a layout. The container should be placed in a consistent and prominent location throughout an app, sharing the same elevation as screen content.
+* Text: communicates a change or error within an app.
+* Buttons: must be labeled with texts which represent the banner's action.
+
+#### Placement
+1. Banners and top bars
+Banners are placed at the top of the screen below the top app bar. They can be fixed, or scroll with content, depending on the environment:
+* On mobile, they scroll off-screen with content, at the same elevation as app content.
+* On desktop, they remain fixed at the top of the screen, at the same elevation as the top app bar.
+2. Banners and persistent search
+When a banner appears with a persistent search bar, it’s placed below the search bar.
+3. Banners and bottom navigation
+When bottom navigation is present, banners should remain at the top of the screen.
+4. Banners in wide layouts
+Banners in wide layouts span the entire width of the screen. They appear at the same elevation as the top app bar and remain on screen while content scrolls.
+5. Banners and pannable content
+Banners remain on screen when scrolling pannable content.
+
+## Bottom navigation
+#### Usage
+* Bottom navigation bars display three to five destinations at the bottom of a screen. Each destination is represented by an icon and an optional text label. When a bottom navigation icon is tapped, the user is taken to the top-level navigation destination associated with that icon.
+
+* Bottom navigations are 
+  * Ergonomic - easy to reach on a handheld mobile device
+  * Consistent - appears at the bottom of every screen when used
+  * Related - Its destinations should be of equal importance.
+
+* When to use
+Bottom navigation should be used for:
+  * Top-level destinations that need to be accessible from anywhere in the app
+  * Three to five destinations
+  * Mobile or tablet only
+Bottom navigation shouldn’t be used for:
+  * Single tasks, such as viewing a single email
+  * User preferences or settings
+
+#### Anatomy 
+* Container
+* Inactive icon
+* Inactive text label
+* Active icon
+* Active text label
+
+#### States
+Bottom navigation destinations may be active, inactive, focused or pressed.
+
+Bottom navigation uses opacity and text to show when a destination is active. States are used to show pressed, focused, and unselected states.
+
+Inactive destination states are represented with reduced opacities; active states have full opacity.
+
+
+## Cards 
+#### Usage
+* Cards are surfaces that display content and actions on a single topic.
+* They should be easy to scan for relevant and actionable information. Elements, like text and images, should be placed on them in a way that clearly indicates hierarchy.
+* Cards are
+  * Contained - identifiable as a single, contained unit
+  * Independent - can stand alone, without relying on surrounding elements for context
+  * Individual - It cannot merge with another card, or divide into multiple cards.
+
+#### Anatomy 
+The card container is the only required element in a card. Other optional elements are thumbnail, header text, subhead, media, supporting text, buttons, and icons.
+
 ## Image Lists
 Image lists represent a collection of items in a repeated pattern. They help improve the visual comprehension of the content they hold.
 #### Actions
