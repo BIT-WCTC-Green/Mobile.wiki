@@ -14,6 +14,10 @@ An Apple stylus
 
 * Support expected behaviors, for mark-making and drawing
 * Determine between Apple Pencil interaction and finger touch
+* Allow users to use the pen right when it's connected, without the need for clicking a button. People should also have no need to switch from pen to finger when using the apple pen, and controls should respond to the pen in the same manner as a finger.
+* Applications that use the apple pen should use the tilt, force, and orientation information to determine how the user wishes to draw with it.
+* Controls for the pen should be placed at the top of the screen to avoid interference with either hand.
+* Users with the pen should be able to double-tap in order to switch between the tools they use with the pen. For example, being able to switch colors or between eraser and drawing mode.
 
 ### Audio
 Manipulation of sound 
