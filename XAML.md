@@ -96,5 +96,21 @@ By using a collection syntax (which is usually the implicit collection syntax).
 Setting an attribute value is the typical means by which you set a property value in a markup language, for example in XML or HTML. Setting XAML attributes is similar to how you set attribute values in XML. The attribute name is specified at any point within the tags following the element name, separated from element name by at least one whitespace. The attribute name is followed by an equals sign. The attribute value is contained within a pair of quotes. The quotes can be either double quotes or single quotes so long as they match and enclose the value. The attribute value itself must be expressible as a string. The string often contains numerals, but to XAML, all attribute values are string values until the XAML parser gets involved and does some basic value conversion.
 <Rectangle Name="rectangle1" Width="100" Height="100" Fill="Blue" />
 
+## Shared Resources
+In XAML, sometimes we want certain objects to have to same property settings without having to rewrite the value over and over again. For example, if we have 5 buttons on the page and want to test out different colors for the buttons, if you assign a color to each, in order to change the color you would have to go back to each and rewrite the color 5 times.
+
+Instead of this, use shared resources like the example below where we define the color red and the key to access this color is _textColor_.
+```XAML
+<ContentPage.Resources>
+    <ResourceDictionary>
+        <Color x:Key="textColor">Red</Color>
+    </ResourceDictionary>
+</ContentPage.Resources>
+```
+Now we can use the key with each button and if we want to change the color, it only needs changing in the key above!
+```XAML
+<Button Text="Do this!"
+      TextColor="{StaticResource textColor}"/>
+```
 
 
