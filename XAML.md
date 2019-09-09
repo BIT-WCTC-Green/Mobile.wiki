@@ -109,7 +109,15 @@ Instead of this, use shared resources like the example below where we define the
 ```
 Now we can use the key with each button and if we want to change the color, it only needs changing in the key above!
 ```XAML
-<Button Text="Do this!"
+<Button Text="First button!"
+      TextColor="{StaticResource textColor}"/>
+<Button Text="Second button!"
+      TextColor="{StaticResource textColor}"/>
+<Button Text="Third button!"
+      TextColor="{StaticResource textColor}"/>
+<Button Text="Fourth button!"
+      TextColor="{StaticResource textColor}"/>
+<Button Text="Fifth button!"
       TextColor="{StaticResource textColor}"/>
 ```
 
