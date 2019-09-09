@@ -9,6 +9,17 @@ Sensors that detect how deeply users press the display
 * "Peek and Pop" allows previews of images and links
 * On a Live Photo, 3D Touch plays the video and sound
 
+### Haptics
+Enhances the users experience by interacting with their sense of touch. It can be used to confirm a transaction in cooperation with audio and visual feedback.
+
+Using standard UI elements(switches, sliders, and pickers) will use Apple's default haptics.
+
+* Avoid confusing the user by using haptics to reinforce a cause-and-effect relationship.
+* Haptics should be used to compliment the app's other feedback.
+* They should be used sparingly for significant interactions.
+* Make sure they are used consistently.
+* Allow the user to turn them off.
+
 ### Apple Pencil
 An Apple stylus 
 
