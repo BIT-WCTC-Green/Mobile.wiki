@@ -672,3 +672,14 @@ A tooltip is displayed upon tapping and holding a screen element or component (o
 Display the tooltip for 1.5 seconds. If the user takes another action before that time ends, the tooltip will disappear.
 #### Motion
 Over 150ms, tooltips fade in and scale up using the deceleration curve. They fade out over 75ms.
+
+# Android for Auto
+### While this realm of guidelines are meant for app usage on the road, there are some principles that translate well into standard mobile apps as well. 
+Android auto aims to simplify the interface and standardize user interaction with voice actions to minimize distraction and prevent incidents. This can translate to other forms of transportation and mobility. 
+### Audio 
+Within Audio app anatomy, (which is the most relevant to be found in other structures), the main consumption view refers to the view that is displayed when playing media. 
+There is a standard for placing the Primary and Secondary action cards (the set of controls to the display view)
+* Typical media app controls include Play/Pause, Previous, and Next in specific locations.
+* Play/Pause belongs dead center, Next to the right, Previous to the left, and if there are additional controls, they are to be placed in the far right position triggered by an overflow button (indicated by vertical ellipses). 
+
+The secondary action card contains features of up to four actions. They include a thumbs up/down, and a means for the driver to return to the primary action card if both cards aren't accessible on the display view. 
