@@ -427,3 +427,17 @@ Binding Mode
 Discover how the binding mode can control the flow of data between the two objects.
 String Formatting
 Use a data binding to format and display objects as strings.
+
+##  Mobile development software lifecycle
+* Inception: Requires a solid base for an idea.
+* Design: the design aspect comes in the form of the UI/UX. Typically picturing how the app will be used is enough of a foundation to develop the UI.
+* Development: This is where the bulk of the time will be spent, developing the actual application.
+* Stabilization: there should be a generous allotted amount of time dedicated to this stage as there will be refinement.
+* Deployment: Deployment may occur before the project has been polished. If it works, it can be deployed and have branches refined and then pushed to the master branch. 
+### Stabilization
+This period of testing may refer to functional bugs within the project, but is should also be analyzed from a UX standpoint--your app will seldom be used as you had hoped when presented to users for the first time. This is the time to take in feedback to refine usability and UX. There are 4 stages to stabilization that are key to a proper finalized release. 
+1. Prototype: During this stage, the app is in the proof-of-concept stage, foundational functionality present, but plenty of bugs. It basically means having one path of success available rather than multiple. 
+2. Alpha: Core functionality present. This means that it works how it should IF you don't try to break it. That being said, there will still be plenty of bugs. 
+3. Beta: Light testing has been included. Attempts to break it have revealed bugs that are worth fixing sooner than others. 
+4. Release Candidate: all functionality is complete and tested. Release it and set it free. 
+###Of the 5 steps making up the lifecycle, stabilization is critical as most of the time will be spent between its levels. It is easy to get overwhelmed when you don't break the stages of testing down to manageable portions!
