@@ -166,6 +166,13 @@ When cryptography is used within the app, the app should use strong, platform-pr
 
 Some other key security points include that the app does not dynamically load code from outside the app's APK. Also, all libraries, SDKs, and dependencies should be up to date.
 
+# Core app quality
+* Before publishing your apps, test them against these criteria to ensure they function well on many devices and meet the android standards. 
+* Visual design and user interaction - these criteria ensure that your app provides stand Android visual design and interaction patterns where appropriate for appropriate, for a consistent and intuitive user experience.
+* Functionality - These criteria ensure that your app provides the expected functional behavior, with the appropriate level of permissions
+* Compatibility, performance, and stability - These criteria ensure that apps provide the compatibility, performance, stability, and responsiveness expected by users.
+* Security - These criteria ensure that apps handle user data and personal information safely.
+
 # Google Play
 ## Policies 
 * Ensure that the app strictly adheres to the terms of the Google Play Developer Content Policy.
