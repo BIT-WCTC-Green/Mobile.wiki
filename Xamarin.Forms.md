@@ -464,3 +464,13 @@ void OnEntryCompleted(object sender, EventArgs e) {
      string text = ((Entry)sender).Text; 
 }
 ```
+
+## Editor
+In MainPage.xaml, use the code below to create an editor
+```XAML
+ <StackLayout Margin="20,35,20,20">
+        <Editor Placeholder="Enter multi-line text here"
+                HeightRequest="200" />
+    </StackLayout>
+```
+Placeholder is the translucent text that shows as a hint to the user of what to write there and HeightRequest is how big/tall the box will be. This is like an HTML textarea, you can write multiple lines using the Editor.
