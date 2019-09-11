@@ -441,3 +441,26 @@ This period of testing may refer to functional bugs within the project, but is s
 3. Beta: Light testing has been included. Attempts to break it have revealed bugs that are worth fixing sooner than others. 
 4. Release Candidate: all functionality is complete and tested. Release it and set it free. 
 ###Of the 5 steps making up the lifecycle, stabilization is critical as most of the time will be spent between its levels. It is easy to get overwhelmed when you don't break the stages of testing down to manageable portions!
+
+## Entry
+In XAML, the Entry tag is like HTML's <input />. _Placeholder_ is an attribute used as what is automatically shown in the input box when the application starts up. The attributes _TextChanged_ and _Completed_ are tied to event handlers with the same name so you can choose what occurs on the user interface when those are triggered. The text entered into an Entry is stored in a Text property which is how the user input can be accessed.
+
+#### In MainPage.xaml
+
+``` XAML
+<Entry Placeholder="Enter text"        
+      TextChanged="OnEntryTextChanged"       
+      Completed="OnEntryCompleted" />
+```
+
+#### In MainPage.xaml.cs
+```XAML
+void OnEntryTextChanged(object sender, TextChangedEventArgs e) {    
+     string oldText = e.OldTextValue;     
+     string newText = e.NewTextValue;  
+} 
+
+void OnEntryCompleted(object sender, EventArgs e) {     
+     string text = ((Entry)sender).Text; 
+}
+```
