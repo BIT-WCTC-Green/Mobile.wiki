@@ -39,6 +39,7 @@ Event handling in XAML
 > Once your XAML UI is defined, you will add code to respond to user interactions. Xamarin.Forms notifies you of user input through standard .NET events. T
 
 XAML Tags
+
 You can label a tag where all of the properties are inline such as:
 
 <Label Text="Hello, XAML!"
