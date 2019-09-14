@@ -38,6 +38,15 @@ Event handling in XAML
 
 > Once your XAML UI is defined, you will add code to respond to user interactions. Xamarin.Forms notifies you of user input through standard .NET events. T
 
+XAML Tags
+You can label a tag where all of the properties are inline such as:
+
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large" />
+However, this makes the properties only applicable in one spot of you code and would need repetition for any other labels you would want to match this. This is why markup extensions are used in XAML when we want tags to use like properties. 
+
 Markup extensions
 
 > Much of your XAML definition will be known at compile time; we often know where elements should be positioned and what colors and fonts will be used, and we either set literal values onto the properties, or we let the platform make those decisions for us. However, sometimes we want to set a property value to something that cannot be determined at compile time; a value that can only be known when the program is running. In these cases, we need to use an object that can provide a value to XAML at runtime. Microsoft has defined the Markup Extension for that purpose.
