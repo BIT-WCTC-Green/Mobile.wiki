@@ -42,10 +42,10 @@ XAML Tags
 
 You can label a tag where all of the properties are inline such as:
 
-`<Label Text="Hello, XAML!" <br>
-       VerticalOptions="Center" <br>
-       FontAttributes="Bold" <br>
-      FontSize="Large" />`
+`<Label Text="Hello, XAML!"` <br>
+       `VerticalOptions="Center"` <br>
+       `FontAttributes="Bold"` <br>
+      `FontSize="Large" />`
 However, this makes the properties only applicable in one spot of you code and would need repetition for any other labels you would want to match this. This is why markup extensions are used in XAML when we want tags to use like properties. 
 
 Markup extensions
