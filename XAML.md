@@ -42,7 +42,7 @@ XAML Tags
 
 You can label a tag where all of the properties are inline such as:
 
-<Label Text="Hello, XAML!"
+`<Label Text="Hello, XAML!"
        VerticalOptions="Center"
        FontAttributes="Bold"
        FontSize="Large" />
