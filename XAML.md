@@ -132,3 +132,36 @@ Now we can use the key with each button and if we want to change the color, it o
 ```
 
 
+##Property Elements
+
+Properties of classes are typically set as XML attributes as in the following example:
+
+```XAML
+<Label Text="Hello World!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large"
+       TextColor="Blue" />
+```
+
+There is also another way that you can set a property in XAML by using the property-element syntax:
+
+```XAML
+<Label>
+    <Label.Text>
+        Hello World!
+    </Label.Text>
+    <Label.FontAttributes>
+        Bold
+    </Label.FontAttributes>
+    <Label.FontSize>
+        Large
+    </Label.FontSize>
+    <Label.TextColor>
+        Blue
+    </Label.TextColor>
+    <Label.VerticalOptions>
+        Center
+    </Label.VerticalOptions>
+</Label>
+```
