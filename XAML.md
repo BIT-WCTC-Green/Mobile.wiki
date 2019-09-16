@@ -165,3 +165,26 @@ There is also another way that you can set a property in XAML by using the prope
     </Label.VerticalOptions>
 </Label>
 ```
+The Grid has two properties RowDefinitions and ColumnDefinitions. These two properties are of type RowDefineCollection and ColumnDefineCollection, which are collections of RowDefine and ColmunDefinition objects. You need to use property element syntax to set these collections
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.GridDemoPage"
+             Title="Grid Demo Page">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="100" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="100" />
+        </Grid.ColumnDefinitions>
+        ...
+    </Grid>
+</ContentPage>
+```
+
+
