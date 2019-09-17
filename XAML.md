@@ -186,5 +186,51 @@ The Grid has two properties RowDefinitions and ColumnDefinitions. These two prop
     </Grid>
 </ContentPage>
 ```
+## Content Properties
+In the previous examples, the ```StackLayout```, ```Grid```, and ```AbsoluteLayout``` objects are set to the ```Content``` property of the ```ContentPage```, and the children of these layouts are actually items in the ```Children``` collection. Yet these ```Content``` and ```Children``` properties are nowhere in the XAML file.
 
+You can certainly include the ```Content``` and ```Children``` properties as property elements, such as in the **XamlPlusCode** sample:
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.XamlPlusCodePage"
+             Title="XAML + Code Page">
+    <ContentPage.Content>
+        <StackLayout>
+            <StackLayout.Children>
+                <Slider VerticalOptions="CenterAndExpand"
+                        ValueChanged="OnSliderValueChanged" />
+
+                <Label x:Name="valueLabel"
+                       Text="A simple Label"
+                       FontSize="Large"
+                       HorizontalOptions="Center"
+                       VerticalOptions="CenterAndExpand" />
+
+                <Button Text="Click Me!"
+                      HorizontalOptions="Center"
+                      VerticalOptions="CenterAndExpand"
+                      Clicked="OnButtonClicked" />
+            </StackLayout.Children>
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
+```
+The real question is: Why are these property elements _not_ required in the XAML file?
+
+Elements defined in Xamarin.Forms for use in XAML are allowed to have one property flagged in the ```ContentProperty``` attribute on the class. If you look up the ```ContentPage``` class in the online Xamarin.Forms documentation, you’ll see this attribute:
+```C#
+[Xamarin.Forms.ContentProperty("Content")]
+public class ContentPage : TemplatedPage
+```
+This means that the ```Content``` property-element tags are not required. Any XML content that appears between the start and end ```ContentPage``` tags is assumed to be assigned to the ```Content``` property.
+
+```StackLayout```, ```Grid```, ```AbsoluteLayout```, and ```RelativeLayout``` all derive from ```Layout<View>```, and if you look up ```Layout<T>``` in the Xamarin.Forms documentation, you’ll see another ```ContentProperty``` attribute:
+```C#
+[Xamarin.Forms.ContentProperty("Children")]
+public abstract class Layout<T> : Layout ...
+```
+That allows content of the layout to be automatically added to the ```Children``` collection without explicit ```Children``` property-element tags.
+
+Other classes also have ```ContentProperty``` attribute definitions. For example, the content property of ```Label``` is ```Text```. Check the API documentation for others.
 
