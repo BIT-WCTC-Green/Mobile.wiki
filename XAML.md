@@ -234,7 +234,7 @@ That allows content of the layout to be automatically added to the ```Children``
 
 Other classes also have ```ContentProperty``` attribute definitions. For example, the content property of ```Label``` is ```Text```. Check the API documentation for others.
 
-#Property Elements
+# Property Elements
 In XAML, properties of classes are normally set as XML attributes:
 ```XAML
 <Label Text="Hello, XAML!"
