@@ -34,6 +34,10 @@ Properties and types in XAML
 
 > Xamarin.Forms allows you to create your UI using a common, shared set of classes which then generate the specific native UI on each platform. 
 
+### Anatomy of a XAML File
+* App.xaml - the XAML file
+* App.xaml.cs - a C# code-behind file associated with the XAML file.
+
 Event handling in XAML
 
 > Once your XAML UI is defined, you will add code to respond to user interactions. Xamarin.Forms notifies you of user input through standard .NET events. T
@@ -79,8 +83,12 @@ One time lookup of a resource entry
  Resolve the value of a static property.
 * **x:Null**<br>
  Return null
+* **x:Type**<br>
+ Supplies the CLR Type object that is the underlying type for a specified XAML type.
 * **x:Array**<br>
  Provides support for XAML to accept arrays of objects.
+* **ContraintExpression**<br>
+ Allows user to set the position or size of a view using a `Factor` time a property of another view, plus a `Constant`
 
 The first identifier within a pair of curly braces is the name of the extension. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
 
@@ -132,7 +140,7 @@ Now we can use the key with each button and if we want to change the color, it o
 ```
 
 
-##Property Elements
+## Property Elements
 
 Properties of classes are typically set as XML attributes as in the following example:
 
