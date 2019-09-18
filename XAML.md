@@ -234,3 +234,139 @@ That allows content of the layout to be automatically added to the ```Children``
 
 Other classes also have ```ContentProperty``` attribute definitions. For example, the content property of ```Label``` is ```Text```. Check the API documentation for others.
 
+#Property Elements
+In XAML, properties of classes are normally set as XML attributes:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large"
+       TextColor="Aqua" />
+```
+
+However, there is an alternative way to set a property in XAML. To try this alternative with TextColor, first delete the existing TextColor setting:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large" />
+```
+
+Open up the empty-element Label tag by separating it into start and end tags:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large">
+
+</Label>
+```
+
+Within these tags, add start and end tags that consist of the class name and a property name separated by a period:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large">
+    <Label.TextColor>
+
+    </Label.TextColor>
+</Label>
+```
+
+Set the property value as content of these new tags, like this:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center"
+       FontAttributes="Bold"
+       FontSize="Large">
+    <Label.TextColor>
+        Aqua
+    </Label.TextColor>
+</Label>
+```
+
+These two ways to specify the TextColor property are functionally equivalent, but don't use the two ways for the same property because that would effectively be setting the property twice, and might be ambiguous.
+
+With this new syntax, some handy terminology can be introduced:
+* Label is an object element. It is a Xamarin.Forms object expressed as an XML element.
+* Text, VerticalOptions, FontAttributes and FontSize are property attributes. They are Xamarin.Forms properties expressed as XML attributes.
+* In that final snippet, TextColor has become a property element. It is a Xamarin.Forms property but it is now an XML element.
+
+The definition of property elements might at first seem to be a violation of XML syntax, but it’s not. The period has no special meaning in XML. To an XML decoder, Label.TextColor is simply a normal child element.
+
+In XAML, however, this syntax is very special. One of the rules for property elements is that nothing else can appear in the Label.TextColor tag. The value of the property is always defined as content between the property-element start and end tags.
+
+You can use property-element syntax on more than one property:
+```XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="Center">
+    <Label.FontAttributes>
+        Bold
+    </Label.FontAttributes>
+    <Label.FontSize>
+        Large
+    </Label.FontSize>
+    <Label.TextColor>
+        Aqua
+    </Label.TextColor>
+</Label>
+```
+
+Or you can use property-element syntax for all the properties:
+```XAML
+<Label>
+    <Label.Text>
+        Hello, XAML!
+    </Label.Text>
+    <Label.FontAttributes>
+        Bold
+    </Label.FontAttributes>
+    <Label.FontSize>
+        Large
+    </Label.FontSize>
+    <Label.TextColor>
+        Aqua
+    </Label.TextColor>
+    <Label.VerticalOptions>
+        Center
+    </Label.VerticalOptions>
+</Label>
+```
+
+At first, property-element syntax might seem like an unnecessary long-winded replacement for something comparatively quite simple, and in these examples that is certainly the case.
+
+However, property-element syntax becomes essential when the value of a property is too complex to be expressed as a simple string. Within the property-element tags you can instantiate another object and set its properties. For example, you can explicitly set a property such as VerticalOptions to a LayoutOptions value with property settings:
+```XAML
+<Label>
+    ...
+    <Label.VerticalOptions>
+        <LayoutOptions Alignment="Center" />
+    </Label.VerticalOptions>
+</Label>
+```
+
+Another example: The Grid has two properties named RowDefinitions and ColumnDefinitions. These two properties are of type RowDefinitionCollection and ColumnDefinitionCollection, which are collections of RowDefinition and ColumnDefinition objects. You need to use property element syntax to set these collections.
+
+Here’s the beginning of the XAML file for a GridDemoPage class, showing the property element tags for the RowDefinitions and ColumnDefinitions collections:
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.GridDemoPage"
+             Title="Grid Demo Page">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="100" />
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="100" />
+        </Grid.ColumnDefinitions>
+        ...
+    </Grid>
+</ContentPage>
+```
+Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widths and heights, and star settings.
