@@ -194,6 +194,8 @@ Unfortunately there is no current distribution of Xamarin for Linux. According t
 
 * At this point, the final step would be to check the Hyper-V option, (along with the Hyper-V platform, Hyper-V Hypervisor, and Hyper-V Services which are found via droplist) within the "Turn Windows features on or off", found by Windows searching Windows features. You will be prompted to restart your computer.
 
+* If the emulator fails to start at all, check that the proper tools are installed. HAXM may not be selected by default in some configurations even though it is required to run the emulator. To resolve this, check the configuration from the device manager in Visual Studio and verify the checkbox for HAXM is marked. If it is marked or it gets marked and the problem persists, verify the latest version of HAXM is installed on the machine via Intel's website. This is not automatically done in Visual Studio and may be required to use the emulator.
+
 ### If HYPER-V is NOT available:
 
 * If the Hyper-V requirements are not present, you can accelerate using HAXM (Intel's Hardware Accelerated Execution Manager). To begin, check to see if you might have it installed by `sc query intelhaxm` within the command prompt. Under the SERVICE_NAME, if you see the name, it's clear that you're already equipped with the hardware accelerator. 
