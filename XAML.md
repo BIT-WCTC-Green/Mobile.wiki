@@ -370,3 +370,7 @@ Here’s the beginning of the XAML file for a GridDemoPage class, showing the pr
 </ContentPage>
 ```
 Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widths and heights, and star settings.
+
+## Data Binding
+### Links two properties of two objects that causes change in the other. While this can be done all in code, XAML conveniently has shortcuts to facilitate efficiency! Data binding is perhaps XAML's most important extension. 
+ There's a 'source' and a target when discussing data binding. Within the code, the BindingContext prop of the TARGET object has to be set to the source object. Then SetBinding method is called on the target object to bind a prop of the SOURCE object. It becomes a sort of two-way road. Because the target prop needs to be a bindable property for any of this to happen, it must DERIVE from BindableObject. There's a list of bindable properties. The extensive list of the Bindable object's properties and methods can be found here: https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindableproperty?view=xamarin-forms
