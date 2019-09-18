@@ -114,6 +114,23 @@ By using a collection syntax (which is usually the implicit collection syntax).
 Setting an attribute value is the typical means by which you set a property value in a markup language, for example in XML or HTML. Setting XAML attributes is similar to how you set attribute values in XML. The attribute name is specified at any point within the tags following the element name, separated from element name by at least one whitespace. The attribute name is followed by an equals sign. The attribute value is contained within a pair of quotes. The quotes can be either double quotes or single quotes so long as they match and enclose the value. The attribute value itself must be expressible as a string. The string often contains numerals, but to XAML, all attribute values are string values until the XAML parser gets involved and does some basic value conversion.
 <Rectangle Name="rectangle1" Width="100" Height="100" Fill="Blue" />
 
+## x:Static Markup Extension
+Despite the similarities of their names, x:Static and StaticResource are very different. StaticResource returns an object from a resource dictionary while x:Static accesses one of the following:
+
+* a public static field
+* a public static property
+* a public constant field
+* an enumeration member
+
+The StaticResource markup extension is supported by XAML implementations that define a resource dictionary, while x:Static is an intrinsic part of XAML, as the x prefix reveals.
+
+Exmpale
+XAML
+<Label Text="Hello, XAML!"
+       VerticalOptions="{x:Static LayoutOptions.Start}"
+       HorizontalTextAlignment="{x:Static TextAlignment.Center}"
+       TextColor="{x:Static Color.Aqua}" />
+
 ## Shared Resources
 In XAML, sometimes we want certain objects to have to same property settings without having to rewrite the value over and over again. For example, if we have 5 buttons on the page and want to test out different colors for the buttons, if you assign a color to each, in order to change the color you would have to go back to each and rewrite the color 5 times.
 
