@@ -401,7 +401,7 @@ Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widt
  There's a 'source' and a target when discussing data binding. Within the code, the BindingContext prop of the TARGET object has to be set to the source object. Then SetBinding method is called on the target object to bind a prop of the SOURCE object. It becomes a sort of two-way road. Because the target prop needs to be a bindable property for any of this to happen, it must DERIVE from BindableObject. There's a list of bindable properties. The extensive list of the Bindable object's properties and methods can be found here: https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindableproperty?view=xamarin-forms
 
 ## Data Binding Example
-The following code uses data binding to change values in two fields using the value provided in another. The referenced variable is x:name.
+The following code uses data binding to change values in two fields using the value provided in another. The referenced variable is x:name. You may notice that one label has a name for the reference, and the other doesn't. This is because the Name field isn't required.
 ```
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
