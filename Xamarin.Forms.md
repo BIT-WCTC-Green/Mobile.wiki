@@ -474,3 +474,46 @@ In MainPage.xaml, use the code below to create an editor
     </StackLayout>
 ```
 Placeholder is the translucent text that shows as a hint to the user of what to write there and HeightRequest is how big/tall the box will be. This is like an HTML textarea, you can write multiple lines using the Editor.
+
+# Xamarin.Forms StackLayout Tutorial
+In this tutorial, you learn how to:
+
+* Create a Xamarin.Forms [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) in XAML.
+* Specify the orientation of the ```StackLayout```.
+* Control child view alignment and expansion within the ```StackLayout```.
+
+You will use Visual Studio 2019, or Visual Studio for Mac, to create a simple application that demonstrates how to align controls within a [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout). The following screenshots show the final application:
+![StackLayout containing Label instances, with alignment and expansion set](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/alignment-expansion-large.png#lightbox)
+
+## Create a stacklayout
+> NOTE: The below tutorial is for Visual Studio 2019 on Windows.
+
+To complete this tutorial you should have Visual Studio 2019 (latest release), with the **Mobile development with .NET** workload installed. In addition, you will require a paired Mac to build the tutorial application on iOS. For information about installing the Xamarin platform, see [Installing Xamarin](https://docs.microsoft.com/en-us/xamarin/get-started/installation/). For information about connecting Visual Studio 2019 to a Mac build host, see [Pair to Mac for Xamarin.iOS development](https://docs.microsoft.com/en-us/xamarin/ios/get-started/installation/windows/connecting-to-mac/).
+
+1. Launch Visual Studio, and create a new blank Xamarin.Forms app named **StackLayoutTutorial**. Ensure that the app uses .NET Standard as the shared code mechanism.
+
+> NOTE: The C# and XAML snippets in this tutorial requires that the solution is named StackLayoutTutorial. Using a different name will result in build errors when you copy code from this tutorial into the solution.
+
+For more information about the .NET Standard library that gets created, see [Anatomy of a Xamarin.Forms application](https://docs.microsoft.com/en-us/xamarin/get-started/first-app/) in the [Xamarin.Forms Quickstart Deep Dive](https://docs.microsoft.com/en-us/xamarin/get-started/first-app/).
+
+2. In Solution Explorer, in the StackLayoutTutorial project, double-click MainPage.xaml to open it. Then, in MainPage.xaml, remove all of the template code and replace it with the following code:
+```XAML
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="StackLayoutTutorial.MainPage">
+    <StackLayout Margin="20,35,20,25">
+        <Label Text="The StackLayout has its Margin property set, to control the rendering position of the StackLayout." />
+        <Label Text="The Padding property can be set to specify the distance between the StackLayout and its children." />
+        <Label Text="The Spacing property can be set to specify the distance between views in the StackLayout." />
+    </StackLayout>
+</ContentPage>
+```
+This code declaratively defines the user interface for the page, which consists of three [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.label) instances in a [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout). The [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) positions its child views (the ```Label``` instances) in a single line, which is oriented vertically by default. In addition, the [Margin](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.view.margin#Xamarin_Forms_View_Margin) property indicates the rendering position of the ```StackLayout``` within the [ContentPage](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.contentpage).
+
+>NOTE: In addition to the [Margin](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.view.margin#Xamarin_Forms_View_Margin) property, [Padding](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.layout.padding#Xamarin_Forms_Layout_Padding) and [Spacing](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout.spacing#Xamarin_Forms_StackLayout_Spacing) properties can also be set on a [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout). The [Padding](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.layout.padding#Xamarin_Forms_Layout_Padding) property value specifies the distance between views in the ```StackLayout```, and the [Spacing](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout.spacing#Xamarin_Forms_StackLayout_Spacing) property value specifies the amount of space between each child element in the ```StackLayout```. For more information, see [Margin and Padding](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/margin-and-padding).
+
+3. In the Visual Studio toolbar, press the **Start** button (the triangular button that resembles a Play button) to launch the application inside your chosen remote iOS simulator or Android emulator:
+![StackLayout containing Label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/create-stacklayout-large.png#lightbox)
+
+For more information about the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout), see [Xamarin.Forms StackLayout](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/stack-layout).
