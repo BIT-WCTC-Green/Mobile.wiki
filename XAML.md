@@ -430,3 +430,23 @@ The following code uses data binding to change values in two fields using the va
     </StackLayout>
 </ContentPage>
 ```
+# Bindings And Collections
+
+Listview illustrates the power of XAML.
+
+ListView defines an ItemsSource property of type IEnumerable, and it displays the items in that collection. These items can be objects of any type. By default, ListView uses the ToString method of each item to display that item. Sometimes this is just what you want, but in many cases, ToString returns only the fully-qualified class name of the object.
+
+However, the items in the ListView collection can be displayed any way you want through the use of a template, which involves a class that derives from Cell.
+
+##XAML Example
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
+             x:Class="XamlSamples.ListViewDemoPage"
+             Title="ListView Demo Page">
+
+    <ListView ItemsSource="{x:Static local:NamedColor.All}" />
+
+</ContentPage>
+
+
