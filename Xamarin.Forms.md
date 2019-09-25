@@ -552,3 +552,22 @@ This code declaratively defines the user interface for the page, which consists 
 ![StackLayout containing Label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/create-stacklayout-large.png#lightbox)
 
 For more information about the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout), see [Xamarin.Forms StackLayout](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/stack-layout).
+
+### Specify orientation
+1. In **MainPage.xaml**, modify the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) declaration so it aligns its children horizontally, instead of vertically:
+```XAML
+<StackLayout Margin="20,35,20,25"
+             Orientation="Horizontal">
+    <Label Text="The StackLayout has its Margin property set, to control the rendering position of the StackLayout." />
+    <Label Text="The Padding property can be set to specify the distance between the StackLayout and its children." />
+    <Label Text="The Spacing property can be set to specify the distance between views in the StackLayout." />
+</StackLayout>
+```
+
+This code sets the [Orientation](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout.orientation#Xamarin_Forms_StackLayout_Orientation) property to [Horizontal.](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stackorientation#Xamarin_Forms_StackOrientation_Horizontal)
+
+2. In the Visual Studio toolbar, press the Start button (the triangular button that resembles a Play button) to launch the application inside your chosen remote iOS simulator or Android emulator:
+
+![StackLayout containing horizontally oriented label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/orientation.png
+
+Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.label) instances within the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) are now aligned horizontally, instead of vertically.
