@@ -568,6 +568,6 @@ This code sets the [Orientation](https://docs.microsoft.com/en-us/dotnet/api/xam
 
 2. In the Visual Studio toolbar, press the Start button (the triangular button that resembles a Play button) to launch the application inside your chosen remote iOS simulator or Android emulator:
 
-![StackLayout containing horizontally oriented label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/orientation.png
+![StackLayout containing horizontally oriented label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/orientation.png)
 
 Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.label) instances within the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) are now aligned horizontally, instead of vertically.
