@@ -443,7 +443,39 @@ This period of testing may refer to functional bugs within the project, but is s
 ###Of the 5 steps making up the lifecycle, stabilization is critical as most of the time will be spent between its levels. It is easy to get overwhelmed when you don't break the stages of testing down to manageable portions!
 
 ## Entry
+In simple terms an Entry is a control that can edit a single line of text and should be used for collecting small discrete piece of information like usernames and passwords (although, it can really be used for anything, conventionally, this usage is recommended!).
+The hierarchy of inheritance is Object>BindableObject > Element > NavigableElement > VisualElement > View > InputView > Entry.
+
+A simple demo of creating a new username and password looks like so:
+
+```XAML
+View CreateLoginForm ()
+{
+  var usernameEntry = new Entry {Placeholder = "Username"};
+  var passwordEntry = new Entry {
+    Placeholder = "Password",
+    IsPassword = true
+  };
+    
+  return new StackLayout {
+    Children = {
+      usernameEntry,
+      passwordEntry
+    }
+  };
+}
+```  
+* Notice that IsPassword property is set to true. This creates an password-like input. 
+
+### Some helpful Fields:
+* IsPassword = covered above.
+* CursorPosition = a bindable property!
+* IsTextPredictionEnabled = true or false to enable. 
+
+
 In XAML, the Entry tag is like HTML's <input />. _Placeholder_ is an attribute used as what is automatically shown in the input box when the application starts up. The attributes _TextChanged_ and _Completed_ are tied to event handlers with the same name so you can choose what occurs on the user interface when those are triggered. The text entered into an Entry is stored in a Text property which is how the user input can be accessed.
+
+
 
 #### In MainPage.xaml
 
