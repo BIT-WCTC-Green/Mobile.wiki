@@ -475,6 +475,41 @@ In MainPage.xaml, use the code below to create an editor
 ```
 Placeholder is the translucent text that shows as a hint to the user of what to write there and HeightRequest is how big/tall the box will be. This is like an HTML textarea, you can write multiple lines using the Editor.
 
+##Indexing a Page
+
+You first have to create an AppLinkEntry that contains the metadata in order to index the page. You also need a deep link to return to the page when the indexed content in search results is selected by the user.
+
+The next step is to register the AppLinkEntry instance to index it for searching.
+
+The following code example demonstrates how to create an AppLinkEntry instance:
+
+```C#
+AppLinkEntry GetAppLink(TodoItem item)
+{
+    var pageType = GetType().ToString();
+    var pageLink = new AppLinkEntry
+    {
+        Title = item.Name,
+        Description = item.Notes,
+        AppLinkUri = new Uri($"http://{App.AppName}/{pageType}?id={item.ID}", UriKind.RelativeOrAbsolute),
+        IsLinkActive = true,
+        Thumbnail = ImageSource.FromFile("monkey.png")
+    };
+
+    pageLink.KeyValues.Add("contentType", "TodoItemPage");
+    pageLink.KeyValues.Add("appName", App.AppName);
+    pageLink.KeyValues.Add("companyName", "Xamarin");
+
+    return pageLink;
+}
+```
+
+The AppLinkEntry instance contains a number of properties whose values are required to index the page and create a deep link. The Title, Description, and Thumbnail properties are used to identify the indexed content when it appears in search results. The IsLinkActive property is set to true to indicate that the indexed content is currently being viewed. The AppLinkUri property is a Uri that contains the information required to return to the current page and display the current TodoItem. The following example shows an example Uri for the sample application:
+
+http://deeplinking/DeepLinking.TodoItemPage?id=2
+
+This Uri contains all the information required to launch the deeplinking app, navigate to the DeepLinking.TodoItemPage, and display the TodoItem that has an ID of 2.
+
 # Xamarin.Forms StackLayout Tutorial
 In this tutorial, you learn how to:
 
