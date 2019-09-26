@@ -475,7 +475,37 @@ View CreateLoginForm ()
 
 In XAML, the Entry tag is like HTML's <input />. _Placeholder_ is an attribute used as what is automatically shown in the input box when the application starts up. The attributes _TextChanged_ and _Completed_ are tied to event handlers with the same name so you can choose what occurs on the user interface when those are triggered. The text entered into an Entry is stored in a Text property which is how the user input can be accessed.
 
+# Data Bindings to MVVM
+Model-View-ViewModel: this pattern was designed for XAML.We're familiar with the View (the xaml interface), the model (underlying data), but rather than a controller, we have the ViewModel deals with data-binding between the interface and underlying data. This bindingcontext an instance of the ViewModel.Basically, it's a 2-way road of data binding: the data changes, then the view changes, the view changes, then data is updated. 
+* A key take away from this model is the BindingContext. An example of a simple binding is: 
 
+```XAML
+<StackLayout BindingContext="{x:Static sys:DateTime.Now}" …>
+```
+What's happening here, is that we are "associating" the StackLayout for a XAML page with the current time (DateTime.Now). Basically, the stacklayout has access to it, ADDITIONALLY, all the children of a contextBound element will have access to the data that the parent was bound too. Short version of that: everything nested in the stacklayout will can "do stuff" with DateTime.Now, because their outer shell/parent has a contextbinding to it.
+
+This is what it looks like: 
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             x:Class="XamlSamples.OneShotDateTimePage"
+             Title="One-Shot DateTime Page">
+
+    <StackLayout BindingContext="{x:Static sys:DateTime.Now}"
+                 HorizontalOptions="Center"
+                 VerticalOptions="Center">
+
+        <Label Text="{Binding Year, StringFormat='The year is {0}'}" />
+        <Label Text="{Binding StringFormat='The month is {0:MMMM}'}" />
+        <Label Text="{Binding Day, StringFormat='The day is {0}'}" />
+        <Label Text="{Binding StringFormat='The time is {0:T}'}" />
+
+    </StackLayout>
+</ContentPage>
+
+```
+* Notice in the code how the children, are using their parents contextBinding with {} and the keyword "Binding"!
 
 #### In MainPage.xaml
 
@@ -541,6 +571,9 @@ The AppLinkEntry instance contains a number of properties whose values are requi
 http://deeplinking/DeepLinking.TodoItemPage?id=2
 
 This Uri contains all the information required to launch the deeplinking app, navigate to the DeepLinking.TodoItemPage, and display the TodoItem that has an ID of 2.
+
+#
+
 
 # Xamarin.Forms StackLayout Tutorial
 In this tutorial, you learn how to:
