@@ -449,4 +449,7 @@ However, the items in the ListView collection can be displayed any way you want 
 
 </ContentPage>
 
+## Commanding with ViewModels
+In many cases, the MVVM pattern is restricted to the manipulation of data items: User-interface objects in the View parallel data objects in the ViewModel. Sometimes a user may need to use a button that will call several actions, instead of just one action being called. The commands allows you to make a method that will be called regardless of it being a button, text, search bar, etc, and will allow you to make methods that can disable a button when it's not needed.
 
+The ViewModel can define properties of type ICommand. You can then bind these properties to the Command property of each Button or other element, or perhaps a custom view that implements this interface. You can optionally set the CommandParameter property to identify individual Button objects (or other elements) that are bound to this ViewModel property. Internally, the Button calls the Execute method whenever the user taps the Button, passing to the Execute method its CommandParameter.
