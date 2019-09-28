@@ -68,6 +68,25 @@ Reusing XAML views
 
 By default, the object instance that is created in an object graph by processing a XAML object element does not possess a unique identifier or object reference. In contrast, if you call a constructor in code, you almost always use the constructor result to set a variable to the constructed instance, so that you can reference the instance later in your code.
 
+### How to create a label
+
+In the solution, explorer navigate to the MainPage.xaml and add the following code
+
+```XAML
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="LabelTutorial.MainPage"
+             x:Name="testName'>
+   <StackLayout Margin="20,35,20,20">
+        <Label Text="Welcome to Xamarin.Forms!"
+               HorizontalOptions="Center" />
+   </StackLayout>
+</ContentPage>
+
+```
+Here you are able to change the output manually by changing the label Text field otherwise you can use the Name field to change the text programmatically.
+
 ### Markup Extensions<br>
 Markup extensions are dynamic placeholders for attribute values in XAML. They resolve the value of a property at runtime. Markup extensions are surrounded by curly braces (Example: Background="{StaticResource NormalBackgroundBrush}"). WPF has some built-in markup extensions, but you can write your own, by deriving from MarkupExtension. These are the built-in markup extensions:
 
