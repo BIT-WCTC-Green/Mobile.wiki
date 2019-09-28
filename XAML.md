@@ -457,7 +457,7 @@ ListView defines an ItemsSource property of type IEnumerable, and it displays th
 
 However, the items in the ListView collection can be displayed any way you want through the use of a template, which involves a class that derives from Cell.
 
-##XAML Example
+##XAML Examples
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
@@ -467,6 +467,29 @@ However, the items in the ListView collection can be displayed any way you want 
     <ListView ItemsSource="{x:Static local:NamedColor.All}" />
 
 </ContentPage>
+
+In a typical Implementation, the  ViewModel implements the INotifyPropertyChanged Interface which means the class fires a PropertyChanged method event whenever one of its properties changes. The data binding mechanism in Xamarin.Forms attach a handler to this PropertyChanged event so it can be notified when a property changes on the target this is similar to the observer pattern.
+
+Here is an example of the View model
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
+             x:Class="XamlSamples.ClockPage"
+             Title="Clock Page">
+
+    <Label Text="{Binding DateTime, StringFormat='{0:T}'}"
+           FontSize="Large"
+           HorizontalOptions="Center"
+           VerticalOptions="Center">
+        <Label.BindingContext>
+            <local:ClockViewModel />
+        </Label.BindingContext>
+    </Label>
+</ContentPage>
+```
+
+
 
 ## Commanding with ViewModels
 In many cases, the MVVM pattern is restricted to the manipulation of data items: User-interface objects in the View parallel data objects in the ViewModel. Sometimes a user may need to use a button that will call several actions, instead of just one action being called. The commands allows you to make a method that will be called regardless of it being a button, text, search bar, etc, and will allow you to make methods that can disable a button when it's not needed.
