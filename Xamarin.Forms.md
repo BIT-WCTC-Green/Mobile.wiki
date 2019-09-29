@@ -640,6 +640,7 @@ Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.
 # Xamarin.Forms Examples
 ## Displaying Images
 ### Web Images
+To display images from the internet, use the image URL. It will be an image tag with at least a Source="".
 ```XML
 <StackLayout Margin="20,35,20,20">
         <Image Source="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
@@ -647,6 +648,7 @@ Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.
     </StackLayout>
 ```
 ### Local Images
+To display local images, it is set up differently with IOS vs Android but in XAML will just use the name of the photo (it should be the same name in both IOS and Android). Use https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/image/?tutorial-step=3&tabs=vswin to set up where the images are for IOS (step 1-4) and Android (step 5).
 ```XML
 <Image Source="XamarinLogo"
        WidthRequest="{OnPlatform iOS=300, Android=250}"
