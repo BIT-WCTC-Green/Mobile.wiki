@@ -636,3 +636,19 @@ This code sets the [Orientation](https://docs.microsoft.com/en-us/dotnet/api/xam
 ![StackLayout containing horizontally oriented label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/orientation.png)
 
 Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.label) instances within the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) are now aligned horizontally, instead of vertically.
+
+# Xamarin.Forms Examples
+## Displaying Images
+### Web Images
+```XML
+<StackLayout Margin="20,35,20,20">
+        <Image Source="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
+               HeightRequest="300" />
+    </StackLayout>
+```
+### Local Images
+```XML
+<Image Source="XamarinLogo"
+       WidthRequest="{OnPlatform iOS=300, Android=250}"
+       HorizontalOptions="Center" />
+```
