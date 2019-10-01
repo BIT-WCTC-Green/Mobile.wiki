@@ -596,6 +596,146 @@ http://deeplinking/DeepLinking.TodoItemPage?id=2
 
 This Uri contains all the information required to launch the deeplinking app, navigate to the DeepLinking.TodoItemPage, and display the TodoItem that has an ID of 2.
 
+## Interactive MVVM
+MVVM is quite often used with two-way data bindings for an interactive view based on an underlying data model.
+
+Here’s a class named ```HslViewModel``` that converts a ```Color``` value into ```Hue```, ```Saturation```, and ```Luminosity``` values, and vice versa:
+```C#
+using System;
+using System.ComponentModel;
+using Xamarin.Forms;
+
+namespace XamlSamples
+{
+    public class HslViewModel : INotifyPropertyChanged
+    {
+        double hue, saturation, luminosity;
+        Color color;
+
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        public double Hue
+        {
+            set
+            {
+                if (hue != value)
+                {
+                    hue = value;
+                    OnPropertyChanged("Hue");
+                    SetNewColor();
+                }
+            }
+            get
+            {
+                return hue;
+            }
+        }
+
+        public double Saturation
+        {
+            set
+            {
+                if (saturation != value)
+                {
+                    saturation = value;
+                    OnPropertyChanged("Saturation");
+                    SetNewColor();
+                }
+            }
+            get
+            {
+                return saturation;
+            }
+        }
+
+        public double Luminosity
+        {
+            set
+            {
+                if (luminosity != value)
+                {
+                    luminosity = value;
+                    OnPropertyChanged("Luminosity");
+                    SetNewColor();
+                }
+            }
+            get
+            {
+                return luminosity;
+            }
+        }
+
+        public Color Color
+        {
+            set
+            {
+                if (color != value)
+                {
+                    color = value;
+                    OnPropertyChanged("Color");
+
+                    Hue = value.Hue;
+                    Saturation = value.Saturation;
+                    Luminosity = value.Luminosity;
+                }
+            }
+            get
+            {
+                return color;
+            }
+        }
+
+        void SetNewColor()
+        {
+            Color = Color.FromHsla(Hue, Saturation, Luminosity);
+        }
+
+        protected virtual void OnPropertyChanged(string propertyName)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+        }
+    }
+}
+```
+Changes to the ```Hue```, ```Saturation```, and ```Luminosity``` properties cause the ```Color``` property to change, and changes to ```Color``` causes the other three properties to change. This might seem like an infinite loop, except that the class doesn't invoke the ```PropertyChanged``` event unless the property has actually changed. This puts an end to the otherwise uncontrollable feedback loop.
+
+The following XAML file contains a ```BoxView``` whose ```Color``` property is bound to the ```Color``` property of the ViewModel, and three ```Slider``` and three ```Label``` views bound to the ```Hue```, ```Saturation```, and ```Luminosity``` properties:
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
+             x:Class="XamlSamples.HslColorScrollPage"
+             Title="HSL Color Scroll Page">
+    <ContentPage.BindingContext>
+        <local:HslViewModel Color="Aqua" />
+    </ContentPage.BindingContext>
+
+    <StackLayout Padding="10, 0">
+        <BoxView Color="{Binding Color}"
+                 VerticalOptions="FillAndExpand" />
+
+        <Label Text="{Binding Hue, StringFormat='Hue = {0:F2}'}"
+               HorizontalOptions="Center" />
+
+        <Slider Value="{Binding Hue, Mode=TwoWay}" />
+
+        <Label Text="{Binding Saturation, StringFormat='Saturation = {0:F2}'}"
+               HorizontalOptions="Center" />
+
+        <Slider Value="{Binding Saturation, Mode=TwoWay}" />
+
+        <Label Text="{Binding Luminosity, StringFormat='Luminosity = {0:F2}'}"
+               HorizontalOptions="Center" />
+
+        <Slider Value="{Binding Luminosity, Mode=TwoWay}" />
+    </StackLayout>
+</ContentPage>
+```
+The binding on each ```Label``` is the default ```OneWay```. It only needs to display the value. But the binding on each ```Slider``` is ```TwoWay```. This allows the ```Slider``` to be initialized from the ViewModel. Notice that the ```Color``` property is set to ```Aqua``` when the ViewModel is instantiated. But a change in the ```Slider``` also needs to set a new value for the property in the ViewModel, which then calculates a new color.
+
+![MVVM using Two-Way Data Bindings](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm-images/hslcolorscroll-large.png#lightbox)
+
+
 ## Commanding with ViewModels
 The ViewModel should not be directly tied to any one user interface. Therefore, methods to interact with specific buttons should not be used. Instead, these methods should be commands that are triggered via the frontend.
 
