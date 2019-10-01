@@ -596,6 +596,9 @@ http://deeplinking/DeepLinking.TodoItemPage?id=2
 
 This Uri contains all the information required to launch the deeplinking app, navigate to the DeepLinking.TodoItemPage, and display the TodoItem that has an ID of 2.
 
+## Commanding with ViewModels
+The ViewModel should not be directly tied to any one user interface. Therefore, methods to interact with specific buttons should not be used. Instead, these methods should be commands that are triggered via the frontend.
+
 #
 
 
