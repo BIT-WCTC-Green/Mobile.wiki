@@ -428,6 +428,9 @@ Discover how the binding mode can control the flow of data between the two objec
 String Formatting
 Use a data binding to format and display objects as strings.
 
+## Invoking Asynchronous Methods
+You can also invoke asynchronous methods by using Commands. This can be done by using the async and await keywords when you are specifying the Execute method:
+
 ```C#
 
 Copy
