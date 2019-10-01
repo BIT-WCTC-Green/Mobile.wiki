@@ -433,7 +433,6 @@ You can also invoke asynchronous methods by using Commands. This can be done by 
 
 ```C#
 
-Copy
 DownloadCommand = new Command (async () => await DownloadAsync ());
 
 ```
@@ -442,7 +441,6 @@ Meaning that the DownloadAsync method is a Task and should be awaited:
 
 ```C#
 
-Copy
 async Task DownloadAsync ()
 {
     await Task.Run (() => Download ());
