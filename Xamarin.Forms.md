@@ -428,6 +428,29 @@ Discover how the binding mode can control the flow of data between the two objec
 String Formatting
 Use a data binding to format and display objects as strings.
 
+```C#
+
+Copy
+DownloadCommand = new Command (async () => await DownloadAsync ());
+
+```
+
+Meaning that the DownloadAsync method is a Task and should be awaited:
+
+```C#
+
+Copy
+async Task DownloadAsync ()
+{
+    await Task.Run (() => Download ());
+}
+
+void Download ()
+{
+    ...
+}
+```
+
 ##  Mobile development software lifecycle
 * Inception: Requires a solid base for an idea.
 * Design: the design aspect comes in the form of the UI/UX. Typically picturing how the app will be used is enough of a foundation to develop the UI.
