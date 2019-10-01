@@ -498,23 +498,3 @@ The ViewModel can define properties of type ICommand. You can then bind these pr
 
 ## Invoking Asynchronous Methods
 You can also invoke asynchronous methods through Commands. This can be done by using async and await keywords when you specify the Execute method:
-
-```C#
-
-Copy
-DownloadCommand = new Command (async () => await DownloadAsync ());```
-
-Meaning that the DownloadAsync method is a Task and should be awaited:
-
-```C#
-
-Copy
-async Task DownloadAsync ()
-{
-    await Task.Run (() => Download ());
-}
-
-void Download ()
-{
-    ...
-}```
