@@ -498,3 +498,38 @@ The ViewModel can define properties of type ICommand. You can then bind these pr
 
 ## Invoking Asynchronous Methods
 You can also invoke asynchronous methods through Commands. This can be done by using async and await keywords when you specify the Execute method:
+
+## A Simple ViewModel
+As an introduction to ViewModels, let’s first look at a program without one. Earlier you saw how to define a new XML namespace declaration to allow a XAML file to reference classes in other assemblies. Here’s a program that defines an XML namespace declaration for the System namespace:
+
+```C#
+xmlns:sys="clr-namespace:System;assembly=mscorlib"
+```
+
+The program can use x:Static to obtain the current date and time from the static DateTime.Now property and set that DateTime value to the BindingContext on a StackLayout:
+
+```XAML
+<StackLayout BindingContext="{x:Static sys:DateTime.Now}" …>
+```
+BindingContext is a very special property: When you set the BindingContext on an element, it is inherited by all the children of that element. This means that all the children of the StackLayout have this same BindingContext, and they can contain simple bindings to properties of that object.
+In the One-Shot DateTime program, two of the children contain bindings to properties of that DateTime value, but two other children contain bindings that seem to be missing a binding path. This means that the DateTime value itself is used for the StringFormat:
+
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             x:Class="XamlSamples.OneShotDateTimePage"
+             Title="One-Shot DateTime Page">
+
+    <StackLayout BindingContext="{x:Static sys:DateTime.Now}"
+                 HorizontalOptions="Center"
+                 VerticalOptions="Center">
+
+        <Label Text="{Binding Year, StringFormat='The year is {0}'}" />
+        <Label Text="{Binding StringFormat='The month is {0:MMMM}'}" />
+        <Label Text="{Binding Day, StringFormat='The day is {0}'}" />
+        <Label Text="{Binding StringFormat='The time is {0:T}'}" />
+
+    </StackLayout>
+</ContentPage>
+```
