@@ -821,3 +821,33 @@ To display local images, it is set up differently with IOS vs Android but in XAM
        WidthRequest="{OnPlatform iOS=300, Android=250}"
        HorizontalOptions="Center" />
 ```
+## Swipe Gestures
+Your View can recognize swipes when a SwipeGestureRecognizer is added to it. After that, the direction to swipe (Left, Right, Up, Down) needs to be set and what to do/where to go  after the swiping. Below shows a XAML example.
+
+### SwipGestureRecognizer Example
+```XAML
+<BoxView Color="Red" ...>
+    <BoxView.GestureRecognizers>
+        <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
+    </BoxView.GestureRecognizers>
+</BoxView>
+```
+### Swipe Handler
+```C#
+void OnSwiped(object sender, SwipedEventArgs e) { 
+    switch (e.Direction) { 
+        case SwipeDirection.Left: 
+            // Handle the swipe 
+            break; 
+        case SwipeDirection.Right: 
+            // Handle the swipe 
+            break; 
+        case SwipeDirection.Up: 
+            // Handle the swipe 
+            break; 
+        case SwipeDirection.Down: 
+            // Handle the swipe 
+            break; 
+    } 
+}
+```
