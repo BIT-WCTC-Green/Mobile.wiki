@@ -851,3 +851,14 @@ void OnSwiped(object sender, SwipedEventArgs e) {
     } 
 }
 ```
+Gestures can only occur on the same axis, meaning you can use code like the following.
+```
+<SwipeGestureRecognizer Direction="Left,Right" Swiped="OnSwiped"/>
+```
+But you can't set the direction to be Left and Up. This would require you to use another recognizer like the following.
+```
+<SwipeGestureRecognizer Direction="Up,Down" Swiped="OnSwiped"/>
+```
+###Swipe Threshold
+The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored. 
+
