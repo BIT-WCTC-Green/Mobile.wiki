@@ -821,6 +821,16 @@ To display local images, it is set up differently with IOS vs Android but in XAM
        WidthRequest="{OnPlatform iOS=300, Android=250}"
        HorizontalOptions="Center" />
 ```
+### Customizing Appearance
+```XAML
+<Image Source="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
+       Aspect="Fill"
+       HeightRequest="{OnPlatform iOS=300, Android=250}"
+       WidthRequest="{OnPlatform iOS=300, Android=250}"
+       HorizontalOptions="Center" />
+```
+This code sets the Aspect property, which defines the scaling mode of the image, to Fill. The Fill member is defined in the Aspect enumeration, and stretches the image to completely fill the view, regardless of whether the image is distorted. For more information about image scaling, see Displaying images in the Images in Xamarin.Forms guide.
+
 ## Swipe Gestures
 Your View can recognize swipes when a SwipeGestureRecognizer is added to it. After that, the direction to swipe (Left, Right, Up, Down) needs to be set and what to do/where to go  after the swiping. Below shows a XAML example.
 
