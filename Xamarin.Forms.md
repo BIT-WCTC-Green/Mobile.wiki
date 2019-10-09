@@ -869,6 +869,17 @@ But you can't set the direction to be Left and Up. This would require you to use
 ```
 <SwipeGestureRecognizer Direction="Up,Down" Swiped="OnSwiped"/>
 ```
+
+## Using commands
+Command and CommandParameter properties are included within he SwipeGestureRecognizer class and usually used in applications that use the MVVM pattern. The Command property defines the ICommand to be invoked when recognizing a swipe gesture. The CommandParameter property defines the object that will be passed to ICommand. The following code example shows the binding process of the Command property to an ICommand that is defined in the view model and whose instance is set as the page BindingContext:
+
+```C#
+var boxView = new BoxView { Color = Color.Teal, ... };
+var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Left, CommandParameter = "Left" };
+leftSwipeGesture.SetBinding(SwipeGestureRecognizer.CommandProperty, "SwipeCommand");
+boxView.GestureRecognizers.Add(leftSwipeGesture);
+```
+
 ### Standard Practices
 Swipes are used in specific ways to make the app feel more responsive while remaining intuitive and operating as expected without the user needing guidance. One common example of when to use a swipe is to toggle between screens where corresponding menu items are visible on the top/bottom of the screen. This use is intuitive as it appears to place each screen side-by-side as the menu indicates while maintaining the menu items to toggle between screens as well. This is an important thing to note as we have buttons triggering the same action as the swipe to allow users to choose whichever method is more convenient at that time. If the user is unaware of the swiping feature, their access to the related action will not be limited.
 
