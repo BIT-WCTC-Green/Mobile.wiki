@@ -859,6 +859,9 @@ But you can't set the direction to be Left and Up. This would require you to use
 ```
 <SwipeGestureRecognizer Direction="Up,Down" Swiped="OnSwiped"/>
 ```
-###Swipe Threshold
+### Standard Practices
+Swipes are used in specific ways to make the app feel more responsive while remaining intuitive and operating as expected without the user needing guidance. One common example of when to use a swipe is to toggle between screens where corresponding menu items are visible on the top/bottom of the screen. This use is intuitive as it appears to place each screen side-by-side as the menu indicates while maintaining the menu items to toggle between screens as well. This is an important thing to note as we have buttons triggering the same action as the swipe to allow users to choose whichever method is more convenient at that time. If the user is unaware of the swiping feature, their access to the related action will not be limited.
+
+### Swipe Threshold
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored. 
 
