@@ -886,3 +886,67 @@ Swipes are used in specific ways to make the app feel more responsive while rema
 ### Swipe Threshold
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored. 
 
+## Swipe Containers 
+Whereas a boxview element in XAML can register swipe gestures, we can apply a swipe container to the entire view itself. This can be particularly useful when you want to prevent any user frustration with swipe recognition (guarantees that the swipe will be picked up). 
+``` C#
+public class SwipeContainer : ContentView
+{
+    public event EventHandler<SwipedEventArgs> Swipe;
+
+    public SwipeContainer()
+    {
+        GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Left));
+        GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Right));
+        GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Up));
+        GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Down));
+    }
+
+    SwipeGestureRecognizer GetSwipeGestureRecognizer(SwipeDirection direction)
+    {
+        var swipe = new SwipeGestureRecognizer { Direction = direction };
+        swipe.Swiped += (sender, e) => Swipe?.Invoke(this, e);
+        return swipe;
+    }
+}
+
+```
+### Understanding the code: 
+* The SwipeContainer above is the class, and if we look at it's constructor, it instantiates SwipeGestureRecognizers for for all of the possible swipe directions. 
+
+* Below the constructor, we see the GetSwipeGestureRecognizer method of type 'SwipeGestureRecognizer', which if you recall, were instantiated with the construction of the class. The method takes in a SwipeDirection-type parameter. 
+
+* To apply it to the appropriate XAML would look like: 
+``` XAML
+
+<ContentPage ...>
+    <StackLayout>
+        <local:SwipeContainer Swipe="OnSwiped" ...>
+            <BoxView Color="Teal" ... />
+        </local:SwipeContainer>
+    </StackLayout>
+</ContentPage>
+
+```
+
+* The XAML is a little cleaner than the C# alternative: 
+``` C#
+
+public class SwipeContainerPageCS : ContentPage
+{
+    public SwipeContainerPageCS()
+    {
+        var boxView = new BoxView { Color = Color.Teal, ... };
+        var swipeContainer = new SwipeContainer { Content = boxView, ... };
+        swipeContainer.Swipe += (sender, e) =>
+        {
+          // Handle the swipe
+        };
+
+        Content = new StackLayout
+        {
+            Children = { swipeContainer }
+        };
+    }
+}
+
+```
