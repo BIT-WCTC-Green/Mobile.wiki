@@ -870,6 +870,37 @@ But you can't set the direction to be Left and Up. This would require you to use
 <SwipeGestureRecognizer Direction="Up,Down" Swiped="OnSwiped"/>
 ```
 
+Alternatively, a [SwipeGestureRecognizer](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.swipegesturerecognizer) for each swipe direction can be created to recognize swipes in every direction:
+```XAML
+<BoxView Color="Teal" ...>
+    <BoxView.GestureRecognizers>
+        <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Right" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Up" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Down" Swiped="OnSwiped"/>
+    </BoxView.GestureRecognizers>
+</BoxView>
+```
+Here is the equivalent C# Code:
+```C#
+var boxView = new BoxView { Color = Color.Teal, ... };
+var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Left };
+leftSwipeGesture.Swiped += OnSwiped;
+var rightSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Right };
+rightSwipeGesture.Swiped += OnSwiped;
+var upSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Up };
+upSwipeGesture.Swiped += OnSwiped;
+var downSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Down };
+downSwipeGesture.Swiped += OnSwiped;
+
+boxView.GestureRecognizers.Add(leftSwipeGesture);
+boxView.GestureRecognizers.Add(rightSwipeGesture);
+boxView.GestureRecognizers.Add(upSwipeGesture);
+boxView.GestureRecognizers.Add(downSwipeGesture);
+```
+
+>**Note**: In the above examples, the same event handler responds to the [Swiped](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.swipegesturerecognizer.swiped) event firing. However, each [SwipeGestureRecognizer](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.swipegesturerecognizer) instance can use a different event handler if required.
+
 ## Using commands
 Command and CommandParameter properties are included within he SwipeGestureRecognizer class and usually used in applications that use the MVVM pattern. The Command property defines the ICommand to be invoked when recognizing a swipe gesture. The CommandParameter property defines the object that will be passed to ICommand. The following code example shows the binding process of the Command property to an ICommand that is defined in the view model and whose instance is set as the page BindingContext:
 
