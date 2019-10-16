@@ -843,6 +843,7 @@ Your View can recognize swipes when a SwipeGestureRecognizer is added to it. Aft
 </BoxView>
 ```
 ### Swipe Handler
+An event handler for the Swiped event is shown in the following example:
 ```C#
 void OnSwiped(object sender, SwipedEventArgs e) { 
     switch (e.Direction) { 
@@ -861,6 +862,8 @@ void OnSwiped(object sender, SwipedEventArgs e) {
     } 
 }
 ```
+The SwipedEventArgs can be examined to determine the direction of the swipe, with custom logic responding to the swipe as required. The direction of the swipe can be obtained from the Direction property of the event arguments, which will be set to one of the values of the SwipeDirection enumeration. In addition, the event arguments also have a Parameter property that will be set to the value of the CommandParameter property, if defined.
+
 Gestures can only occur on the same axis, meaning you can use code like the following.
 ```
 <SwipeGestureRecognizer Direction="Left,Right" Swiped="OnSwiped"/>
