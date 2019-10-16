@@ -984,3 +984,5 @@ public class SwipeContainerPageCS : ContentPage
 }
 
 ```
+
+The Swiped event within the SwipeGestureRecognizer is fired when the BoxView receives a swipe gesture. It is handled by the SwipeContainer class, which fires its own Swipe event. This Swipe event is handled on the page. The direction of the swipe can then be determined by examining the SwipedEventArgs then you can use custom logic to respond to the swipe as required.
