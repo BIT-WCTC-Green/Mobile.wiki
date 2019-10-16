@@ -533,3 +533,22 @@ In the One-Shot DateTime program, two of the children contain bindings to proper
     </StackLayout>
 </ContentPage>
 ```
+## Adding a swipe gesture recognizer
+To make a View recognize a swipe gesture, create a SwipeGestureRecognizer instance, set the Direction property to a SwipeDirection enumeration value (Left, Right, Up, or Down), optionally set the Threshold property, handle the Swiped event, and add the new gesture recognizer to the GestureRecognizers collection on the view. The following code example shows a SwipeGestureRecognizer attached to a BoxView:
+
+XAML
+
+<BoxView Color="Teal" ...>
+    <BoxView.GestureRecognizers>
+        <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
+    </BoxView.GestureRecognizers>
+</BoxView>
+Here is the equivalent C# code:
+
+C#
+var boxView = new BoxView { Color = Color.Teal, ... };
+var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Left };
+leftSwipeGesture.Swiped += OnSwiped;
+
+boxView.GestureRecognizers.Add(leftSwipeGesture);
+The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored.
