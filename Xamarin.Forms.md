@@ -821,6 +821,28 @@ To display local images, it is set up differently with IOS vs Android but in XAM
        WidthRequest="{OnPlatform iOS=300, Android=250}"
        HorizontalOptions="Center" />
 ```
+
+###Image Path
+You can use MVVM on images to display images in one field and change them. This code will require the images to use a counter variable with the names being similar, which could make it hard to read when you have many images. You could also change the C# code to change the prefix as well when displaying the images to prevent this confusion (for this code it will not do this).
+
+####Xaml
+```
+<Image Source="{Binding ImagePath}" BackgroundColor="{x:Static local:Constants.BackgroundColor}">
+            <Image.GestureRecognizers>
+                <SwipeGestureRecognizer Direction="Left" Command="{Binding SwipeCommand}" CommandParameter="Left" />
+                <SwipeGestureRecognizer Direction="Right" Command="{Binding SwipeCommand}" CommandParameter="Right" />
+            </Image.GestureRecognizers>
+        </Image>
+```
+
+####C#
+```
+public string ImagePath
+        {
+            get {return string.Format("image" + i + ".png"); }
+        }
+```
+
 ### Customizing Appearance
 ```XAML
 <Image Source="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
