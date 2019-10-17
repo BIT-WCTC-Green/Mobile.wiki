@@ -825,7 +825,7 @@ To display local images, it is set up differently with IOS vs Android but in XAM
 ###Image Path
 You can use MVVM on images to display images in one field and change them. This code will require the images to use a counter variable with the names being similar, which could make it hard to read when you have many images. You could also change the C# code to change the prefix as well when displaying the images to prevent this confusion (for this code it will not do this).
 
-####Xaml
+###Xaml
 ```
 <Image Source="{Binding ImagePath}" BackgroundColor="{x:Static local:Constants.BackgroundColor}">
             <Image.GestureRecognizers>
@@ -835,7 +835,7 @@ You can use MVVM on images to display images in one field and change them. This 
         </Image>
 ```
 
-####C#
+###C#
 ```
 public string ImagePath
         {
