@@ -864,6 +864,8 @@ Your View can recognize swipes when a SwipeGestureRecognizer is added to it. Aft
     </BoxView.GestureRecognizers>
 </BoxView>
 ```
+To make a View recognize a swipe gesture, create a SwipeGestureRecognizer instance, set the Direction property to a SwipeDirection enumeration value (Left, Right, Up, or Down), optionally set the Threshold property, handle the Swiped event, and add the new gesture recognizer to the GestureRecognizers collection on the view.
+
 ### Swipe Handler
 An event handler for the Swiped event is shown in the following example:
 ```C#
