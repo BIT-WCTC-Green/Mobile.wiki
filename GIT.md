@@ -43,6 +43,18 @@ Fork is a handy GIT client, allowing you to manage your changes, branches, and o
 * After the download has completed, run the installer and enter the required information
   - Remember to change to your User/source/repos/ directory (or whatever you may have set it to in Visual Studio) so Fork can recognize your repositories
 
+### Pushing to a Remote Repository in Fork
+
+Local Commits can be pushed to Remote Repositories. To Create a Remote Repository and Push to it using Fork:
+
+1. Create Empty Repository on Github
+2. Once Repository is Created, Copy the URL Provided
+3. Open Fork and Right-Click on the 'Remotes' Option on the Left-Hand Bar and select 'Add New Remote'
+4. Name the Remote and Paste the Repository URL into the URL section, then Click Create
+5. Click the Push Option on the top Ribbon, choosing your current branch as 'Branch' and the Remote Repo as 'To', then select Push
+6. Refresh Remote Repository and Check that the Push was Successful
+
+
 ## Clone repo in Mac Terminal
 * Use the Mac app Terminal to clone a repo down to your local machine.
 - Open Terminal
