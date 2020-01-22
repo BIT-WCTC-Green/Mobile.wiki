@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=SWYqp7iY_Tc
 
 ## Fork
 ### Introduction
-Fork is a handy GIT client, allowing you to manage your changes, branches, and other aspects of your repositories. Via integration with Visual Studio, you can manage your files and view changes made before pushing the commits to the remote repository.
+Fork is a handy GIT client, allowing you to manage your changes, branches, and other aspects of your repositories. Via integration with Visual Studio, you can manage your files and view changes made before pushing the commits to the remote repository. Also, you can view your merge-conflicts easily using the merge-conflict helper, and resolve them with the built-in merge-conflict resolver.
 
 ### Installation
 * Go to https://git-fork.com/ and click the download button for the proper version for your computer
