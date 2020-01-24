@@ -3,7 +3,8 @@
 ## Similarities:
 - All Objects are References.
 - Garbage Collection
-- Both C# and Java are Type-Safe Languages
+- Both C# and Java are Type-Safe Languages (unless casting is misused)
+- Both C# and Java are Strongly Typed Languages
 - Both C# and Java are _Pure_ Object-Oriented Languages
 - Single Inheritance
 
@@ -330,8 +331,6 @@ import java.util.List;
 import java.util.ArrayList;
 if (i>=0 && i<movies.size()) {}
 ```
-
-
 
 
 # Lambda  Expressions
@@ -980,4 +979,71 @@ foreach (int i in numbers2D)
     System.Console.Write("{0} ", i);
 }
 // Output: 9 99 3 33 5 55
+
+Under C# for Java Programmers
+# Text File I/O
+
+In both cases, a library must be added for IO. A file is opened, either for reading or writing (either overwrite or append). Processing occurs, then the file must be closed.
+
+## Java
+```Java
+
+// Import
+import java.io.*
+
+// Read the input file
+File myFile = new File (filename);
+Scanner inputFile = new Scanner(myfile);
+while (inputFile.hasNext()) {
+	// Process
+}
+inputFile.close();
+
+// If using PrintWriter, add throws IOException to the method header
+
+// Overwrite the output file
+PrintWriter outputFile = new PrintWriter(filename);
+// Processing goes here
+outputFile.close();
+
+// Append to the output file
+FileWriter fw = new FileWriter(filename, true);
+PrintWriter outputFile = new PrintWriter(fw);
+// Processing goes here
+outputFile.close();
+
+// Note: The above can be compressed to
+PrintWriter outFile = new PrintWriter(new FileWriter(filename, true));
+
+```
+
+## C#
+
+```C#
+// Equivalent of import
+using System.IO;
+// Reading a file
+
+if (File.Exists(filename))
+{
+	StreamReader sr = new StreamReader(filename);
+	while (!sr.EndOfStream)
+	{
+		string line = sr.ReadLine();
+		// Processing
+	}
+}
+sr.close();
+
+// Overwrite the output file
+StreamWriter sw = new StreamWriter(filename);
+// Processing example sw.WriteLine("Hello, world!");
+sw.Close();
+  
+// Append to the output file
+StreamWriter sw = new StreamWriter(filename, true);
+// Processing
+sw.Close();
+
+```
 
