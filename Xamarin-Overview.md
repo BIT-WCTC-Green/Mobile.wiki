@@ -14,6 +14,7 @@
 1. [Visual Studio Xamarin Live Player](#visual-studio-xamarin-live-player)
 1. [Installing Xamarin](#installing-xamarin)
    1. [Windows](#windows)
+      1. [Updating an existing Windows installation](#updating-an-existing-windows-installation)
    1. [Mac](#mac)
    1. [Linux](#linux)
 1. [Android Emulator Troubleshoot/ Hardware Acceleration](#accelerate)
@@ -169,7 +170,18 @@ Xamarin can be installed as part of a new Visual Studio 2019 installation, with 
 4. When you are ready to begin Visual Studio 2019 installation, click the Install button in the lower right-hand corner:
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-click-install.png)
 
-If Visual Studio 2019 is already installed, add Xamarin by re-running the Visual Studio 2019 installer to modify workloads. Next, follow the steps listed above to install Xamarin.
+<span id="updating-an-existing-windows-installation"></span>
+### Updating an existing Windows installation
+Xamarin can be added to existing installations of Visual Studio with the following steps:
+1. Find the Visual Studio Installer on your computer.
+For example, on a computer running Windows 8.1, hover over the lower right, select Find (the magnifier), and type Visual in the search box, then scroll to the listed Visual Studio Installer. On a computer running Windows 10, select Start, scroll to the letter V, and find it listed as Visual Studio Installer:<br/>
+![](https://docs.microsoft.com/en-us/visualstudio/install/media/vs-2019/vs-installer-windows-start.png?view=vs-2019)
+1. Open the installer by clicking on it. You will need to have administrator access.You can also find the installer here: C:\Program Files (x86)\Microsoft Visual Studio\Installer\vs_installer.exe
+1. In the installer, look for your installed version of Visual Studio. Select it and choose Modify.
+1. Choose the Workloads tab
+1. Under Desktop & Mobile, check the box for the Mobile development with .NET workload 
+![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-mobile-dev-workload-sml.png)
+1. Click install
 
 Apple licensing requires the app be built on a Mac. Instead of compiling from a Mac, Xamarin provides a network connected Mac called the Xamarin Mac Agent to perform the build and simulation. *(Remote login must be enabled on the Mac)*
 
