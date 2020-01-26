@@ -193,10 +193,12 @@ class MainClass    
 **Booleans** are true or false
  
 **Characters** are single 16 bit unicode characters
+
+**Short** can hold a number in the range of -32,768 to 32,767 
+
+**Integers** can hold a number in the range of -2,147,483,648 to 2,147,483,647
  
-**Integers** have a max number of 2,147,483,647
- 
-A **Long** has a max number of 9,223,372,036,854,775,807
+A **Long** can hold a number in the range of -9,223,372,036,854,775,807 to 9,223,372,036,854,775,807
  
 A **Decimal** has a maximum value of 79,228,162,514,264,337,593,543,950,335
 * If you need something bigger look up **BigInteger**
