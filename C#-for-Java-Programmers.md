@@ -267,6 +267,32 @@ Output
 false
 true
 ```
+## string interpolation vs concatenation
+### concatenation (with variable)
+```
+string dog = "Ralph";
+string str = "The dog is named " + dog;
+Console.WriteLine(str);
+```
+output
+```
+The dog is named Ralph
+```
+
+### interpolation (with variable)
+```
+ string dog = "Herman";
+ string str = $"The dog is named {dog}";
+ Console.WriteLine(str);
+```
+output
+```
+The dog is named Herman
+```
+concatenation and interpolation will produce the same output, but interpolation is a more efficient way.
+
+
+
 
 ### **string vs. System.String
 In C#, the string keyword is an alias for String. Therefore, String and string are equivalent, and you can use whichever naming convention you prefer. The String class provides many methods for safely creating, manipulating, and comparing strings. In addition, the C# language overloads some operators to simplify common string operations.
