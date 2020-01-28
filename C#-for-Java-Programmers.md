@@ -184,7 +184,7 @@ This is the list of reserved C# words. Keywords are unique to the compiler and c
 * readonly, ref, return
 * sbyte, sealed, short, sizeof, stackalloc, static, string, struct, switch
 * this, throw, true, try, typeof
-* uint, ulong, unchecked, unsafe, ushort, using
+* uint, ulong, unchecked, unsafe, ushort, using, using static
 * virtual, void, volatile
 * while
 
