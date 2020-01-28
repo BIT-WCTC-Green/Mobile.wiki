@@ -414,22 +414,22 @@ if (i >= 0 && i < Movies.Count){}
 ```C# 
 // T1 is the type of x
 // T2 is the return type of the function, or y
-Func<_T1_, **T2**> foo = **y** => _x * x_;
+Func<T1, T2> foo = y => x * x;
 //When [ x = 3 ]
 Func<int, ?> foo = y => 3 * 3;
 //Evaluate to the right of [ => ] to calculate the value of y
 Func<int, ?> foo = 9;
 //The expression results in 9, which call be called an int
-Func<_int_, **int**> foo = **9** => _3 * 3_;
+Func<int, int> foo = 9 => 3 * 3;
 
 // The above example can be used with other types as well
-Func<_T1_, **T2**> too = **y** => _x_.ToShortDateString();
+Func<T1, T2> too = y => x.ToShortDateString();
 //When [ x = DateTime.Now ]
 Func<DateTime, ?> too = y => (DateTime.Now).ToShortDateString();
 //Evaluate to the right of [ => ] to calculate the value of y
 Func<DateTime, ?> too = "1/27/2020";
 //The ToShortDateString method on a DateTime object returns a readable string
-Func<_DateTime_, **string**> too = _"1/27/2020"_ => **(DateTime.Now)**.ToShortDateString();
+Func<DateTime, string> too = "1/27/2020" => (DateTime.Now).ToShortDateString();
 
 //lambda query for finding an element using a Color enum
 // Statement Bodied version
