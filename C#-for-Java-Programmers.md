@@ -359,12 +359,21 @@ Names that are verbs or verb phrases
 * CONSIDER using names based on a parameter’s meaning rather than the parameter’s type
 
 ## The ?
-int? means, it is a "boxed" integer value. That means. a int? is nullable!
+int? means, it is a "boxed" integer value. That means. a int? is nullable! This is similar to the Integer wrapper class in Java
+# C#:
+
 ```C#
 int i1=1; //ok
 int i2=null; //not ok
 int? i3=1; //ok
 int? i4=null; 
+```
+
+# Java:
+
+```Java
+Integer i5 = 1;
+Integer i6 = null;
 ```
 
 # Lists
