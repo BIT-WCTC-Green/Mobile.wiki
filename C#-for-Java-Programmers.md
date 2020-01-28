@@ -311,6 +311,10 @@ System.out.println(it.getValue());
 Thing it = new Thing(1);
 it.Value = 2;
 Console.WriteLine(it.Value);
+
+//This prints the same value as the above example
+Thing it2 = new Thing{ Value = 2 };
+Console.WriteLine(it2.Value);
 ```
 
 # Getters and Setters
