@@ -387,21 +387,21 @@ Integer i6 = null;
 
 # Lists
 
-C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list. 
+C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list.
+
+## Java:
+
+```Java
+import java.util.List;
+import java.util.ArrayList;
+if (i>=0 && i<movies.size()) {}
+```
 
 ## C#:
 
 ```C# 
 using System.Collections.Generic;
 if (i >= 0 && i < Movies.Count){}
-```
-## Java:
-
-
-```Java
-import java.util.List;
-import java.util.ArrayList;
-if (i>=0 && i<movies.size()) {}
 ```
 
 
@@ -412,16 +412,37 @@ if (i>=0 && i<movies.size()) {}
 * Using these queries can replace lines of code that would otherwise be an if/if else/else block.
 
 ```C# 
-// the first int is the x' type
-// the second int is the return type
-Func<int,int> foo = x => x*x;
-Console.WriteLine(foo(7));
+// T1 is the type of x
+// T2 is the return type of the function, or y
+Func<_T1_, **T2**> foo = **y** => _x * x_;
+//When [ x = 3 ]
+Func<int, ?> foo = y => 3 * 3;
+//Evaluate to the right of [ => ] to calculate the value of y
+Func<int, ?> foo = 9;
+//The expression results in 9, which call be called an int
+Func<_int_, **int**> foo = **9** => _3 * 3_;
+
+// The above example can be used with other types as well
+Func<_T1_, **T2**> too = **y** => _x_.ToShortDateString();
+//When [ x = DateTime.Now ]
+Func<DateTime, ?> too = y => (DateTime.Now).ToShortDateString();
+//Evaluate to the right of [ => ] to calculate the value of y
+Func<DateTime, ?> too = "1/27/2020";
+//The ToShortDateString method on a DateTime object returns a readable string
+Func<_DateTime_, **string**> too = _"1/27/2020"_ => **(DateTime.Now)**.ToShortDateString();
 
 //lambda query for finding an element using a Color enum
-public List<Object> GetAllObjectsByColor(Color c)
+// Statement Bodied version
+private List<Object> objects;
+public IEnumerable<Object> GetAllObjectsByColor(Color c)
         {
-            return object.Where(o => o.Color == c).ToList();
+            return objects.Where(o => o.Color == c);
         }
+
+// Expression Bodied version
+private List<Object> objects;
+public IEnumerable<Object> GetAllObjectsByColor(Color c) => objects.Where(o => o.Color == c);
+
 ```
 
 # Importing Libraries
