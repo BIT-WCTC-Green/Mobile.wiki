@@ -333,8 +333,17 @@ public String SetThingName(String thingName){
 
 ## C#
 ```C#
+//Auto-Property
 public class Thing{
     public string thingName { get; set; }
+}
+//Computed Property With Backing Field
+public class Thing2{
+    private string _storedName;
+    public string thingName{
+        get => _storedName;                   //Retrieve stored value
+        set => _storedName = value.ToUpper(); //Perform operation before storing value
+    }
 }
 ```
 
