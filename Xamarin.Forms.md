@@ -1,3 +1,7 @@
+# What Is Xamarin.Forms?
+
+Xamarin.Forms is a feature that comes with Xamarin. It provides a cross-platform UI library that includes everything needed for mobile apps, including a animation APIs, dependency service, messaging center and more.
+
 # Xamarin.Forms Requirements
 
 _Platform and development system requirements for Xamarin.Forms_
