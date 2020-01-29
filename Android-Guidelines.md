@@ -22,6 +22,13 @@ The practices described in this section are relevant to all apps, not only apps 
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
 * Multiple forms of navigation should not be used in conjunction with each other (such as having one bottom navigation menu and a separate right menu). A common exception to this is having a "more" icon in the app bar which open a side pane that includes further options.
 
+## Transitions
+Transitions move the application from one page or element to another. During transitions, UI elements can behave in four ways:
+1. Persistent: The UI element transforms by moving or changing, but it remains onscreen throughout the transition process
+2. Outgoing: The UI element starts onscreen, but moves offscreen or disappears during the transition
+3. Incoming: The UI element moves onscreen or fades in during the transition
+4. Static: The UI element does not change during the transition
+
 ## Menus
 ##### Menu Principles
 * Nimble - Menus should be easily opened, closed, and interacted with.
