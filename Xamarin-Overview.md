@@ -27,6 +27,8 @@
 
 A Microsoft-owned San Francisco-based software company founded in 2011 by the engineers that created Mono, a cross-platform implementations of the Common Language Infrastructure (CLI) and Common Language Specifications (Microsoft .NET).
 
+Xamarin extends the .NET framework by adding tools and unique libraries that are used specifically for app development. Xamarin uses C# to develop responsive apps for iOS, macOS, Android and more.
+
 <span id="visual-studio-tools-for-xamarin"></span>
 ## Visual Studio Tools for Xamarin
 Deliver native Android, iOS, and Windows apps with a single shared .NET code base.
