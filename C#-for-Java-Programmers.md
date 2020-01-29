@@ -1153,3 +1153,21 @@ sw.Close();
 
 ```
 
+### :: Operator
+Use the namespace alias qualifier :: to access a member of an aliased namespace. You can use the :: qualifier only between two identifiers.
+
+```
+namespace MyCompany.MyProduct.System
+{
+    class Program
+    {
+        static void Main() => global::System.Console.WriteLine("Using global alias");
+    }
+
+    class Console
+    {
+        string Suggestion => "Consider renaming this class";
+    }
+}
+```
+
