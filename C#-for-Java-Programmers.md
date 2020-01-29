@@ -291,6 +291,19 @@ The dog is named Herman
 ```
 concatenation and interpolation will produce the same output, but interpolation is a more efficient way.
 
+### Useful String Methods
+String.Substring() retrieves a substring from the instance of String.
+An integer can be passed as a parameter to indicated the zero-based starting position of the new string.
+```
+ string dog = "Herman";
+ Console.WriteLine(dog.Substring(3));
+```
+String.Split() returns a string array that contains the substrings in this instance that are delimited by elements of a specified string or Unicode character array.
+```
+ string dog = "Herman is cool";
+ Console.WriteLine(dog.Split(' '));
+```
+
 
 
 
