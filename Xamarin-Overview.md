@@ -163,7 +163,7 @@ In visual studio click the green arrow (or F5) to run the program. Your mobile d
 <span id="windows"></span>
 ## Windows
 Xamarin can be installed as part of a new Visual Studio 2019 installation, with the following steps:
-1. Download Visual Studio 2019 Community, Visual Studio Professional, or Visual Studio Enterprise from the Visual Studio page (download links are provided at the bottom).
+1. Download Visual Studio 2019 Community, Visual Studio Professional, or Visual Studio Enterprise from the [ Visual Studio](https://visualstudio.microsoft.com/vs/) page (download links are provided at the bottom).
 2. Double-click the downloaded package to start installation.
 3. Select the Mobile development with .NET workload from the installation screen:
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-mobile-dev-workload-sml.png)
