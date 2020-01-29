@@ -6,9 +6,9 @@ _Platform and development system requirements for Xamarin.Forms_
 
 Xamarin.Forms applications can be written for the following operating systems:
 
-iOS 9 or higher.
-Android 4.4 (API 19) or higher (more details). However, Android 5.0 (API 21) is recommended as the minimum API. This ensures full compatibility with all the Android support libraries, while still targeting the majority of Android devices.
-Windows 10 Universal Windows Platform.
+* iOS 9 or higher.
+* Android 4.4 (API 19) or higher (more details). However, Android 5.0 (API 21) is recommended as the minimum API. This ensures full compatibility with all the Android support libraries, while still targeting the majority of Android devices.
+* Windows 10 Universal Windows Platform.
 
 ### Additional platform support
 
