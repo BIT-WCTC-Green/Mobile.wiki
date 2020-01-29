@@ -169,6 +169,9 @@ Xamarin can be installed as part of a new Visual Studio 2019 installation, with 
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-mobile-dev-workload-sml.png)
 4. When you are ready to begin Visual Studio 2019 installation, click the Install button in the lower right-hand corner:
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-click-install.png)
+Use the progress bars to monitor the installation: ![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-progress-bars.png)
+5. When Visual Studio 2019 installation has completed, click the Launch button to start Visual Studio:
+![](https://docs.microsoft.com/en-us/xamarin/get-started/installation/windows-images/vs2019-launch.png)
 
 <span id="updating-an-existing-windows-installation"></span>
 ### Updating an existing Windows installation
