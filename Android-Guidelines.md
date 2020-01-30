@@ -7,6 +7,20 @@ To help your app succeed and deliver the best possible experience in developing 
 
 The practices described in this section are relevant to all apps, not only apps published in developing markets. Apps that use memory, power, and network bandwidth efficiently will perform better in any market and produce a better experience for all users.
 
+# Design for Android
+Android users expect your app to feel intuitive. Fortunately, the way to do this is easy. Just make your Android app's look and behavior consistent with the Android platform.
+Simply follow 
+1. material design guidelines (for visual components and navigation patterns) and 
+1. quality guidelines (for compatibility, performance, security, and more), to create a better experience for your users.
+
+**[Material Design Basics](#material-design-basics)**
+The Material Environment overview is described below. 
+Mostly we think of [Components](https://material.io/guidelines/components/bottom-navigation.html) when discussing Material Design. But [Patterns](https://material.io/guidelines/patterns/confirmation-acknowledgement.html), [Animation](https://material.io/guidelines/motion/material-motion.html), [Style](https://material.io/guidelines/style/color.html) (including color scheme), and [Usability](https://material.io/design/usability/accessibility.html) also are part of Material Design.
+
+**Quality Guidelines**
+There are basic [core concepts](https://developer.android.com/docs/quality-guidelines/core-app-quality?hl=en) to guide quality: standards for navigation, notifications, installation location, and more. The app must be stable and load quickly. Its data must be secure. See all the core considerations [here](https://developer.android.com/docs/quality-guidelines/core-app-quality?hl=en).
+Additional guidelines are specific to types of mobile device, such as [tablets](https://developer.android.com/docs/quality-guidelines/tablet-app-quality?hl=en), [cars](https://developer.android.com/docs/quality-guidelines/car-app-quality?hl=en), [television](https://developer.android.com/docs/quality-guidelines/tv-app-quality?hl=en), and [wearables](https://developer.android.com/docs/quality-guidelines/wear-app-quality?hl=en) (watches, FitBits, etc.).
+
 # Visual Design and User Interaction
 ## Menu Placement / Action Bar
 * Menu is placed on the top left of the screen.
@@ -692,3 +706,26 @@ There is a standard for placing the Primary and Secondary action cards (the set 
 * Play/Pause belongs dead center, Next to the right, Previous to the left, and if there are additional controls, they are to be placed in the far right position triggered by an overflow button (indicated by vertical ellipses). 
 
 The secondary action card contains features of up to four actions. They include a thumbs up/down, and a means for the driver to return to the primary action card if both cards aren't accessible on the display view. 
+
+# Android for Wearables
+
+Wearable technology (smart watches, FitBits and more) is made with Wear OS by Google (formerly Android Wear).
+
+It must be [Timely](https://designguidelines.withgoogle.com/wearos/wear-os-by-google/creative-vision.html#creative-vision-timely), [Glanceable](https://designguidelines.withgoogle.com/wearos/wear-os-by-google/creative-vision.html#creative-vision-glanceable), [Easy-to-tap](https://designguidelines.withgoogle.com/wearos/wear-os-by-google/creative-vision.html#creative-vision-easy-to-tap), and [Time-saving](https://designguidelines.withgoogle.com/wearos/wear-os-by-google/creative-vision.html#creative-vision-time-saving). Find the design guidelines [here](https://designguidelines.withgoogle.com/wearos).
+
+Introductory training is available [here](https://developer.android.com/training/wearables).
+
+Important core aspects are Functionality and Visual Design.
+
+**Functionality**
+* Wear apps must include a watch APK running directly on the device and that is discoverable in the on-watch Play Store.
+* The functionality must be as expected or as described in the Play Store listing.
+* Notifications from messaging apps must have reply enabled via RemoteInput.
+* The app must mention Wear OS in its Google Play Store listing.
+
+**Visual design/user interaction**
+* Layout is formatted for square display, and all elements fit onscreen.
+* Layout is formatted for round displays (including devices with a bottom inset), and all elements fit onscreen.
+* The text is large (suggested min 12sp).
+* Confirmation animations are displayed in response to notifications if appropriate.
+* At least one Wear OS screenshot is in the app's Play Store listing.
