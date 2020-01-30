@@ -17,8 +17,8 @@ The practices described in this section are relevant to all apps, not only apps 
 * The app does not replace a system icon with a completely different icon if it triggers the standard UI behavior.
 * If the app provides a customized version of a standard system icon, the icon strongly resembles the system icon and triggers the standard system behavior.
 *The app does not redefine or misuse Android UI patterns, such that icons or behaviors could be misleading or confusing to users.
-*It is recommended to use material design color palettes for your apps. There are several tools available for picking your color palette with several recommended colors to choose from. 
-*It is also important for your app to have a consistent color scheme. This means pick a few colors to use throughout your app and only use those colors.  
+* It is recommended to use material design color palettes for your apps. There are several tools available for picking your color palette with several recommended colors to choose from. 
+* It is also important for your app to have a consistent color scheme. This means pick a few colors to use throughout your app and only use those colors.  
 
 ## Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
