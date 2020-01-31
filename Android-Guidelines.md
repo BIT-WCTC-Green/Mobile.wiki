@@ -294,6 +294,14 @@ Users can switch between both “explore by touch” and “linear navigation”
 ### Navigation by landmark
 Some assistive technologies allow users to navigate between page landmarks, such as headings, when these landmarks use the appropriate semantic markup.
 
+### Design for Billions
+Optimize app content so that users with poor network connection and older devices are still able to use the application.
+* Use image loading libraries
+* Dynamically size image content
+* Serve WebP images
+* Make your app usable offline
+* Prioritize bandwidth
+
 ## Directional controllers
 
 Hardware or software directional controllers (such as a D-pad, trackball, or keyboard) allow users to jump from selection to selection in a linear fashion.
@@ -729,3 +737,5 @@ Important core aspects are Functionality and Visual Design.
 * The text is large (suggested min 12sp).
 * Confirmation animations are displayed in response to notifications if appropriate.
 * At least one Wear OS screenshot is in the app's Play Store listing.
+
+
