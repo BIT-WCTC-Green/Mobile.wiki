@@ -725,17 +725,40 @@ Introductory training is available [here](https://developer.android.com/training
 
 Important core aspects are Functionality and Visual Design.
 
-**Functionality**
+## Functionality
 * Wear apps must include a watch APK running directly on the device and that is discoverable in the on-watch Play Store.
 * The functionality must be as expected or as described in the Play Store listing.
 * Notifications from messaging apps must have reply enabled via RemoteInput.
 * The app must mention Wear OS in its Google Play Store listing.
 
-**Visual design/user interaction**
+## Visual design/user interaction
 * Layout is formatted for square display, and all elements fit onscreen.
 * Layout is formatted for round displays (including devices with a bottom inset), and all elements fit onscreen.
 * The text is large (suggested min 12sp).
 * Confirmation animations are displayed in response to notifications if appropriate.
 * At least one Wear OS screenshot is in the app's Play Store listing.
 
+## Four Key Interaction Types
+### Notifications
+* Display ambient and contextual data
+* Provides access to simple functions such as replying to a message, opening a location on a map, or playing a song
+* Provides the user an easy way to access your app
+* Many templates available
+* [Notification Design Patterns](https://designguidelines.withgoogle.com/wearos/patterns/notifications.html)
 
+### Watch Faces & Complications
+* _Complication_ is a gadget that can add additional information to the watch face
+* User can open an app or change display with a single tap
+* Makes your app readily available for a user
+* [Watch Faces Design Patterns](https://designguidelines.withgoogle.com/wearos/patterns/interactive-watch-faces.html)
+
+### Wear OS / Native Apps
+* Unique and custom applications
+* Utilize the watch's hardware
+* Operates independent of a phone
+
+### Voice Commands
+* Interface hands-free with Wear OS
+* Uses Google framework
+* Can trigger actions on installed apps and commence searches
+* [Voice Capabilities](https://developer.android.com/training/wearables/apps/voice.html)
