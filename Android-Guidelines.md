@@ -33,6 +33,7 @@ Additional guidelines are specific to types of mobile device, such as [tablets](
 *The app does not redefine or misuse Android UI patterns, such that icons or behaviors could be misleading or confusing to users.
 * It is recommended to use material design color palettes for your apps. There are several tools available for picking your color palette with several recommended colors to choose from. 
 * It is also important for your app to have a consistent color scheme. This means pick a few colors to use throughout your app and only use those colors.  
+* Understanding user’s accessibility can improve an app usage, this include adding a helpful accessibility for the vision or hearing impaired and or voice prompt for other situational impaired users.
 
 ## Navigation
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
