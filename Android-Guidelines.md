@@ -210,16 +210,19 @@ Screenshots and videos must not show or reference non-Android devices or represe
 ## User Support
 * User reported bugs are addressed if they are reproducible and occur on many devices, or if the app is popular or new.
 If a bug occurs on only a few devices, you should still address it if those devices are particularly popular or new.
-# Testing Procedures
-These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
 
-# Google Play Games Services
-###Sign-in Requirements
+
+## Google Play Games Services
+### Sign-in Requirements
 * provide sign-in option 
 * Do not request unnecessary scopes when creating sign-in client
 * Allow players to stay signed-in 
 * Provide players an option to sign 
 * Remember if players declined to sign-in
+
+
+# Testing Procedures
+These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
 
 
 ### Core Suite
