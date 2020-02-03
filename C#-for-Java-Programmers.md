@@ -188,6 +188,13 @@ This is the list of reserved C# words. Keywords are unique to the compiler and c
 * virtual, void, volatile
 * while
 
+# Access Modifiers
+Access modifiers are keywords in object-oriented languages that set the accessibility of classes, methods, and other members. Both C# and  Java share the same keywords, except for internal, which is by default in Java when the access modifier is omitted.
+* Public - There are no restrictions on accessing public members.
+* Private - Access is limited to within the class definition. This is the default access modifier type if none is formally specified.
+* Protected - Access is limited to within the class definition and any class that inherits from the class
+* Internal - Access is limited exclusively to classes defined within the current project assembly. 
+* Private-protected - Access is limited to the containing class or types derived from the containing class within the current assembly.
 
 # Main Method
  
