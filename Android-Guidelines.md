@@ -214,7 +214,7 @@ If a bug occurs on only a few devices, you should still address it if those devi
 These main procedures help discover various types of quality issues with your app. You can use more specific tests to create your own test plans. 
 
 # Google Play Games Services
-## Sign-in Requirements
+###Sign-in Requirements
 * provide sign-in option 
 * Do not request unnecessary scopes when creating sign-in client
 * Allow players to stay signed-in 
