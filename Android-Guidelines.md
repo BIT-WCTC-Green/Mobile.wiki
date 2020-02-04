@@ -378,16 +378,18 @@ The responsive layout grid adapts to screen size and orientation ensuring consis
 a breakpoint is the range of predetermined screen sizes that have specific layout requirements. At a given breakpoint range, the layouts adjust to suit the screen size and orientation.
 
 ## Color
-Needs to be applied to UI elements in a meaningful way.
+Needs to be applied to UI elements in a meaningful way. Color should be used to highlight certain elements for a reason, whether it be to draw the user's eye towards a certain action, highlight specific content and more. Less is more when it comes to color, the more colors there are, the more distracted the user will become, especially with brighter colors in higher density areas.
+
+[Material Design Color Palette Tool](Material Design Color Palette Tool: https://material.io/resources/color/#!/?view.left=0&view.right=0) 
 
 ### Consistency
-Color should be consistent and compatible with the brand its representing.
+Color should be consistent and compatible with the brand it's representing. Link colors should be the same to create an intuitive indicator for the user to click on during the site. There shouldn't be different colors for related links.
 
 ### Distinction
-Color should be used in a way that elements are distant by having sufficient contrast.
+Color should be used in a way that elements are distant by having sufficient contrast. After all, the purpose of using a color, is to distinguish certain elements above other elements.
 
 ### Intentionality
-Color should be used purposefully to convey a meaning by way of relationship between elements.
+Color should be used purposefully to convey a meaning by way of relationship between elements. Your color(s) that have been chosen should be used very purposefully and almost sparingly to add value to colored elements.
 
 ### Dark Theme Principles
 
