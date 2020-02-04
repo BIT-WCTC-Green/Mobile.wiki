@@ -419,8 +419,6 @@ if (i>=0 && i<movies.size()) {}
 
 ## C#:
 
-```C# 
-
 ###List<T> Class
 
 Namespace: System.Collections.Generic
