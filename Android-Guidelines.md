@@ -46,6 +46,7 @@ Additional guidelines are specific to types of mobile device, such as [tablets](
 ## Navigation
 ##### Navigation Principles
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
+* Pressing the Home button at any point navigates to the Home screen of the device.
 * Multiple forms of navigation should not be used in conjunction with each other (such as having one bottom navigation menu and a separate right menu). A common exception to this is having a "more" icon in the app bar which open a side pane that includes further options.
 ##### Navigation Directions
 
