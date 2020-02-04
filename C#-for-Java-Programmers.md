@@ -983,6 +983,20 @@ public class MyClass
     }
 }
 ```
+In java you cannot cast an int value to an enum. This means it is harder to accept user input when giving an enum value to a object. In C#, you can cast an int value to an enum. this allows for the usage of enums to populate data fields that can be used in conjunction with user input.
+```
+public class myClassEnum
+{
+ enum Day { Sunday = 1, Monday = 2, Tuesday = 3, Wednesday = 4, Thursday = 5, Friday = 6, Saturday = 7 };
+        public static void Main(string[] args)
+        {
+            int dayPick;
+            Console.WriteLine("pick a day to give a happy day on!\n" + "1)Sunday 2)Monday 3)Tuesday 4)Wednesday");
+                    dayPick = Convert.ToInt32(Console.ReadLine());
+            Console.WriteLine("Have a Great " + ((Day)Enum.ToObject(typeof(Day), dayPick)));
+        }
+}
+```
 
 # Arrays
 You can store multiple variables of the same type in an array data structure. You declare an array by specifying the type of its elements.
