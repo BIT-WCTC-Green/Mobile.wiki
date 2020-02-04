@@ -380,7 +380,8 @@ a breakpoint is the range of predetermined screen sizes that have specific layou
 ## Color
 Needs to be applied to UI elements in a meaningful way. Color should be used to highlight certain elements for a reason, whether it be to draw the user's eye towards a certain action, highlight specific content and more. Less is more when it comes to color, the more colors there are, the more distracted the user will become, especially with brighter colors in higher density areas.
 
-[Material Design Color Palette Tool](Material Design Color Palette Tool: https://material.io/resources/color/#!/?view.left=0&view.right=0) 
+Material Design has a tool that you can use to find the perfect colors for your project.
+Material Design Color Palette Tool: https://material.io/resources/color/#!/?view.left=0&view.right=0) 
 
 ### Consistency
 Color should be consistent and compatible with the brand it's representing. Link colors should be the same to create an intuitive indicator for the user to click on during the site. There shouldn't be different colors for related links.
