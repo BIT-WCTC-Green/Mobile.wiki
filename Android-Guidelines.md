@@ -315,6 +315,17 @@ Optimize app content so that users with poor network connection and older device
 
 Hardware or software directional controllers (such as a D-pad, trackball, or keyboard) allow users to jump from selection to selection in a linear fashion.
 
+### Focus Order
+Input focus follows the order of visual layout. This layout usually flows from the top to the bottom of a user's screen. Keep in mind what is most important to the least important item on the screen.
+
+Things to consider in focus movement and their points:
+
+*Which item should have focus, should determine the order in which elements receive focus
+*The elements are grouped
+*Where focus moves when the element in focus disappears
+
+Focus points can be expressed through a combination of visual indicators and accessibility text.
+
 # Material Environment 
 Material Design reflects the qualities of the real world. So, whatever you have in mind for designing, consider what it would actually look like and how you would interact with it if there were a physical model that you were dealing with. 
 ### Depth 
