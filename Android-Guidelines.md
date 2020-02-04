@@ -772,6 +772,12 @@ There is a standard for placing the Primary and Secondary action cards (the set 
 
 The secondary action card contains features of up to four actions. They include a thumbs up/down, and a means for the driver to return to the primary action card if both cards aren't accessible on the display view. 
 
+# Android for TVs
+
+Users have different expectations when watching TV, compared to using a phone or tablet. A typical TV user sits about 10 feet away from the screen, so small details are less noticeable and small text is hard to read. Since users sit away from a TV, they must use a remote control device to navigate and make selections rather than touching elements on the screen. These differences significantly affect the requirements for what makes a good TV user experience.
+
+The first step toward creating a great experience for TV users is to review and follow the Android TV design guidelines, which provides instructions on how to build the best user experience for TV apps. You should also review the Building TV Apps training, to understand the fundamental implementation requirements for a TV app.
+
 # Android for Wearables
 
 Wearable technology (smart watches, FitBits and more) is made with Wear OS by Google (formerly Android Wear).
