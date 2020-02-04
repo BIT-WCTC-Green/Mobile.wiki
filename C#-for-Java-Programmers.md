@@ -407,7 +407,7 @@ Integer i6 = null;
 
 # Lists
 
-C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list.
+C# recommemds generic Lists, as oppose to an ArrayList in Java. In C#, Lists come with different functions, notably to get the size of the list.Lists and ArrayLists are an important part of Object Orientated Programming, they are used to store Objects.
 
 ## Java:
 
@@ -420,10 +420,37 @@ if (i>=0 && i<movies.size()) {}
 ## C#:
 
 ```C# 
-using System.Collections.Generic;
-if (i >= 0 && i < Movies.Count){}
-```
 
+###List<T> Class
+
+Namespace: System.Collections.Generic
+
+Type Parameters: T 
+   This is the type of elements in the list.
+
+Constructors:
+   List<T>() - Initializes a new instance of List<T> that is empty with a default capacity
+   List<T>(IEnumerable<T>) - Initializes a new instance of List<T> that contains copied elements from IEnumerable<T>
+  List<T>(Int32) - Initializes a new instance of List<T> that is empty with a capacity of Int32
+
+Instantiating Example:
+   List<Dinosaur> dinosaurs = new List<Dinosaur>();
+
+Properties:
+   Capacity - Gets or sets the total number of elements that the List<T> can hold
+   Count - Gets the number of elements in the List<T>
+   Item[Int32] - Gets or sets the element at the index of Int32
+
+Methods: (Some of the most commonly used methods for List<T> not a comprehensive list)
+   Add(T) - Adds an object(T) to the END of the List<T>
+   Clear() - Removes all elements from the List<T>
+   Contains(T) - Determines whether an element(T) is in the List<T>
+                    Returns a Boolean - true if item is found, otherwise false
+   IndexOf(T) - Searches for the first instance of Object T
+                   Returns an Int - the index of the first instance of Object T
+   Insert(Int32, T) - Inserts an element(T) into the List<T> at the specified index(Int32)
+   Remove(T) - Removes the first instance of a Object T from the List<T>
+   RemoveAt(Int32) - Removes the element at the specified index(Int32) from the List<T>
 
 # Lambda  Expressions
 * An Anonymous function (function literal, lambda abstraction, or Lambda Expression) is a function definition that is not bound to an identifier. 
