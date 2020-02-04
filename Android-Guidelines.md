@@ -713,6 +713,21 @@ Display the tooltip for 1.5 seconds. If the user takes another action before tha
 #### Motion
 Over 150ms, tooltips fade in and scale up using the deceleration curve. They fade out over 75ms.
 
+## Chips
+Chips allow users to enter information, make selections, filter content, or trigger actions. They sort of look like buttons, and normally are used to indicate if a search form has been included. 
+A good example is when sending an email, when typing in the persons name who you are sending the message too, when selected will be put into one of these chips.
+
+Anatomy
+
+1. Container
+Chip containers hold all chip elements, and their size is determined by those elements. A container can also be defined by a stroke.
+
+2. Thumbnail [optional]
+Thumbnails identify entities (like individuals) by displaying an avatar, logo, or icon.
+
+3. Text
+Chip text can be an entity
+
 # Android for Auto
 ### While this realm of guidelines are meant for app usage on the road, there are some principles that translate well into standard mobile apps as well. 
 Android auto aims to simplify the interface and standardize user interaction with voice actions to minimize distraction and prevent incidents. This can translate to other forms of transportation and mobility. 
