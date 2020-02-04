@@ -420,7 +420,7 @@ if (i>=0 && i<movies.size()) {}
 ## C#:
 
 ###List<T> Class
-
+```C#
 Namespace: System.Collections.Generic
 
 Type Parameters: T 
@@ -449,7 +449,7 @@ Methods: (Some of the most commonly used methods for List<T> not a comprehensive
    Insert(Int32, T) - Inserts an element(T) into the List<T> at the specified index(Int32)
    Remove(T) - Removes the first instance of a Object T from the List<T>
    RemoveAt(Int32) - Removes the element at the specified index(Int32) from the List<T>
-
+```
 # Lambda  Expressions
 * An Anonymous function (function literal, lambda abstraction, or Lambda Expression) is a function definition that is not bound to an identifier. 
 * Often arguments being passed to higher-order functions, or used for constructing the result of a higher-order function that needs to return a function.
