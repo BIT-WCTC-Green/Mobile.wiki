@@ -17,6 +17,12 @@ Simply follow
 The Material Environment overview is described below. 
 Mostly we think of [Components](https://material.io/guidelines/components/bottom-navigation.html) when discussing Material Design. But [Patterns](https://material.io/guidelines/patterns/confirmation-acknowledgement.html), [Animation](https://material.io/guidelines/motion/material-motion.html), [Style](https://material.io/guidelines/style/color.html) (including color scheme), and [Usability](https://material.io/design/usability/accessibility.html) also are part of Material Design.
 
+Material Design comes designed with a default theme that can be used right from the get-go. Default colors are implemented for primary, secondary, and alternatives. This default theme includes additional colors that define your UI, such as the colors for backgrounds, surfaces, errors, typography, and iconography. All of these colors can be customized for your app.  These default base set colors will provide a good starting point to design the outline of each asset to the application.
+
+
+### Primary color
+A primary color is the main color for your application's theme as it appears the most frequently throughout each page.  You can create a color theme for your app using your primary color, as well as alternatives for a dark or light version of the theme.
+
 **Quality Guidelines**
 There are basic [core concepts](https://developer.android.com/docs/quality-guidelines/core-app-quality?hl=en) to guide quality: standards for navigation, notifications, installation location, and more. The app must be stable and load quickly. Its data must be secure. See all the core considerations [here](https://developer.android.com/docs/quality-guidelines/core-app-quality?hl=en).
 Additional guidelines are specific to types of mobile device, such as [tablets](https://developer.android.com/docs/quality-guidelines/tablet-app-quality?hl=en), [cars](https://developer.android.com/docs/quality-guidelines/car-app-quality?hl=en), [television](https://developer.android.com/docs/quality-guidelines/tv-app-quality?hl=en), and [wearables](https://developer.android.com/docs/quality-guidelines/wear-app-quality?hl=en) (watches, FitBits, etc.).
@@ -25,6 +31,8 @@ Additional guidelines are specific to types of mobile device, such as [tablets](
 ## Menu Placement / Action Bar
 * Menu is placed on the top left of the screen.
 * Action bar is on the top right of the screen and can be used to navigate between pages of the app. These pages are by default set as a triple vertical dot icon, but it can be replaced by images or text.
+
+
 
 ## Standard Design
 * The app does not redefine the expected function of a system icon (such as the Back button).
