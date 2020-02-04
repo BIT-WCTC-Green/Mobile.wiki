@@ -36,9 +36,19 @@ Additional guidelines are specific to types of mobile device, such as [tablets](
 * Understanding user’s accessibility can improve an app usage, this include adding a helpful accessibility for the vision or hearing impaired and or voice prompt for other situational impaired users.
 
 ## Navigation
+##### Navigation Principles
 * The app supports standard system Back button navigation and does not make use of any custom, on-screen "Back button" prompts which all dialogs are dismissable using the Back button.
 * Multiple forms of navigation should not be used in conjunction with each other (such as having one bottom navigation menu and a separate right menu). A common exception to this is having a "more" icon in the app bar which open a side pane that includes further options.
+##### Navigation Directions
 
+**Lateral navigation**
+* refers to moving between screens at the same level of hierarchy. An app’s primary navigation component should provide access to all destinations at the top level of its hierarchy.
+
+**Forward navigation**
+* refers to moving between screens at consecutive levels of hierarchy, steps in a flow, or across an app. Forward navigation embeds navigation behavior into containers (such as cards, lists, or images), buttons, links, or by using search.
+
+**Reverse navigation**
+* refers to moving backward through screens either chronologically (within one app or across different apps) or hierarchically (within an app). Platform conventions determine the exact behavior of reverse navigation within an app.
 ## Transitions
 Transitions move the application from one page or element to another. During transitions, UI elements can behave in four ways:
 1. Persistent: The UI element transforms by moving or changing, but it remains onscreen throughout the transition process
