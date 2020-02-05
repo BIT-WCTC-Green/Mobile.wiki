@@ -21,6 +21,7 @@
 1. [SDK Setup](#sdk-setup)
    1. [Inside the Project to See Each Folder and Its Purpose](#inside-the-project-to-see-each-folder-and-its-purpose)
    1. [Resources](#resources)
+1. [Profiling and Analysis](#profiling-and-analysis)
 
 <span id="what-is-xamarin"></span>
 # What is Xamarin?
@@ -261,3 +262,11 @@ The platform was built by the developers behind Mono, an open source development
 However, unlike its predecessor, Xamarin was created as a commercial project until the company was acquired by Microsoft in 2016. Xamarin became a popular cross-platform product for developing mobile apps within the Microsoft ecosystem. This acquisition broke the financial barrier for using Xamarin. As Microsoft made Xamarin SDK open-source, it became part of Xamarin Visual Studio Integrated Development Environment.
 
 The platform has two major products: Xamarin.iOS and Xamarin.Android. In the case of iOS, the source code is compiled directly into native ARM assembly code (Ahead-of-Time compilation), while Android Xamarin apps are first compiled down to Intermediate Language and then – into native assembly code at runtime (Just-in-Time compilation). However, in both cases the process is automated and tailored to handle such issues as memory allocation, garbage collection, and platform interoperability by default.
+
+<span id="profiling-and-analysis"></span>
+# Profiling and Analysis
+Xamarin Profiler is a stand alone application that is used to analyze Xamarin applications. It analyzes the program while it is running to gather data about how your app is running on a more granular level.
+## Allocations
+The allocations tool gathers information about memory usage so that developers can see what actions and processes trigger jumps in memory usage and where optimization may be helpful.
+## Time Profiler
+The time profiler measures the amount of time that it takes an application to complete a method. This information can help developers see what methods are slowing down the application, and can thus modify them if needed.
