@@ -19,6 +19,8 @@ Mostly we think of [Components](https://material.io/guidelines/components/bottom
 
 Material Design comes designed with a default theme that can be used right from the get-go. Default colors are implemented for primary, secondary, and alternatives. This default theme includes additional colors that define your UI, such as the colors for backgrounds, surfaces, errors, typography, and iconography. All of these colors can be customized for your app.  These default base set colors will provide a good starting point to design the outline of each asset to the application.
 
+### Icon sizes
+When creating an icon, view and edit it at 400% (192 x 192 dp), which will display edges at 4dp. By maintaining this ratio, any changes to the original will be scaled up or down proportionally, which preserves sharp edges and correct alignment when the scale is returned to 100% (48dp).
 
 ### Primary color
 A primary color is the main color for your application's theme as it appears the most frequently throughout each page.  You can create a color theme for your app using your primary color, as well as alternatives for a dark or light version of the theme.
