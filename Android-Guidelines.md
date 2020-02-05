@@ -306,7 +306,9 @@ StrictMode is used to test app performance and alerts you if background processe
 # Usability
 ## Accessibility
 One part of usability for Android is making apps accessible to people with different disabilities like hearing impairment, loss of vision, broken hand, etcetera.
-_Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of this ahead of time, not as an after thought); 3) Use specific, assistive tools to make things easier
+_Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of this ahead of time, not as an after thought); 3) Use specific, assistive tools to make things easier.
+
+One thing to note about usability is that it's not optional. You can get in trouble and even sued if you don't follow the [Americans with Disabilities Act](https://www.ada.gov/anprm2010/web%20anprm_2010.htm) because everyone should have equal access to content no matter their circumstance.
 
 # Assistive technology
 Assistive technology helps increase, maintain, or improve the funcitonal capabilities of individuals with disabilities, through devices like screen readers, magnification tools, and hearing aids.
