@@ -136,6 +136,8 @@ When present, FABs are displayed on bottom app bars in one of two ways:
 * Inset: The FAB is at the same elevation as the bottom app bar, and the bar shape transforms to let the FAB dock in a notch carved into the bottom app bar.
 
 ## Notifications
+Notifications are brief messages that users can access at any time from the status bar. They provide updates, reminders, or information that's important. Touching a notification opens the associated app.
+
 * Notifications are persistent only if related to ongoing events (such as music playback or a phone call).
 * Notifications do not contain advertising or content unrelated to the core function of the app, unless the user has opted in.
 
