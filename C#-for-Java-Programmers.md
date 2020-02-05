@@ -12,6 +12,9 @@
 - Java will run on _Any_ operating system
 - C# and Java's ability to exchange information
 - C# is a more complex language than Java
+- C# supports operator and conversion overloading
+- Java lacks support for properties
+- C# interfaces cannot declare fields
 
 ## Keyword Comparison
 Most C# and Java keywords with different names are so similar in functionality and meaning that they may be called _equivalent_. This is a very long list of keywords. This next section will provide some notes and examples between Java and C# code samples. 
