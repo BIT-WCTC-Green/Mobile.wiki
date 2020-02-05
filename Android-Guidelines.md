@@ -3,13 +3,12 @@ The markets with the fastest growing internet and smartphone penetration can hav
 * Slow, intermittent, or expensive connectivity.
 * Devices with screens, memory, and processors that may be less capable than devices in other markets.
 * Limited opportunities to recharge batteries during the day.
-* Accessibility and app visibility.
+To help your app succeed and deliver the best possible experience in developing markets, we've put together some advice on how to address these issues.
+* Understanding accessibility and increasing app visibility.
 * Security – To protect the users and your app.
 * API compatibility.
 * The Copyright protected act.
 
-
-To help your app succeed and deliver the best possible experience in developing markets, we've put together some advice on how to address these issues.
 
 The practices described in this section are relevant to all apps, not only apps published in developing markets. Apps that use memory, power, and network bandwidth efficiently will perform better in any market and produce a better experience for all users.
 
@@ -163,7 +162,8 @@ https://developer.android.com/docs/quality-guidelines/core-app-quality#fn
 * Audio: Doesn’t play audio if app is not in foreground or not being used, unless this is a core feature (music app).  Audio resumes when app returns to the foreground or indicates that it is paused when it returns to the screen.
 * UI and Graphics: Supports both orientations quickly (landscape and portrait) and shows same features and fills the screen.  
 * User/app state: It shouldn’t be running if it is not in use (i.e keeping GPS power-on).  It shouldn’t run in background unless it is a core feature. The app accurately resumes the app when it last accessed, or as closely as possible to the previous state.
-
+* Connectivity: The app should notify users when connectivity is lost, but should have a usable offline state, allowing the user to still preform some actions locally that will be preformed when the connection is restored. Slower connections should cause the app to prioritize relevant data and applications should detect changes in the network and adapt accordingly. Image loading libraries and local caching assist in reducing the amount of data needing to be transferred.
+* Connectivity: The app should notify users when connectivity is lost, but should have a usable offline state, allowing the user to still preform some actions locally that will be preformed when the connection is restored. Slower connections should cause the app to prioritize relevant data and applications should detect changes in the network and adapt accordingly. Image loading libraries and local caching assist in reducing the amount of data needing to be transferred.
 
 # Compatibility, Performance, and Stability
 Compatability, performance and stability
