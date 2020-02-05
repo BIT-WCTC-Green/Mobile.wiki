@@ -7,6 +7,8 @@ The markets with the fastest growing internet and smartphone penetration can hav
 * Security – To protect the users and your app.
 * API compatibility.
 * The Copyright protected act.
+
+
 To help your app succeed and deliver the best possible experience in developing markets, we've put together some advice on how to address these issues.
 
 The practices described in this section are relevant to all apps, not only apps published in developing markets. Apps that use memory, power, and network bandwidth efficiently will perform better in any market and produce a better experience for all users.
