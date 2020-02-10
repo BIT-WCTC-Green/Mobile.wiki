@@ -821,7 +821,8 @@ C#
     note.Date = DateTime.UtcNow;
     await App.Database.SaveNoteAsync(note);
     await Navigation.PopAsync();
-}```
+}
+```
 
 Briefly, this saves the note in the database and navigates back to the previous page.
 
@@ -831,8 +832,8 @@ To wire the XAML save button to the OnSaveButtonClicked method (NoteEntryPage cl
 
 XAML
 ```<Button Text="Save"
-        Clicked="OnSaveButtonClicked" />```
-
+        Clicked="OnSaveButtonClicked" />
+```
 
 
 # Xamarin.Forms Examples
