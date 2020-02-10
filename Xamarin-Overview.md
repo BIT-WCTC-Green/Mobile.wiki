@@ -44,7 +44,12 @@ Deliver native Android, iOS, and Windows apps with a single shared .NET code bas
 * **Xamarin.IOS -** MapKit, UIKit, iBeacon, CoreGraphics, CoreMotion, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
 * **Xamarin.Android -** Text-to-Speech, Toolbar, Printing Framework, RenderScript, NFC, System.Net, System, System.IO, System.Linq, System.Xml. System.Data, System.Collections, System.Numerics, System.Core, System.ServiceModel.
 
-<span id="develop-on-pc-or-mac"></span>
+### Additional platform support
+* Samsung Tizen
+* macOS
+* GTK#
+* WPF
+
 ## Develop on PC or Mac
 * World-class IDEs on your preferred OS
 * Use Visual Studio, a fully-featured and extensible IDE on Windows. Or, use Visual Studio for Mac, a rich IDE for macOS. Both offer UI designers, efficient code editing, debugging and publishing tools, and more.
