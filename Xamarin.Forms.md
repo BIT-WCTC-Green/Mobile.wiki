@@ -248,9 +248,9 @@ There are two techniques to create user interfaces in Xamarin.Forms:
 
 * Create the user-interface entirely with C# source code.
 * Extensible Application Markup Language (XAML), a declarative markup language that is used to describe user interfaces.
-* The same results can be achieved regardless of which method you use
-* Views and layouts
-* There are four main control groups used to create the user interface of a Xamarin.Forms application.
+ The same results can be achieved regardless of which method you use
+## Views and layouts
+ There are four main control groups used to create the user interface of a Xamarin.Forms application.
 
 * Pages – Xamarin.Forms pages represent cross-platform mobile application screens. 
 * Layouts – Xamarin.Forms layouts are containers used to compose views into logical structures. 
