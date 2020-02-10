@@ -837,7 +837,7 @@ Important core aspects are Functionality and Visual Design.
 * Can trigger actions on installed apps and commence searches
 * [Voice Capabilities](https://developer.android.com/training/wearables/apps/voice.html)
 
-#How to improve connectivity
+# How to improve connectivity
 Over half of all users worldwide will experience your app over a 2G connection. Improve their experience! Optimize for low-speed and offline working by storing data, queuing requests, and optimizing images.
 
 Here are some tips on how:
