@@ -146,15 +146,17 @@ When possible, present choices. Make data entry as efficient as possible. Consid
 * Use relevant and consistent language and imagery. You tap, flick, swipe, pinch, and drag content on the touchscreen. You press physical buttons and content that responds to 3D Touch. You rotate and shake the device.
 * Refer to dates accurately. Generally, dates should reflect the time zone of the person viewing the event. An exception to this would be for flight tracking.
 
-### Typography
+## Typography
+### Fonts
 * San Francisco (SF) is system typeface in iOS. For legibility, clarity, and consistency
-* Emphasize important info: font weight, size and color to highlight
+* New York (NY). New York is a serif typeface that provides a unique tone designed to complement the SF fonts.
+### Typography Guidelines
 * If possible use a single typeface: mixing typefaces and make app seem sloppy.  
 * Use built-in text styles whenever possible: these are visually distinct and keep legibility.  
 * Make sure custom fonts are legible: best to stick with system fonts, make sure its readable (Even at small sizes)
 * Implement accessibility features for custom fonts: 
 Dynamic Type sizes
-* San Francisco typeface legible in small and large sizes.  
+* San Francisco and New York typeface legible in small and large sizes.  
 * Prioritize content when responding to text-size changes (cases of visually impaired)
 * Use correct font variant in interface mockups
 
