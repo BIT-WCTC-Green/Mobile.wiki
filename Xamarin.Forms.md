@@ -815,13 +815,13 @@ Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.
 A XAML object can fire events. Those events are handled in the code-behind file (C#). For example, clicking the Save button triggers the Clicked event which fires this OnSaveButtonClicked method (which is in the code-behind for the NoteEntryPage class).
 
 C#
-> async void OnSaveButtonClicked(object sender, EventArgs e)
-> {
->     var note = (Note)BindingContext;
->     note.Date = DateTime.UtcNow;
->     await App.Database.SaveNoteAsync(note);
->     await Navigation.PopAsync();
-> }
+`async void OnSaveButtonClicked(object sender, EventArgs e)`
+`{`
+    `var note = (Note)BindingContext;`
+    `note.Date = DateTime.UtcNow;`
+    `await App.Database.SaveNoteAsync(note);`
+    `await Navigation.PopAsync();`
+`}`
 
 Briefly, this saves the note in the database and navigates back to the previous page.
 
@@ -830,8 +830,8 @@ Note: The code-behind file for a XAML class can access an object defined in XAML
 To wire the XAML save button to the OnSaveButtonClicked method (NoteEntryPage class):
 
 XAML
-> <Button Text="Save"
->         Clicked="OnSaveButtonClicked" />
+`<Button Text="Save"`
+        `Clicked="OnSaveButtonClicked" />`
 
 
 
