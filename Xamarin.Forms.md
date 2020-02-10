@@ -54,8 +54,11 @@ Developing Xamarin.Forms apps for UWP requires:
 * Windows 10 (latest version recommended, Fall Creators minimum)
 * Visual Studio 2019 recommended (Visual Studio 2017 version 15.8 minimum)
 * [Windows 10 SDK](https://dev.windows.com/downloads/windows-10-sdk)
+* Knowledge of C#.
+* (optional) A paired Mac to build the application on iOS
 
 You can [add a Universal Windows Platform (UWP) App](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/platform/windows/installation/index) to an existing Xamarin.Forms solution at any time.
+
 
 ## Deprecated platforms
 
