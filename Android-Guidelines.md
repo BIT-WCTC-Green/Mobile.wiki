@@ -163,10 +163,9 @@ https://developer.android.com/docs/quality-guidelines/core-app-quality#fn
 * UI and Graphics: Supports both orientations quickly (landscape and portrait) and shows same features and fills the screen.  
 * User/app state: It shouldn’t be running if it is not in use (i.e keeping GPS power-on).  It shouldn’t run in background unless it is a core feature. The app accurately resumes the app when it last accessed, or as closely as possible to the previous state.
 * Connectivity: The app should notify users when connectivity is lost, but should have a usable offline state, allowing the user to still preform some actions locally that will be preformed when the connection is restored. Slower connections should cause the app to prioritize relevant data and applications should detect changes in the network and adapt accordingly. Image loading libraries and local caching assist in reducing the amount of data needing to be transferred.
-* Connectivity: The app should notify users when connectivity is lost, but should have a usable offline state, allowing the user to still preform some actions locally that will be preformed when the connection is restored. Slower connections should cause the app to prioritize relevant data and applications should detect changes in the network and adapt accordingly. Image loading libraries and local caching assist in reducing the amount of data needing to be transferred.
 
 # Compatibility, Performance, and Stability
-Compatability, performance and stability
+Compatibility, performance and stability
 
 https://developer.android.com/docs/quality-guidelines/core-app-quality
 
@@ -319,7 +318,7 @@ _Tips:_ 1) Create clear, simple layouts; 2) Be accommodating in design (think of
 One thing to note about usability is that it's not optional. You can get in trouble and even sued if you don't follow the [Americans with Disabilities Act](https://www.ada.gov/anprm2010/web%20anprm_2010.htm) because everyone should have equal access to content no matter their circumstance.
 
 # Assistive technology
-Assistive technology helps increase, maintain, or improve the funcitonal capabilities of individuals with disabilities, through devices like screen readers, magnification tools, and hearing aids.
+Assistive technology helps increase, maintain, or improve the functional capabilities of individuals with disabilities, through devices like screen readers, magnification tools, and hearing aids.
 
 ## Screen readers
 A **screen reader** is a program that uses a braille display or reads text aloud, such as Google's screen reader [TalkBack](https://support.google.com/accessibility/android/answer/6283677?hl=en&amp;ref_topic=3529932). Content can be labelled for those who use screen readers or experience a text-only version of your UI.
@@ -837,3 +836,23 @@ Important core aspects are Functionality and Visual Design.
 * Uses Google framework
 * Can trigger actions on installed apps and commence searches
 * [Voice Capabilities](https://developer.android.com/training/wearables/apps/voice.html)
+
+#How to improve connectivity
+Over half of all users worldwide will experience your app over a 2G connection. Improve their experience! Optimize for low-speed and offline working by storing data, queuing requests, and optimizing images.
+
+Here are some tips on how:
+
+Optimize images
+* Serve WebP images
+* Dynamically size images
+* Use image loading libraries
+
+Optimize networking
+* Make your app usable offline
+* Use Room to fetch and cache data
+* Deduplicate network requests
+
+Fine-tune data transfer
+* Prioritize bandwidth
+* Use less bandwidth on slower connections
+* Detect network changes, then change app behavior
