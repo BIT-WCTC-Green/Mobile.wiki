@@ -787,6 +787,27 @@ The secondary action card contains features of up to four actions. They include 
 
 Users have different expectations when watching TV, compared to using a phone or tablet. A typical TV user sits about 10 feet away from the screen, so small details are less noticeable and small text is hard to read. Since users sit away from a TV, they must use a remote control device to navigate and make selections rather than touching elements on the screen. These differences significantly affect the requirements for what makes a good TV user experience.
 
+### there 4 main views to condenser for android TVs
+
+* Browse View
+   This is the first thing the user sees.
+   It should show the most reverent items front and center.
+   put your content into a grid view.
+   Access to the Search must be quick to access
+   must include a Browse view with categories.
+* Detail View
+   This view must details about the media that the user is about to consume.
+   I must have all actions in a row.
+   it must have art work to go with it.
+* Consumption View
+   Is divided into Primary and secondary controls
+   Primary controls should have a maximum of seven actions and is the primary way to control the media.
+  Secondary actions display below the transport card, and contain non-essential functionality like closed captioning and aspect ratio. A maximum of five secondary actions is recommended.
+* In-app Search
+  Should have a text and speech in put.
+  Apps including the in-app search feature should also participate in Global Search, which allows Google to index their app so that users can find your app’s content even when it is not in the foreground.
+
+
 The first step toward creating a great experience for TV users is to review and follow the Android TV design guidelines, which provides instructions on how to build the best user experience for TV apps. You should also review the Building TV Apps training, to understand the fundamental implementation requirements for a TV app.
 
 # Android for Wearables
