@@ -1053,3 +1053,16 @@ public class SwipeContainerPageCS : ContentPage
 ```
 
 The Swiped event within the SwipeGestureRecognizer is fired when the BoxView receives a swipe gesture. It is handled by the SwipeContainer class, which fires its own Swipe event. This Swipe event is handled on the page. The direction of the swipe can then be determined by examining the SwipedEventArgs then you can use custom logic to respond to the swipe as required.
+
+
+# Map Position
+The Xamarin.Forms.Maps namespace contains a [Position](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.position?view=xamarin-forms) struct that's typically used when positioning a map and its pins, and a [Distance](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.distance?view=xamarin-forms) struct that can optionally be used when positioning a map.
+
+## Position
+The Position struct encapsulates a position stored as latitude and longitude values. This struct defines two read-only properties:
+
+Latitude, of type double, which represents the latitude of the position in decimal degrees.
+Longitude, of type double, which represents the longitude of the position in decimal degrees.
+Position objects are created with the Position constructor, which requires latitude and longitude arguments specified as double values: Position position = new Position(36.9628066, -122.0194722);
+
+Note! When creating a Position object, the latitude value will be clamped between -90.0 and 90.0, and the longitude value will be clamped between -180.0 and 180.0.
