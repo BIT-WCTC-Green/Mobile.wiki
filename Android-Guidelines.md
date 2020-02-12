@@ -877,3 +877,10 @@ Fine-tune data transfer
 * Prioritize bandwidth
 * Use less bandwidth on slower connections
 * Detect network changes, then change app behavior
+
+### Device Capability
+Reaching new users means supporting an increasing variety of Android platform versions and device specifications. To improve the user experience, optimize for common RAM configurations, and screen sizes and resolutions.
+* Your app can provide a better user experience for billions of users if it supports screens of various sizes and resolutions.
+* Not all of your users may be using devices powered by the latest, greatest version of the Android platform.
+* Memory is an unsung hero of the user experience. Good memory management can make your app more stable and more performance in some cases, its effective use may be the only thing making your app usable at all. 
+
