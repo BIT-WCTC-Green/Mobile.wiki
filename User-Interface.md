@@ -12,3 +12,6 @@ Apps that are unresponsive when performing background activity feel slow and red
 
 ## Empty States
 Empty states occur when a view has no content to show. It might be a list that has no items or a search that returns no results. Avoid empty states using starter, educational, or best match content. When these options aren’t applicable display a non-interactive image and a text tagline that tell the user what they’ll see when there is something to display.
+
+## Haptics
+Haptics engage people's sense of touch to enhance the experience of interacting with onscreen interfaces. For example, when an Apple Pay transaction is confirmed, the system plays haptics in addition to providing visual and auditory feedback. Haptics can also enhance touch gestures and interactions like scrolling through a picker or toggling a switch.
