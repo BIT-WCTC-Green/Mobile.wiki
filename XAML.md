@@ -143,13 +143,13 @@ Despite the similarities of their names, x:Static and StaticResource are very di
 
 The StaticResource markup extension is supported by XAML implementations that define a resource dictionary, while x:Static is an intrinsic part of XAML, as the x prefix reveals.
 
-Exmpale
-XAML
+Exampale
+```XAML
 <Label Text="Hello, XAML!"
        VerticalOptions="{x:Static LayoutOptions.Start}"
        HorizontalTextAlignment="{x:Static TextAlignment.Center}"
        TextColor="{x:Static Color.Aqua}" />
-
+```
 ## Shared Resources
 In XAML, sometimes we want certain objects to have to same property settings without having to rewrite the value over and over again. For example, if we have 5 buttons on the page and want to test out different colors for the buttons, if you assign a color to each, in order to change the color you would have to go back to each and rewrite the color 5 times.
 
@@ -421,7 +421,7 @@ Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widt
 
 ## Data Binding Example
 The following code uses data binding to change values in two fields using the value provided in another. The referenced variable is x:name. You may notice that one label has a name for the reference, and the other doesn't. This is because the Name field isn't required.
-```
+```XAML
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="XamlSamples.SliderBindingsPage"
@@ -457,7 +457,8 @@ ListView defines an ItemsSource property of type IEnumerable, and it displays th
 
 However, the items in the ListView collection can be displayed any way you want through the use of a template, which involves a class that derives from Cell.
 
-##XAML Examples
+## XAML Examples
+```XAML
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
@@ -467,6 +468,7 @@ However, the items in the ListView collection can be displayed any way you want 
     <ListView ItemsSource="{x:Static local:NamedColor.All}" />
 
 </ContentPage>
+```
 
 In a typical Implementation, the  ViewModel implements the INotifyPropertyChanged Interface which means the class fires a PropertyChanged method event whenever one of its properties changes. The data binding mechanism in Xamarin.Forms attach a handler to this PropertyChanged event so it can be notified when a property changes on the target this is similar to the observer pattern.
 
@@ -536,19 +538,22 @@ In the One-Shot DateTime program, two of the children contain bindings to proper
 ## Adding a swipe gesture recognizer
 To make a View recognize a swipe gesture, create a SwipeGestureRecognizer instance, set the Direction property to a SwipeDirection enumeration value (Left, Right, Up, or Down), optionally set the Threshold property, handle the Swiped event, and add the new gesture recognizer to the GestureRecognizers collection on the view. The following code example shows a SwipeGestureRecognizer attached to a BoxView:
 
-XAML
+```XAML
 
 <BoxView Color="Teal" ...>
     <BoxView.GestureRecognizers>
         <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
     </BoxView.GestureRecognizers>
 </BoxView>
+```
+
 Here is the equivalent C# code:
 
-C#
+```C#
 var boxView = new BoxView { Color = Color.Teal, ... };
 var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.Left };
 leftSwipeGesture.Swiped += OnSwiped;
 
 boxView.GestureRecognizers.Add(leftSwipeGesture);
+```
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored.
