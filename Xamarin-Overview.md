@@ -100,6 +100,34 @@ When a user interacts with your app, they are interacting with the view layer. T
 * Animations and UIViewController transitions.
 * Classes that are part of UIKit/AppKit, Core Animation and Core Graphics.
 
+### Introduction to Xamarin.Forms Styles
+Styles allow the appearance of visual elements to be customized. Styles are defined for a specific type and contain values for the properties available on that type. Xamarin.Forms applications often contain multiple controls that have an identical appearance. For example, an application may have multiple Label instances that have the same font options and layout options, as shown in the following XAML code example:
+
+`
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Styles.NoStylesPage"
+    Title="No Styles"
+    IconImageSource="xaml.png">
+    <ContentPage.Content>
+        <StackLayout Padding="0,20,0,0">
+            <Label Text="These labels"
+                   HorizontalOptions="Center"
+                   VerticalOptions="CenterAndExpand"
+                   FontSize="Large" />
+            <Label Text="are not"
+                   HorizontalOptions="Center"
+                   VerticalOptions="CenterAndExpand"
+                   FontSize="Large" />
+            <Label Text="using styles"
+                   HorizontalOptions="Center"
+                   VerticalOptions="CenterAndExpand"
+                   FontSize="Large" />
+        </StackLayout>
+    </ContentPage.Content>
+</ContentPage>
+`
+
 <span id="the-controller-layer"></span>
 ### The Controller Layer
 * The controller layer is the least reusable part of your app, because it involves your domain-specific rules. It should be no surprise that what makes sense in your app probably wouldn’t make sense in someone else’s.
