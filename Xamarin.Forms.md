@@ -271,6 +271,28 @@ At runtime, each control will be mapped to its native equivalent, which is rende
 
 Controls are hosted inside of a layout. The StackLayout class – a commonly used layout used layout
 
+## DESIGN PRINCIPLES
+When designing for user interfaces, these are some general design rules that are recommended to be followed for effective user interface design.
+
+### Aesthetic Integrity
+This means that apps should have a relevant design to its function. A banking app should have a professional and clean layout as to imply security and a serious tone. 
+
+### Consistency
+A design should utilize the same types of elements throughout the interface. For example, buttons should all have the same shape so that the user knows what buttons look like.
+
+### Direct Manipulation
+Utilizing phone features such as rotation or accelerometers directly influences onscreen content. For example, rotating the phone resizes the content.
+
+### Feedback
+User interactions should give the user immediate feedback to encourage behavior and keep the user visually informed that something happened after they interacted on the interface. For example, button should tell the user that the button is clicked with an animation or direct effect. 
+
+### Metaphors
+Making the user interface look or feel like something that it is not. For example, a book app where you can read ebooks may utilize a page flip animation to simulate actually reading on a book, signifying that the interface can be used like a book.
+
+### User Control
+Putting choice in the user's hands when necessary. This keeps the user in control and comfortable when the app is running. For example, when deleting a document, asking the user if they are sure that they want to delete the app keeps the user in control of the app.
+
+
 ## PROPERTIES
 ## HOW TO USE APP.PROPERTIES
 The Application class defines the Properties property as static. It also defines another property 
