@@ -557,3 +557,15 @@ leftSwipeGesture.Swiped += OnSwiped;
 boxView.GestureRecognizers.Add(leftSwipeGesture);
 ```
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored.
+
+## Adding a Pinch Gesture Recognizer
+XAML supports the creation of a PinchGestureRecognizer to support calling actions when users pinch a UI element. This is commonly used to zoom in on images or content in a view. The XAML for a Pinch Gesture Recognizer is as follows:
+```XAML
+<ExampleImage Source="exImage.jpg">
+  <Image.GestureRecognizers>
+    <PinchGestureRecognizer PinchUpdated="OnExampleImagePinch" />
+  </Image.GestureRecognizers>
+</Image>
+```
+In this example, the ```PinchGestureRecognizer``` is attached to an Image Element, and the ```OnPinchUpdated``` function will be called when the user pinches the image.
+For more information see: [https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch)
