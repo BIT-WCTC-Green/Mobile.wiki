@@ -888,3 +888,22 @@ Reaching new users means supporting an increasing variety of Android platform ve
 * Not all of your users may be using devices powered by the latest, greatest version of the Android platform.
 * Memory is an unsung hero of the user experience. Good memory management can make your app more stable and more performance in some cases, its effective use may be the only thing making your app usable at all. 
 
+## Reduce data costs
+
+###Reduce App Size
+
+
+#### Reduce APK graphical Assets
+use SVG format for images and WebP for photos
+
+##### Reduce code size
+The more libraries you need is the more code needed to run, and not all are made to be used in apps.
+ProGuard can be used to find unneeded code and remove it from the apk.
+
+#### Allow it to be used on an SD card
+needs explicit permission from the app to be written on an SD card and is not allowed by default.
+changed in the AndroidManifest.xml file under android:installLocation flag
+
+####Reduce Disk usage
+More likely to be uninstalled if it takes up a lot of disk space and the user is running low.
+Apply boundaries around your caches.
