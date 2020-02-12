@@ -1014,3 +1014,14 @@ Use a full-screen modal view for immersive content—such as videos, photos, or 
 **Coordinate the modal view appearance with your app.** For example, when a modal view includes a navigation bar, it should use the same appearance as the navigation bar in your app.
 
 **Choose a modal transition style that makes sense in your app.** Use a transition style that coordinates with your app and enhances the awareness of the temporary context shift. The default transition vertically slides the modal view up from the bottom of the screen and back down when it’s dismissed. Use consistent modal transition styles throughout your app.
+
+### Context Menus
+In iOS 13 and later, you can use context menus to give people access to additional functionality related to onscreen items without cluttering the interface.
+* Adopt context menus consistently.
+* Include only the most commonly used commands that apply to the item.
+* Use submenus to manage complexity. 
+* Keep submenus to one level. 
+* Place the most frequently used items at the top of the menu.
+* Use separators to group related menu items.
+* Avoid providing a context menu and an edit menu for the same item.
+* Avoid providing an action button that opens the item preview.
