@@ -548,6 +548,7 @@ There are two XAML namespace declarations that are always within the root elemen
 > xmlns="http://xamarin.com/schemas/2014/forms"
 * The second says to use the x prefix. XAML uses prefixes to declare non-default namespaces (the prefix is used when referencing types within the namespace). This line says elements defined within the XAML code with a prefix of x are elements and attributes intrinsic to XAML (specifically the 2009 XAML specification).
 > xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+
 Example declaration:
 ```XAML
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
