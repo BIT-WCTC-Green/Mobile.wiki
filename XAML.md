@@ -40,7 +40,11 @@ Properties and types in XAML
 
 Event handling in XAML
 
-> Once your XAML UI is defined, you will add code to respond to user interactions. Xamarin.Forms notifies you of user input through standard .NET events. T
+> Once your XAML UI is defined, you will add code to respond to user interactions. Xamarin.Forms notifies you of user input through standard .NET events.
+
+> There are two fundamental ways that code and XAML interact. 
+> * An object defined in XAML can fire an event that is handled in the code-behind file.
+> * The code-behind file can access an object defined in XAML using the name assigned to it with the x:Name attribute. 
 
 XAML Tags
 
