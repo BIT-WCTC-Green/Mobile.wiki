@@ -6,9 +6,11 @@ Xamarin.Forms is a feature that comes with Xamarin. It provides a cross-platform
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/what-is-xamarin-forms-images/xamarin-forms-architecture.png)
 Xamarin.Forms provides a consistent API for creating UI elements across platforms. This API can be implemented in either XAML or C# and supports databinding for patterns such as Model-View-ViewModel (MVVM).
 
-At runtime, Xamarin.Forms utilizes platform renderers to convert the cross-platform UI elements into native controls on Android, iOS and UWP. The allows developers to get native look, feel and performance while realizing the benefits of code sharing across platforms.
+At runtime, Xamarin.Forms utilizes platform renderers to convert the cross-platform UI elements into native[1] controls on Android, iOS and UWP. The allows developers to get native look, feel and performance while realizing the benefits of code sharing across platforms.
 
 Xamarin.Forms applications typically consist of a shared .NET Standard library and individual platform projects. The shared library contains the XAML or C# views and any business logic such as services, models or other code. The platform projects contain any platform-specific logic or packages the application requires.
+
+[1] Native means compiled in the phone's language, as opposed to HTML/JavaScript with a wrapper that opens a browser without bars to look like a mobile app. Xamarin binds to the underlying libraries on the phone ("bound" as if compiled together).
 
 # Xamarin.Forms Requirements
 
