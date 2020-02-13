@@ -548,6 +548,7 @@ There are two XAML namespace declarations that are always within the root elemen
 > xmlns="http://xamarin.com/schemas/2014/forms"
 * The second says to use the x prefix. XAML uses prefixes to declare non-default namespaces (the prefix is used when referencing types within the namespace). This line says elements defined within the XAML code with a prefix of x are elements and attributes intrinsic to XAML (specifically the 2009 XAML specification).
 > xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+Example declaration:
 ```XAML
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -577,7 +578,7 @@ In XAML, namespace declarations inherit from parent element to child element. A 
 
 Types can be referenced in XAML by declaring a XAML namespace with a prefix, with the namespace declaration specifying the Common Language Runtime (CLR) namespace name and optionally an assembly name. This is achieved by defining values for the following keywords within the namespace declaration:
 
-* clr-namespace: or using: – the CLR namespace declared within the assembly that contains the types to expose as XAML elements. This keyword is required.
+* clr-namespace: or using: – the CLR namespace declared within the assembly that contains the types to expose as XAML elements. (Example: xmlns:sys="clr-namespace:System;assembly=mscorlib" above.) This keyword is required.
 * assembly= – the assembly that contains the referenced CLR namespace. This value is the name of the assembly, without the file extension. The path to the assembly should be established as a reference in the project file that contains the XAML file that will reference the assembly. This keyword can be omitted if the clr-namespace value is within the same assembly as the application code that's referencing the types.
 **: vs = vs ; **
 > The character separating the clr-namespace/using token from its value is a colon; the character separating the assembly token from its value is an equal sign; the character to use between the two tokens is a semicolon.
