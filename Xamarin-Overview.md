@@ -38,7 +38,7 @@ Deliver native Android, iOS, and Windows apps with a single shared .NET code bas
 <span id="target-all-platforms"></span>
 ## Target all platforms
 * Single shared codebase for Android, iOS, and Windows
-* Share code everywhere. Use the same language, APIs and data structures for 75+% of app code across all mobile development platforms.
+* Share code everywhere. Use the same language, APIs and data structures for 75+% (updated to 90% 09/16/2019) of app code across all mobile development platforms.
 
 <span id="xamarin-offers-100-api-coverage"></span>
 ## Xamarin offers 100% API Coverage
