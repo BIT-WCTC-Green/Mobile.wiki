@@ -61,6 +61,7 @@ Deliver native Android, iOS, and Windows apps with a single shared .NET code bas
 * **Base Class Library (BCL)** – Xamarin applications use the .NET BCL, a massive collection of classes that have comprehensive and streamlined features such as powerful XML, Database, Serialization, IO, String, and Networking support, just to name a few.
 * **Integrated Development Environment (IDE)** – Xamarin uses Visual Studio for Mac on Mac OS X and Visual Studio on Windows.  
 * **Mobile Cross Platform Support** – Xamarin offers sophisticated cross-platform support for the three major mobile platforms of iOS, Android, and Windows Phone.
+* **One-stop development for 96% of all mobile devices** - based on a Nielsen marketing Q3 2016 survey 
 
 <span id="how-does-xamarin-work"></span>
 ## How Does Xamarin Work?
