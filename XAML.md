@@ -544,23 +544,30 @@ In the One-Shot DateTime program, two of the children contain bindings to proper
 --or what those xmlns: and x: mean.
 ## [Overview](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/namespaces#overview)
 There are two XAML namespace declarations that are always within the root element of a XAML file. 
-* The first defines the default namespace, as shown in the following XAML code example:
+* The first defines the default namespace. Elements in the XAML file with no prefix refer to Xamarin.Forms classes, such as [ContentPage](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.contentpage).
 > xmlns="http://xamarin.com/schemas/2014/forms"
-This says that elements int the XAML file with no prefix refer to Xamarin.Forms classes, such as ContentPage(https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.contentpage).
-* The second namespace declaration uses the x prefix, as shown in the following XAML code example:
+* The second says to use the x prefix. XAML uses prefixes to declare non-default namespaces (the prefix is used when referencing types within the namespace). This line says elements defined within the XAML code with a prefix of x are elements and attributes intrinsic to XAML (specifically the 2009 XAML specification).
 > xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-XAML uses prefixes to declare non-default namespaces, with the prefix being used when referencing types within the namespace. The x namespace declaration specifies that elements defined within the XAML with a prefix of x are used for elements and attributes that are intrinsic to XAML (specifically the 2009 XAML specification).
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:sys="clr-namespace:System;assembly=mscorlib"
+             x:Class="XamlSamples.OneShotDateTimePage"
+             Title="One-Shot DateTime Page">
+
+</ContentPage>
+```
 
 ### x namespace attributes supported by Xamarin.Forms:
 Construct - Description
-[x:Arguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Constructor arguments for a non-default constructor, or for a factory method object declaration.
-x:Class	 - Namespace and class name for a class defined in XAML. The class name must match the class name of the code-behind file. Can only appear in the root element of a XAML file.
-[x:DataType](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/data-binding/compiled-bindings) -	The type of the object that the XAML element (and its children) will bind to.
-[x:FactoryMethod](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	A factory method that can be used to initialize an object.
-[x:FieldModifier](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/field-modifiers) -	Access level for generated fields for named XAML elements.
-x:Key -	Unique user-defined key for each resource in a ResourceDictionary. Typically used as the argument for the StaticResource markup extension.
-x:Name -	Runtime object name for the XAML element. Like declaring a variable in code.
-[x:TypeArguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Generic type arguments for the constructor of a generic type.
+* [x:Arguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Constructor arguments for a non-default constructor, or for a factory method object declaration.
+* x:Class	 - Namespace and class name for a class defined in XAML. The class name must match the class name of the code-behind file. Can only appear in the root element of a XAML file.
+* [x:DataType](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/data-binding/compiled-bindings) -	The type of the object that the XAML element (and its children) will bind to.
+* [x:FactoryMethod](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	A factory method that can be used to initialize an object.
+* [x:FieldModifier](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/field-modifiers) -	Access level for generated fields for named XAML elements.
+* x:Key -	Unique user-defined key for each resource in a ResourceDictionary. Typically used as the argument for the StaticResource markup extension.
+* x:Name -	Runtime object name for the XAML element. Like declaring a variable in code.
+* [x:TypeArguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Generic type arguments for the constructor of a generic type.
 
 > In addition to the namespace attributes listed above, Xamarin.Forms also includes markup extensions that can be consumed through the x namespace prefix. For more information, see [Consuming XAML Markup Extensions](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/markup-extensions/consuming).
 
@@ -572,7 +579,8 @@ Types can be referenced in XAML by declaring a XAML namespace with a prefix, wit
 
 * clr-namespace: or using: – the CLR namespace declared within the assembly that contains the types to expose as XAML elements. This keyword is required.
 * assembly= – the assembly that contains the referenced CLR namespace. This value is the name of the assembly, without the file extension. The path to the assembly should be established as a reference in the project file that contains the XAML file that will reference the assembly. This keyword can be omitted if the clr-namespace value is within the same assembly as the application code that's referencing the types.
-> **: vs = vs ;**The character separating the clr-namespace/using token from its value is a colon; the character separating the assembly token from its value is an equal sign; the character to use between the two tokens is a semicolon.
+**: vs = vs ; **
+> The character separating the clr-namespace/using token from its value is a colon; the character separating the assembly token from its value is an equal sign; the character to use between the two tokens is a semicolon.
 
 ## Adding a swipe gesture recognizer
 To make a View recognize a swipe gesture, create a SwipeGestureRecognizer instance, set the Direction property to a SwipeDirection enumeration value (Left, Right, Up, or Down), optionally set the Threshold property, handle the Swiped event, and add the new gesture recognizer to the GestureRecognizers collection on the view. The following code example shows a SwipeGestureRecognizer attached to a BoxView:
