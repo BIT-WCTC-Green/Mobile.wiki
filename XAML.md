@@ -584,6 +584,23 @@ Types can be referenced in XAML by declaring a XAML namespace with a prefix, wit
 **: vs = vs ; **
 > The character separating the clr-namespace/using token from its value is a colon; the character separating the assembly token from its value is an equal sign; the character to use between the two tokens is a semicolon.
 
+## Defining a custom namespace schema
+The sample application contains a library that exposes some simple controls, such as CircleButton:
+```C#
+using Xamarin.Forms;
+
+namespace MyCompany.Controls
+{
+    public class CircleButton : Button
+    {
+        ...
+    }
+}
+```
+All the controls in the library reside in the MyCompany.Controls namespace. These controls can be exposed to a calling assembly through a custom namespace schema.
+
+A custom namespace schema is defined with the XmlnsDefinitionAttribute class, which specifies the mapping between a XAML namespace and one or more CLR namespaces. The XmlnsDefinitionAttribute takes two arguments: the XAML namespace name, and the CLR namespace name. The XAML namespace name is stored in the XmlnsDefinitionAttribute.XmlNamespace property, and the CLR namespace name is stored in the XmlnsDefinitionAttribute.ClrNamespace property.
+
 ## Adding a swipe gesture recognizer
 To make a View recognize a swipe gesture, create a SwipeGestureRecognizer instance, set the Direction property to a SwipeDirection enumeration value (Left, Right, Up, or Down), optionally set the Threshold property, handle the Swiped event, and add the new gesture recognizer to the GestureRecognizers collection on the view. The following code example shows a SwipeGestureRecognizer attached to a BoxView:
 
