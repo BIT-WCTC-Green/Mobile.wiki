@@ -648,3 +648,19 @@ The options along the top of the preview pane are:
 * Device - Drop-down list of Android or iOS devices including resolution and screen size
 * Portrait (icon) – uses portrait orientation for the preview
 * Landscape (icon) – uses landscape orientation for the preview
+
+### Field Modifiers with XAML
+
+The > x:FieldModifier namespace attribute sets the access level for fields in XAML elements. The options are:
+* private – specifies that the generated field for the XAML element is accessible only within the body of the class in which it is declared.
+* public – specifies that the generated field for the XAML element has no access restrictions.
+* protected – specifies that the generated field for the XAML element is accessible within its class and by derived class instances.
+* internal – specifies that the generated field for the XAML element is accessible only within types in the same assembly.
+* notpublic – specifies that the generated field for the XAML element is accessible only within types in the same assembly.
+ It is set to private by default.
+The following demonstrates example code for setting the field modifier of XAML content.
+```C#
+<Label x:Name="privateLabel" />
+<Label x:Name="internalLabel" x:FieldModifier="internal" />
+<Label x:Name="publicLabel" x:FieldModifier="public" />
+```
