@@ -678,7 +678,9 @@ All of the views that are defined in Xamarin.Forms can be referenced from XAML f
 ## BoxView
 Displays a rectangle of a particular color.
 
+```C#
 <BoxView Color="Accent"
          WidthRequest="150"
          HeightRequest="150"
          HorizontalOptions="Center">
+```
