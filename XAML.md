@@ -668,3 +668,17 @@ The following demonstrates example code for setting the field modifier of XAML c
 <Label x:Name="internalLabel" x:FieldModifier="internal" />
 <Label x:Name="publicLabel" x:FieldModifier="public" />
 ```
+
+
+# XAML Controls
+Views are user-interface objects such as labels, buttons, and sliders that are commonly known as controls or widgets in other graphical programming environments. The views supported by Xamarin.Forms all derive from the View class.
+
+All of the views that are defined in Xamarin.Forms can be referenced from XAML files.
+
+## BoxView
+Displays a rectangle of a particular color.
+
+<BoxView Color="Accent"
+         WidthRequest="150"
+         HeightRequest="150"
+         HorizontalOptions="Center">
