@@ -635,3 +635,16 @@ XAML supports the creation of a PinchGestureRecognizer to support calling action
 ```
 In this example, the ```PinchGestureRecognizer``` is attached to an Image Element, and the ```OnPinchUpdated``` function will be called when the user pinches the image.
 For more information see: [https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch)
+
+# Previewer
+The Preview button is displayed on the editor when you open a XAML page. Show or hide the Previewer by pressing the Preview or Split buttons in the bottom-left of any XAML document window
+
+## XAML previewer options
+The options along the top of the preview pane are:
+
+* Android – show the Android version of the screen
+* iOS – show the iOS version of the screen (Note: If you're using Visual Studio on Windows, you must be paired to 
+  a Mac to use this mode)
+* Device - Drop-down list of Android or iOS devices including resolution and screen size
+* Portrait (icon) – uses portrait orientation for the preview
+* Landscape (icon) – uses landscape orientation for the preview
