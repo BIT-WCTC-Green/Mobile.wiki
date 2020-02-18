@@ -684,3 +684,30 @@ Displays a rectangle of a particular color.
          HeightRequest="150"
          HorizontalOptions="Center">
 ```
+## Image
+Displays a bitmap.
+
+```C#
+<Image Source="https://aka.ms/campus.jpg"
+       Aspect="AspectFit"
+       HorizontalOptions="Center" />
+```
+
+## Label
+Displays one or more lines of text.
+
+```C#
+<Label Text="Hello, Xamarin.Forms!"
+       FontSize="Large"
+       FontAttributes="Italic"
+       HorizontalTextAlignment="Center" />
+```
+
+## Map
+Displays a map.
+
+```C#
+<maps:Map ItemsSource="{Binding Locations}" />
+```
+
+
