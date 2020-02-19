@@ -584,6 +584,14 @@ Construct - Description
 * x:Key -	Unique user-defined key for each resource in a ResourceDictionary. Typically used as the argument for the StaticResource markup extension.
 * x:Name -	Runtime object name for the XAML element. Like declaring a variable in code.
 * [x:TypeArguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Generic type arguments for the constructor of a generic type.
+* [X:static] (https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/xaml-markup-extensions) - is an intrinsic part of XAML and accesses one of the following: 
+   a public static field
+   a public static property
+   a public constant field
+   an enumeration member.
+It is different form a StaticResource returns an object from a resource dictionary 
+
+
 
 > In addition to the namespace attributes listed above, Xamarin.Forms also includes markup extensions that can be consumed through the x namespace prefix. For more information, see [Consuming XAML Markup Extensions](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/markup-extensions/consuming).
 
