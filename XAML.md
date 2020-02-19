@@ -126,7 +126,7 @@ One time lookup of a resource entry
 The first identifier within a pair of curly braces is the name of the extension. These XAML markup extensions are not extensions of XML. XAML is entirely legal XML. They’re called “extensions” because they are backed by code in classes that implement IMarkupExtension. You can write your own custom markup extensions. If one of these properties needs to be changed, you might prefer to make the change just once rather than three times. If this were code, you’d likely be using constants and static read-only objects to help keep such values consistent and easy to modify.
 In XAML, one popular solution is to store such values or objects in a resource dictionary. The VisualElement class defines a property named Resources of type ResourceDictionary, which is a dictionary with keys of type string and values of type object. You can put objects into this dictionary and then reference them from markup, all in XAML. All preciding identifiers are named parameters in the form of Property=Value. The following example shows a label whose Content is bound to the Text of the textbox. When you type a text into the text box, the text property changes and the binding markup extension automatically updates the content of the label.
 
-Disadvantages of XAML:<br>
+## Disadvantages of XAML:
 XAML cannot contain code. All event handlers must be defined in a code file.<br>
 XAML cannot contain loops for repetitive processing. (However, several Xamarin.Forms visual objects—most notably ListView —can generate multiple children based on the objects in its ItemsSource collection.)<br>
 XAML cannot contain conditional processing (However, a data-binding can reference a code-based binding converter that effectively allows some conditional processing.)<br>
@@ -431,12 +431,12 @@ Here’s the beginning of the XAML file for a GridDemoPage class, showing the pr
 Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widths and heights, and star settings.
 
 ## Data Binding
-### Links two properties of two objects that causes change in the other. While this can be done all in code, XAML conveniently has shortcuts to facilitate efficiency! Data binding is perhaps XAML's most important extension. 
+Links two properties of two objects that causes change in the other. While this can be done all in code, XAML conveniently has shortcuts to facilitate efficiency! Data binding is perhaps XAML's most important extension. 
  There's a 'source' and a target when discussing data binding. Within the code, the BindingContext prop of the TARGET object has to be set to the source object. Then SetBinding method is called on the target object to bind a prop of the SOURCE object. It becomes a sort of two-way road. Because the target prop needs to be a bindable property for any of this to happen, it must DERIVE from BindableObject. There's a list of bindable properties. The extensive list of the Bindable object's properties and methods can be found here: https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindableproperty?view=xamarin-forms
 
 ## Binding Modes:
  
-Binding Modes allow your binding behavior to differ depending on the need and situation. This is configured using the Mode property and selecting a BingingMode enummeration. The BindingMode enumeration options are:
+Binding Modes allow your binding behavior to differ depending on the need and situation. This is configured using the `Mode` property and selecting a `BindingMode` enumeration. The `BindingMode` enumeration options are:
 * Default: Uses the defautl binding mode. Generally, OneWay.
 * OneWay: The values are transfered only from the binding source to the binding target.
 * OneWayToSource: The values are transfered only from the target to the source.
@@ -596,7 +596,7 @@ Construct - Description
 * x:Key -	Unique user-defined key for each resource in a ResourceDictionary. Typically used as the argument for the StaticResource markup extension.
 * x:Name -	Runtime object name for the XAML element. Like declaring a variable in code.
 * [x:TypeArguments](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/passing-arguments) -	Generic type arguments for the constructor of a generic type.
-* [X:static] (https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/xaml-markup-extensions) - is an intrinsic part of XAML and accesses one of the following: 
+* [X:static](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/xaml-markup-extensions) - is an intrinsic part of XAML and accesses one of the following: 
    a public static field
    a public static property
    a public constant field
@@ -685,7 +685,7 @@ The options along the top of the preview pane are:
 
 ### Field Modifiers with XAML
 
-The > x:FieldModifier namespace attribute sets the access level for fields in XAML elements. The options are:
+The `x:FieldModifier` namespace attribute sets the access level for fields in XAML elements. The options are:
 * private – specifies that the generated field for the XAML element is accessible only within the body of the class in which it is declared.
 * public – specifies that the generated field for the XAML element has no access restrictions.
 * protected – specifies that the generated field for the XAML element is accessible within its class and by derived class instances.
