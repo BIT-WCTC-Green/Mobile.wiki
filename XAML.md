@@ -22,15 +22,13 @@ Xamarin.Forms XAML vs. MS XAML
 
 XAML Compilation in Xamarin.Forms
 
-> AML can be optionally compiled directly into intermediate language (IL) with the XAML compiler (XAMLC).
+> XAML can be optionally compiled directly into intermediate language (IL) with the XAML compiler (XAMLC). XAML compilation is disabled by default to ensure backwards compatibility. It can be enabled at both the assembly and class level by adding the XamlCompilation attribute.
 
-> XAML compilation offers a number of a benefits:
-
+XAML compilation offers a number of a benefits:
 * It performs compile-time checking of XAML, notifying the user of any errors.
 * It removes some of the load and instantiation time for XAML elements.
 * It helps to reduce the file size of the final assembly by no longer including .xaml files.
 
-> XAML compilation is disabled by default to ensure backwards compatibility. It can be enabled at both the assembly and class level by adding the XamlCompilation attribute.
 
 What is the XAML Standard?
 
