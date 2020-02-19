@@ -437,10 +437,10 @@ Links two properties of two objects that causes change in the other. While this 
 ## Binding Modes:
  
 Binding Modes allow your binding behavior to differ depending on the need and situation. This is configured using the `Mode` property and selecting a `BindingMode` enumeration. The `BindingMode` enumeration options are:
-* Default: Uses the defautl binding mode. Generally, OneWay.
-* OneWay: The values are transfered only from the binding source to the binding target.
-* OneWayToSource: The values are transfered only from the target to the source.
-* TwoWay: Values are transfered both ways, so that a change in source or target updates the other.
+* Default: Uses the default binding mode. Generally, OneWay.
+* OneWay: The values are transferred only from the binding source to the binding target.
+* OneWayToSource: The values are transferred only from the target to the source.
+* TwoWay: Values are transferred both ways, so that a change in source or target updates the other.
 * OneTime: Only binds when the Binding Context changes. Values are not monitored for changes.
 
 For more information, see [BindingMode Enum Documentation](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindingmode?view=xamarin-forms#Xamarin_Forms_BindingMode_Default)
