@@ -20,6 +20,18 @@ Xamarin.Forms XAML vs. MS XAML
 
 > Xamarin.Forms XAML is based on the Microsoft 2009 XAML specification; however, this only defines the syntax of the language. Just like WPF, Silverlight, UWP, and Windows Workflow - all of which use XAML, the things you declare in the XAML will change. This means that the layout panels and controls are unique to Xamarin.Forms. 
 
+XAML Compilation in Xamarin.Forms
+
+> AML can be optionally compiled directly into intermediate language (IL) with the XAML compiler (XAMLC).
+
+> XAML compilation offers a number of a benefits:
+
+* It performs compile-time checking of XAML, notifying the user of any errors.
+* It removes some of the load and instantiation time for XAML elements.
+* It helps to reduce the file size of the final assembly by no longer including .xaml files.
+
+> XAML compilation is disabled by default to ensure backwards compatibility. It can be enabled at both the assembly and class level by adding the XamlCompilation attribute.
+
 What is the XAML Standard?
 
 > In May 2017, Microsoft announced the XAML Standard initiative. This is a standards-based effort to unify the XAML dialects across all the XAML-based technologies including UWP and Xamarin.Forms.
