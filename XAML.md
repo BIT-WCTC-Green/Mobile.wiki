@@ -434,6 +434,17 @@ Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widt
 ### Links two properties of two objects that causes change in the other. While this can be done all in code, XAML conveniently has shortcuts to facilitate efficiency! Data binding is perhaps XAML's most important extension. 
  There's a 'source' and a target when discussing data binding. Within the code, the BindingContext prop of the TARGET object has to be set to the source object. Then SetBinding method is called on the target object to bind a prop of the SOURCE object. It becomes a sort of two-way road. Because the target prop needs to be a bindable property for any of this to happen, it must DERIVE from BindableObject. There's a list of bindable properties. The extensive list of the Bindable object's properties and methods can be found here: https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindableproperty?view=xamarin-forms
 
+## Binding Modes:
+ 
+Binding Modes allow your binding behavior to differ depending on the need and situation. This is configured using the Mode property and selecting a BingingMode enummeration. The BindingMode enumeration options are:
+* Default: Uses the defautl binding mode. Generally, OneWay.
+* OneWay: The values are transfered only from the binding source to the binding target.
+* OneWayToSource: The values are transfered only from the target to the source.
+* TwoWay: Values are transfered both ways, so that a change in source or target updates the other.
+* OneTime: Only binds when the Binding Context changes. Values are not monitored for changes.
+
+For more information, see [BindingMode Enum Documentation](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindingmode?view=xamarin-forms#Xamarin_Forms_BindingMode_Default)
+
 ## Data Binding Example
 The following code uses data binding to change values in two fields using the value provided in another. The referenced variable is x:name. You may notice that one label has a name for the reference, and the other doesn't. This is because the Name field isn't required.
 ```XAML
