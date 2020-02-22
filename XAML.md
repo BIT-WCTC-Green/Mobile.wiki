@@ -102,6 +102,9 @@ In the solution, explorer navigate to the MainPage.xaml and add the following co
 Here you are able to change the output manually by changing the label Text field otherwise you can use the Name field to change the text programmatically.
 
 ### Markup Extensions<br>
+
+XAML markup extensions constitute an important feature in XAML that allow properties to be set to objects or values that are referenced indirectly from other sources. XAML markup extensions are particularly important for sharing objects, and referencing constants used throughout an application, but they find their greatest utility in data bindings.
+
 Markup extensions are dynamic placeholders for attribute values in XAML. They resolve the value of a property at runtime. Markup extensions are surrounded by curly braces (Example: Background="{StaticResource NormalBackgroundBrush}"). WPF has some built-in markup extensions, but you can write your own, by deriving from MarkupExtension. These are the built-in markup extensions:
 
 * **Binding**<br>
