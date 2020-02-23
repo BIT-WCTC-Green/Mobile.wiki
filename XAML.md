@@ -743,7 +743,7 @@ Displays a map.
 <maps:Map ItemsSource="{Binding Locations}" />
 ```
 
-##WebView
+## WebView
 Displays Web pages or HTML content.
 
 ```C#
@@ -751,7 +751,7 @@ Displays Web pages or HTML content.
          VerticalOptions="FillAndExpand" />
 ```
 
-##Button
+## Button
 Displays text in a rectangular object.
 ```C#
 <Button Text="Click Me!"
