@@ -762,3 +762,20 @@ Displays text in a rectangular object.
         Clicked="OnButtonClicked" />
 ```
 
+## ImageButton
+Displays an image in a rectangular object.
+```C#
+<ImageButton Source="XamarinLogo.png"
+             HorizontalOptions="Center"
+             VerticalOptions="CenterAndExpand"
+             Clicked="OnImageButtonClicked" />
+```
+
+## RefreshView
+Provides pull-to-refresh functionality for scrollable content.
+```C#
+<RefreshView IsRefreshing="{Binding IsRefreshing}"
+             Command="{Binding RefreshCommand}" >
+    <!-- Scrollable control goes here -->
+</RefreshView>
+```
