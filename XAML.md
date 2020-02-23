@@ -743,4 +743,22 @@ Displays a map.
 <maps:Map ItemsSource="{Binding Locations}" />
 ```
 
+##WebView
+Displays Web pages or HTML content.
+
+```C#
+<WebView Source="https://docs.microsoft.com/xamarin/"
+         VerticalOptions="FillAndExpand" />
+```
+
+##Button
+Displays text in a rectangular object.
+```C#
+<Button Text="Click Me!"
+        Font="Large"
+        BorderWidth="1"
+        HorizontalOptions="Center"
+        VerticalOptions="CenterAndExpand"
+        Clicked="OnButtonClicked" />
+```
 
