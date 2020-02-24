@@ -775,6 +775,72 @@ The binding on each ```Label``` is the default ```OneWay```. It only needs to di
 
 ![MVVM using Two-Way Data Bindings](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm-images/hslcolorscroll-large.png#lightbox)
 
+##View-to-View Bindings
+There are five binding modes.
+* Default
+* OneWay—values transferred from source to target
+* OneWayToSource—values transferred from target to source
+* TwoWay—values go both ways
+* OneTime—values got from source to target, but only when the BindingContexet chagnes
+###[Why all the modes?]( https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-binding-basics#the-binding-mode)
+
+If you have one <Slider> and when you adjust it, two <Label> elements are altered, target the slider by naming it (x:Name="slider") and set the binding context of each label to it (for example, Rotation="{Binding Path=Value}" sets the rotation property of one label to the value of the slider).
+
+Problem: while a single view can have bindings on several of its properties—a single view can only have one BindingContext. What, then, can you do if you have multiple sliders affecting a single label? If you tried to set the label's binding context to one of the sliders, you'd be stuck, unable to set up more binding contexts for the other three.
+
+Solution: Set the <Label> as the target. Set each <Slider>'s binding context to the label, with the value binding to the label’s property (such as rotation) and the Mode=OneWayToSource. (The label identifying each slider is bound to that slider, for example: BindingContext="{x:Reference rotationSlider}".)
+
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.SliderTransformsPage"
+             Padding="5"
+             Title="Slider Transforms Page">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="Auto" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Rotatable Label -->
+        <Label x:Name="label"
+               Text="ROTATE TEXT"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+        <!-- Slider and identifying Label for Rotation -->
+        <Slider x:Name="rotationSlider"
+                BindingContext="{x:Reference label}"
+                Grid.Row="2" Grid.Column="0"
+                Maximum="360"
+                Value="{Binding Rotation, Mode=OneWayToSource}" />
+        <Label BindingContext="{x:Reference rotationSlider}"
+               Text="{Binding Value, StringFormat='Rotation = {0:F0}'}"
+               Grid.Row="2" Grid.Column="1"
+               VerticalTextAlignment="Center" />
+
+        <!-- Slider and identifying Label for RotationY -->
+        <Slider x:Name="rotationYSlider"
+                BindingContext="{x:Reference label}"
+                Grid.Row="4" Grid.Column="0"
+                Maximum="360"
+                Value="{Binding RotationY, Mode=OneWayToSource}" />
+        <Label BindingContext="{x:Reference rotationYSlider}"
+               Text="{Binding Value, StringFormat='RotationY = {0:F0}'}"
+               Grid.Row="4" Grid.Column="1"
+               VerticalTextAlignment="Center" />
+
+    </Grid>
+</ContentPage>
+```
+
 
 ## Commanding with ViewModels
 The ViewModel should not be directly tied to any one user interface. Therefore, methods to interact with specific buttons should not be used. Instead, these methods should be commands that are triggered via the frontend.
