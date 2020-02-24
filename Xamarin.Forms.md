@@ -785,7 +785,7 @@ There are five binding modes.
 
 ### [Why all the modes?]( https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-binding-basics#the-binding-mode)
 
-If you have one <Slider> and when you adjust it, two <Label> elements are altered, target the slider by naming it (x:Name="slider") and set the binding context of each label to it (for example, Rotation="{Binding Path=Value}" sets the rotation property of one label to the value of the slider).
+If you have one '<Slider>' and when you adjust it, two <Label> elements are altered, target the slider by naming it (x:Name="slider") and set the binding context of each label to it (for example, Rotation="{Binding Path=Value}" sets the rotation property of one label to the value of the slider).
 
 Problem: while a single view can have bindings on several of its properties—a single view can only have one BindingContext. What, then, can you do if you have multiple sliders affecting a single label? If you tried to set the label's binding context to one of the sliders, you'd be stuck, unable to set up more binding contexts for the other three.
 
