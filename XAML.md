@@ -437,6 +437,85 @@ Here’s the beginning of the XAML file for a GridDemoPage class, showing the pr
 ```
 Notice the abbreviated syntax for defining auto-sized cells, cells of pixel widths and heights, and star settings.
 
+# Attached Properties
+You've just seen that the Grid requires property elements for the RowDefinitions and ColumnDefinitions collections to define the rows and columns. However, there must also be some way for the programmer to indicate the row and column where each child of the Grid resides.
+
+Within the tag for each child of the Grid you specify the row and column of that child using the following attributes:
+
+Grid.Row
+Grid.Column
+The default values of these attributes are 0. You can also indicate if a child spans more than one row or column with these attributes:
+
+Grid.RowSpan
+Grid.ColumnSpan
+These two attributes have default values of 1.
+
+Here’s the complete GridDemoPage.xaml file:
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.GridDemoPage"
+             Title="Grid Demo Page">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="100" />
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="100" />
+        </Grid.ColumnDefinitions>
+
+        <Label Text="Autosized cell"
+               Grid.Row="0" Grid.Column="0"
+               TextColor="White"
+               BackgroundColor="Blue" />
+
+        <BoxView Color="Silver"
+                 HeightRequest="0"
+                 Grid.Row="0" Grid.Column="1" />
+
+        <BoxView Color="Teal"
+                 Grid.Row="1" Grid.Column="0" />
+
+        <Label Text="Leftover space"
+               Grid.Row="1" Grid.Column="1"
+               TextColor="Purple"
+               BackgroundColor="Aqua"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center" />
+
+        <Label Text="Span two rows (or more if you want)"
+               Grid.Row="0" Grid.Column="2" Grid.RowSpan="2"
+               TextColor="Yellow"
+               BackgroundColor="Blue"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center" />
+
+        <Label Text="Span two columns"
+               Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+               TextColor="Blue"
+               BackgroundColor="Yellow"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center" />
+
+        <Label Text="Fixed 100x100"
+               Grid.Row="2" Grid.Column="2"
+               TextColor="Aqua"
+               BackgroundColor="Red"
+               HorizontalTextAlignment="Center"
+               VerticalTextAlignment="Center" />
+
+    </Grid>
+</ContentPage>
+
+The Grid.Row and Grid.Column settings of 0 are not required but are generally included for purposes of clarity.
+
+Here’s what it looks like:
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/essential-xaml-syntax-images/griddemo.png)
 ## Data Binding
 Data binding links the properties of two objects so that a change in one causes a change in the other.  While this can be done all in code, XAML conveniently has shortcuts to facilitate efficiency! Data binding is perhaps XAML's most important extension. 
  There's a 'source' and a target when discussing data binding. Within the code, the BindingContext prop of the TARGET object has to be set to the source object. Then SetBinding method is called on the target object to bind a prop of the SOURCE object. It becomes a sort of two-way road. Because the target prop needs to be a bindable property for any of this to happen, it must DERIVE from BindableObject. There's a list of bindable properties. The extensive list of the Bindable object's properties and methods can be found here: https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindableproperty?view=xamarin-forms
