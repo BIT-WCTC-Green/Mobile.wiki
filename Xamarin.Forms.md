@@ -775,14 +775,15 @@ The binding on each ```Label``` is the default ```OneWay```. It only needs to di
 
 ![MVVM using Two-Way Data Bindings](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm-images/hslcolorscroll-large.png#lightbox)
 
-##View-to-View Bindings
+## View-to-View Bindings
 There are five binding modes.
 * Default
 * OneWay—values transferred from source to target
 * OneWayToSource—values transferred from target to source
 * TwoWay—values go both ways
-* OneTime—values got from source to target, but only when the BindingContexet chagnes
-###[Why all the modes?]( https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-binding-basics#the-binding-mode)
+* OneTime—values got from source to target, but only when the BindingContext changes
+
+### [Why all the modes?]( https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-binding-basics#the-binding-mode)
 
 If you have one <Slider> and when you adjust it, two <Label> elements are altered, target the slider by naming it (x:Name="slider") and set the binding context of each label to it (for example, Rotation="{Binding Path=Value}" sets the rotation property of one label to the value of the slider).
 
