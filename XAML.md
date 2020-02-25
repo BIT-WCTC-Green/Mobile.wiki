@@ -766,6 +766,24 @@ XAML supports the creation of a PinchGestureRecognizer to support calling action
 In this example, the ```PinchGestureRecognizer``` is attached to an Image Element, and the ```OnPinchUpdated``` function will be called when the user pinches the image.
 For more information see: [https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch)
 
+## Adding a tap gesture recognizer
+A gesture recognizer can be added to a control in Xaml using attached properties. The syntax to add a TapGestureRecognizer to an image is shown below (in this case defining a double tap event):
+
+``` Xaml
+<Image Source="tapped.jpg">
+    <Image.GestureRecognizers>
+        <TapGestureRecognizer
+                Tapped="OnTapGestureRecognizerTapped"
+                NumberOfTapsRequired="2" />
+  </Image.GestureRecognizers>
+</Image>
+```
+
+
+
+
+
+
 # Previewer
 The Preview button is displayed on the editor when you open a XAML page. Show or hide the Previewer by pressing the Preview or Split buttons in the bottom-left of any XAML document window
 
