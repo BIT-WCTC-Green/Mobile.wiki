@@ -348,16 +348,16 @@ Xamarin in .NET visual studio allows for testing in the program for different Pl
 
 ### The App Lifecycle
 
-The base application class contains three basic lifecycle methods: > OnStart > OnSleep and > OnResume
-There are also methods for executing code on > PageAppearing and > PageDisappearing
-* > OnStart - called when the application starts
-* > OnSleep - called each time the application goes to the background
-* > OnResume - called when the application is resumed, after leaving the background
+The base application class contains three basic lifecycle methods: **OnStart**, **OnSleep**, and **OnResume**
+There are also methods for executing code on **PageAppearing** and **PageDisappearing**
+* **OnStart** - called when the application starts
+* **OnSleep** - called each time the application goes to the background
+* **OnResume** - called when the application is resumed, after leaving the background
 
 Note that there is no method called when the app is terminated.
 
-* > PageAppearing - raised when a page is about to appear on the screen
-* > PageDisappearing - raised when a page is about to disappear from the screen
+* **PageAppearing** - raised when a page is about to appear on the screen
+* **PageDisappearing** - raised when a page is about to disappear from the screen
 
 These events can be used to track pages as they are loaded and unloaded.
 
