@@ -341,3 +341,8 @@ Xamarin Profiler is a stand alone application that is used to analyze Xamarin ap
 The allocations tool gathers information about memory usage so that developers can see what actions and processes trigger jumps in memory usage and where optimization may be helpful.
 ## Time Profiler
 The time profiler measures the amount of time that it takes an application to complete a method. This information can help developers see what methods are slowing down the application, and can thus modify them if needed.
+
+<span id="Testing"></span>
+## Testing
+Xamarin in .NET visual studio allows for testing in the program for different Platforms with little trouble. Testing can be done on specific phone types as well.  For best practices, testing the program on multiple systems is necessary for adequate reliability. While emulators are useful, testing on physical hardware is the final test before your Xamarin app can be published. Testing can also be done in the cloud, which different store fronts offer. A common one to use is App Center Test on Ios and Android.  For unit testing in Xamarin, Apple iOS' use Touch.Unit which uses JUnit and NUnit writing tests. For Andoid, the open source version of Touch.Unit is call Andr.Unit, which can be obtained form github.
+
