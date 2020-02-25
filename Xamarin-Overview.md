@@ -23,7 +23,7 @@
    1. [Inside the Project to See Each Folder and Its Purpose](#inside-the-project-to-see-each-folder-and-its-purpose)
    1. [Resources](#resources)
 1. [Profiling and Analysis](#profiling-and-analysis)
-
+1. [Testing](#Testing)
 <span id="what-is-xamarin"></span>
 # What is Xamarin?
 
