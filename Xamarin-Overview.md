@@ -346,3 +346,19 @@ The time profiler measures the amount of time that it takes an application to co
 ## Testing
 Xamarin in .NET visual studio allows for testing in the program for different Platforms with little trouble. Testing can be done on specific phone types as well.  For best practices, testing the program on multiple systems is necessary for adequate reliability. While emulators are useful, testing on physical hardware is the final test before your Xamarin app can be published. Testing can also be done in the cloud, which different store fronts offer. A common one to use is App Center Test on Ios and Android.  For unit testing in Xamarin, Apple iOS' use Touch.Unit which uses JUnit and NUnit writing tests. For Andoid, the open source version of Touch.Unit is call Andr.Unit, which can be obtained form github.
 
+### The App Lifecycle
+
+The base application class contains three basic lifecycle methods: > OnStart > OnSleep and > OnResume
+There are also methods for executing code on > PageAppearing and > PageDisappearing
+* > OnStart - called when the application starts
+* > OnSleep - called each time the application goes to the background
+* > OnResume - called when the application is resumed, after leaving the background
+
+Note that there is no method called when the app is terminated.
+
+* > PageAppearing - raised when a page is about to appear on the screen
+* > PageDisappearing - raised when a page is about to disappear from the screen
+
+These events can be used to track pages as they are loaded and unloaded.
+
+The collection of these events/methods demonstrates the app lifecycle, as it is started, sent to the background, used, and eventually terminated.
