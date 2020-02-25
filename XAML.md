@@ -535,6 +535,12 @@ Binding Modes allow your binding behavior to differ depending on the need and si
 
 For more information, see [BindingMode Enum Documentation](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.bindingmode?view=xamarin-forms#Xamarin_Forms_BindingMode_Default)
 
+### StringFormat
+In Xamarin.Forms, bindings do not perform any implicit type conversions, and if you need to display a non-string object as a string you must provide a type converter or use StringFormat. That’s potentially a problem, because .NET formatting specifications involve curly braces, which are also used to delimit markup extensions. This creates a risk of confusing the XAML parser. To avoid that, put the entire formatting string in single quotation marks:
+```XAML
+   Text="{Binding Value, StringFormat='The angle is {0:F0} degrees'}"
+```
+
 ## Data Binding Example
 The following code uses data binding to change values in two fields using the value provided in another. The referenced variable is x:name. You may notice that one label has a name for the reference, and the other doesn't. This is because the Name field isn't required.
 ```XAML
