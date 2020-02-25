@@ -912,8 +912,62 @@ This code sets the [Orientation](https://docs.microsoft.com/en-us/dotnet/api/xam
 ![StackLayout containing horizontally oriented label instances](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/stacklayout/images/orientation.png)
 
 Note that the [Label](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.label) instances within the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) are now aligned horizontally, instead of vertically.
+### Control alignment and expansion
+The size and position of child views within a StackLayout depend upon the values of the child views' HeightRequest and WidthRequest properties, and the values of the HorizontalOptions and VerticalOptions properties.
+
+The HorizontalOptions and VerticalOptions properties can be set to fields from the LayoutOptions struct, which encapsulates two layout preferences:
+
+* Alignment – the child view's preferred alignment, which determines its position and size within its parent layout.
+
+* Expansion – indicates if the child view should use extra space, if it's available (used only by a StackLayout).
+
+In MainPage.xaml, modify the StackLayout declaration to set alignment and expansion options for each Label:
+```XAML
+<StackLayout Margin="20,35,20,25">
+    <Label Text="Start"
+           HorizontalOptions="Start"
+           BackgroundColor="Gray" />
+    <Label Text="Center"
+           HorizontalOptions="Center"
+           BackgroundColor="Gray" />
+    <Label Text="End"
+           HorizontalOptions="End"
+           BackgroundColor="Gray" />
+    <Label Text="Fill"
+           HorizontalOptions="Fill"
+           BackgroundColor="Gray" />
+    <Label Text="StartAndExpand"
+           VerticalOptions="StartAndExpand"
+           BackgroundColor="Gray" />
+    <Label Text="CenterAndExpand"
+           VerticalOptions="CenterAndExpand"
+           BackgroundColor="Gray" />
+    <Label Text="EndAndExpand"
+           VerticalOptions="EndAndExpand"
+           BackgroundColor="Gray" />
+    <Label Text="FillAndExpand"
+           VerticalOptions="FillAndExpand"
+           BackgroundColor="Gray" />
+</StackLayout>
+```
+This code sets alignment preferences on the first four Label instances, and expansion preferences on the final four Label instances. The Start, Center, End, and Fill fields are used to define the alignment of the Label instances within the parent StackLayout. The StartAndExpand, CenterAndExpand, EndAndExpand, and FillAndExpand fields are used to define the alignment preference, and whether the view will occupy more space if available within the parent StackLayout.
+
+In the Visual Studio toolbar, press the Start button (the triangular button that resembles a Play button) to launch the application inside your chosen remote iOS simulator or Android emulator:
+
+A StackLayout only respects the alignment preferences on child views that are in the opposite direction to the StackLayout orientation. Therefore, the Label child views within the vertically oriented StackLayout set their HorizontalOptions properties to one of alignment fields:
+
+* Start, which positions the Label on the left hand side of the StackLayout.
+* Center, which centers the Label in the StackLayout.
+* End, which positions the Label on the right hand side of the StackLayout.
+* Fill, which ensures that the Label fills the width of the StackLayout.
+
+A StackLayout can only expand child views in the direction of its orientation. Therefore, the vertically oriented StackLayout can expand Label child views that set their VerticalOptions properties to one of the expansion fields. This means that, for vertical alignment, each Label occupies the same amount of space within the StackLayout. However, only the final Label, which sets its VerticalOptions property to FillAndExpand has a different size.
+
 
 ## [Responding to user interaction](https://docs.microsoft.com/en-us/xamarin/get-started/quickstarts/deepdive?pivots=macos#responding-to-user-interaction)
+
+
+
 
 **The concept of code-behind:**
 A XAML object can fire events. Those events are handled in the code-behind file (C#). For example, clicking the Save button triggers the Clicked event which fires this OnSaveButtonClicked method (which is in the code-behind for the NoteEntryPage class).
