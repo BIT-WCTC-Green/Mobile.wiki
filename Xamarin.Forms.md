@@ -894,6 +894,36 @@ Save the changes to MainPage.xaml.cs by choosing File > Save (or by pressing ⌘
 
 For more information about the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout), see [Xamarin.Forms StackLayout](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/user-interface/layouts/stack-layout).
 
+# Create a entry
+To complete this tutorial you should have Visual Studio 2019 (latest release), with the Mobile development with .NET workload installed. In addition, you will require a paired Mac to build the tutorial application on iOS. For information about installing the Xamarin platform, see Installing Xamarin. For information about connecting Visual Studio 2019 to a Mac build host, see Pair to Mac for Xamarin.iOS development.
+
+Launch Visual Studio, and create a new blank Xamarin.Forms app named EntryTutorial. Ensure that the app uses .NET Standard as the shared code mechanism.
+
+ Important
+
+The C# and XAML snippets in this tutorial requires that the solution is named EntryTutorial. Using a different name will result in build errors when you copy code from this tutorial into the solution.
+
+For more information about the .NET Standard library that gets created, see Anatomy of a Xamarin.Forms application in the Xamarin.Forms Quickstart Deep Dive.
+
+In Solution Explorer, in the EntryTutorial project, double-click MainPage.xaml to open it. Then, in MainPage.xaml, remove all of the template code and replace it with the following code:
+
+XAML
+
+Copy
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="EntryTutorial.MainPage">
+    <StackLayout Margin="20,35,20,20">
+        <Entry Placeholder="Enter text" />
+    </StackLayout>
+</ContentPage>
+This code declaratively defines the user interface for the page, which consists of an Entry in a StackLayout. The Entry.Placeholder property specifies the placeholder text that's shown when the Entry is first displayed.
+
+In the Visual Studio toolbar, press the Start button (the triangular button that resembles a Play button) to launch the application inside your chosen remote iOS simulator or Android emulator:
+
+![](https://docs.microsoft.com/en-us/xamarin/get-started/tutorials/entry/images/create-entry.png)
+
 ### Specify orientation
 1. In **MainPage.xaml**, modify the [StackLayout](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.stacklayout) declaration so it aligns its children horizontally, instead of vertically:
 ```XAML
