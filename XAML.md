@@ -70,6 +70,12 @@ Markup extensions
 
 > Much of your XAML definition will be known at compile time; we often know where elements should be positioned and what colors and fonts will be used, and we either set literal values onto the properties, or we let the platform make those decisions for us. However, sometimes we want to set a property value to something that cannot be determined at compile time; a value that can only be known when the program is running. In these cases, we need to use an object that can provide a value to XAML at runtime. Microsoft has defined the Markup Extension for that purpose.
 
+# The ConstraintExpression Markup Extension
+Markup extensions can have properties, but they are not set like XML attributes. In a markup extension, property settings are separated by commas, and no quotation marks appear within the curly braces.
+
+This can be illustrated with the Xamarin.Forms markup extension named ConstraintExpression, which is used with the RelativeLayout class. You can specify the location or size of a child view as a constant, or relative to a parent or other named view. The syntax of the ConstraintExpression allows you set the position or size of a view using a Factor times a property of another view, plus a Constant. Anything more complex than that requires code.
+
+
 Platform-specific values in XAML
 
 > You will often need to fine-tune your UI for each platform. The Device.OS property lets you select a unique value for each platform. The OnPlatform class is part of the Xamarin.Forms infrastructure. It lets you specify values to be used on iOS, Android, and Windows; it then automatically selects the correct value at runtime based on the executing platform.
