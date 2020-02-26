@@ -586,6 +586,10 @@ ListView defines an ItemsSource property of type IEnumerable, and it displays th
 
 However, the items in the ListView collection can be displayed any way you want through the use of a template, which involves a class that derives from Cell.
 
+Very often, you’ll want to create a custom cell for these items using the ViewCell class. This process is somewhat messy in code, but in XAML it becomes very straightforward.
+
+Included in the XamlSamples project is a class called NamedColor. Each NamedColor object has Name and FriendlyName properties of type string, and a Color property of type Color. In addition, NamedColor has 141 static read-only fields of type Color corresponding to the colors defined in the Xamarin.Forms Color class. A static constructor creates an IEnumerable<NamedColor> collection that contains NamedColor objects corresponding to these static fields, and assigns it to its public static All property.
+
 ## XAML Examples
 ```XAML
 <ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
