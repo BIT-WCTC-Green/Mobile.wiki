@@ -105,6 +105,8 @@ People learn more quickly when an app’s virtual objects and actions are metaph
 ## User Control
 Throughout iOS, people—not apps—are in control. An app can suggest a course of action or warn about dangerous consequences, but it’s usually a mistake for the app to take over the decision-making. The best apps find the correct balance between enabling users and avoiding unwanted outcomes. An app can make people feel like they’re in control by keeping interactive elements familiar and predictable, confirming destructive actions, and making it easy to cancel operations, even when they’re already underway.
 
+Making sure that the user has confirmation if redirects are happening or dangerous actions have been taken leaves the user feeling comfortable and in control of the app. If the app seems to have a mind of it's own, then the user will be frustrated and will not know what is going on, which is a bad user experience we always want to avoid.
+
 <span id="apples-mvc-pattern"></span>
 ## Apple’s MVC Pattern
 The Model-View-Controller (MVC) design pattern assigns objects in an application one of three roles: model, view, or controller. The pattern defines not only the roles objects play in the application, it defines the way objects communicate with each other. 
