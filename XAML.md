@@ -70,10 +70,7 @@ Markup extensions
 
 > Much of your XAML definition will be known at compile time; we often know where elements should be positioned and what colors and fonts will be used, and we either set literal values onto the properties, or we let the platform make those decisions for us. However, sometimes we want to set a property value to something that cannot be determined at compile time; a value that can only be known when the program is running. In these cases, we need to use an object that can provide a value to XAML at runtime. Microsoft has defined the Markup Extension for that purpose.
 
-# The ConstraintExpression Markup Extension
-Markup extensions can have properties, but they are not set like XML attributes. In a markup extension, property settings are separated by commas, and no quotation marks appear within the curly braces.
 
-This can be illustrated with the Xamarin.Forms markup extension named ConstraintExpression, which is used with the RelativeLayout class. You can specify the location or size of a child view as a constant, or relative to a parent or other named view. The syntax of the ConstraintExpression allows you set the position or size of a view using a Factor times a property of another view, plus a Constant. Anything more complex than that requires code.
 
 
 Platform-specific values in XAML
@@ -108,6 +105,10 @@ In the solution, explorer navigate to the MainPage.xaml and add the following co
 Here you are able to change the output manually by changing the label Text field otherwise you can use the Name field to change the text programmatically.
 
 ### Markup Extensions<br>
+# The ConstraintExpression Markup Extension
+Markup extensions can have properties, but they are not set like XML attributes. In a markup extension, property settings are separated by commas, and no quotation marks appear within the curly braces.
+
+This can be illustrated with the Xamarin.Forms markup extension named ConstraintExpression, which is used with the RelativeLayout class. You can specify the location or size of a child view as a constant, or relative to a parent or other named view. The syntax of the ConstraintExpression allows you set the position or size of a view using a Factor times a property of another view, plus a Constant. Anything more complex than that requires code.
 
 XAML markup extensions constitute an important feature in XAML that allow properties to be set to objects or values that are referenced indirectly from other sources. XAML markup extensions are particularly important for sharing objects, and referencing constants used throughout an application, but they find their greatest utility in data bindings.
 
