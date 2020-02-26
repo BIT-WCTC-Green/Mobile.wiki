@@ -1127,7 +1127,39 @@ var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.L
 leftSwipeGesture.SetBinding(SwipeGestureRecognizer.CommandProperty, "SwipeCommand");
 boxView.GestureRecognizers.Add(leftSwipeGesture);
 ```
+You can define data bindings to link properties of two views on the same page. In this case, you set the BindingContext of the target object using the x:Reference markup extension.
 
+Here’s a XAML file that contains a Slider and two Label views, one of which is rotated by the Slider value and another which displays the Slider value:
+
+```C#
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.SliderBindingsPage"
+             Title="Slider Bindings Page">
+
+    <StackLayout>
+        <Label Text="ROTATION"
+               BindingContext="{x:Reference Name=slider}"
+               Rotation="{Binding Path=Value}"
+               FontAttributes="Bold"
+               FontSize="Large"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+
+        <Slider x:Name="slider"
+                Maximum="360"
+                VerticalOptions="CenterAndExpand" />
+
+        <Label BindingContext="{x:Reference slider}"
+               Text="{Binding Value, StringFormat='The angle is {0:F0} degrees'}"
+               FontAttributes="Bold"
+               FontSize="Large"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+    </StackLayout>
+</ContentPage>
+
+```
 ### Standard Practices
 Swipes are used in specific ways to make the app feel more responsive while remaining intuitive and operating as expected without the user needing guidance. One common example of when to use a swipe is to toggle between screens where corresponding menu items are visible on the top/bottom of the screen. This use is intuitive as it appears to place each screen side-by-side as the menu indicates while maintaining the menu items to toggle between screens as well. This is an important thing to note as we have buttons triggering the same action as the swipe to allow users to choose whichever method is more convenient at that time. If the user is unaware of the swiping feature, their access to the related action will not be limited. Note: gestures should directly relate to the action being executed. If the user swipes left, a menu should not open from the left (the opposite direction of the swipe).
 
