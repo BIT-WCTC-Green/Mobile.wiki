@@ -68,6 +68,8 @@ However, this makes the properties only applicable in one spot of you code and w
 
 Markup extensions
 
+XAML Markup Extensions is a way to set properties that can be indirectly referenced from other sources. They are useful for sharing objects, referencing variables and most of all, data binding.
+
 > Much of your XAML definition will be known at compile time; we often know where elements should be positioned and what colors and fonts will be used, and we either set literal values onto the properties, or we let the platform make those decisions for us. However, sometimes we want to set a property value to something that cannot be determined at compile time; a value that can only be known when the program is running. In these cases, we need to use an object that can provide a value to XAML at runtime. Microsoft has defined the Markup Extension for that purpose.
 
 
