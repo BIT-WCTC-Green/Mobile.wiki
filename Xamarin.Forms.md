@@ -601,6 +601,10 @@ In MainPage.xaml, use the code below to create an editor
 ```
 Placeholder is the translucent text that shows as a hint to the user of what to write there and HeightRequest is how big/tall the box will be. This is like an HTML textarea, you can write multiple lines using the Editor.
 
+The editor componenet has several other attributes. The `AutoSize` attribute determines the behavior for if the editor's size changes. The `IsSpellCheckEnabled` Attribute determines if spell check should be enabled for the editor. The `IsPredictionEnabled` attribute determines if the editor should offer predictions.
+
+The editor component has several events. The `Completed` event is fired when the user has completed their text entry. The `TextChanged` event fires whenever the text in the editor is changed. The `Focused` and `Unfocused` events fire when the editor gains or loses focus.
+
 ## Indexing a Page
 
 You first have to create an AppLinkEntry that contains the metadata in order to index the page. You also need a deep link to return to the page when the indexed content in search results is selected by the user.
