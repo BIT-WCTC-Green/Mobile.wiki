@@ -591,6 +591,85 @@ void OnEntryCompleted(object sender, EventArgs e) {
 }
 ```
 
+## Adding the View Model
+
+Now let's compare this example with an example that must be constantly updated, such as a clock. Instead of setting the BindingContext in XAML to the system  DateTime (which only happens once), we must set it to the ViewModel (which is a C# class separate from the View).
+
+Here's the XAML VIEW:
+
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
+             x:Class="XamlSamples.ClockPage"
+             Title="Clock Page">
+
+    <Label Text="{Binding DateTime, StringFormat='{0:T}'}"
+           FontSize="Large"
+           HorizontalOptions="Center"
+           VerticalOptions="Center">
+        <Label.BindingContext>
+            <local:ClockViewModel />
+        </Label.BindingContext>
+    </Label>
+</ContentPage>
+```
+
+Note the Label's BindingContext is set to local:ClockViewModel (below), which is part of the local namespace (xmlns:local="clr-namespace:XamlSamples"). Then the DateTime is bound to the Label's Text.
+
+Here's the ViewModel. Note how it updates each second. How does this update get to the View? This ViewModel implements the INotifyPropertyChanged interface. When the Device.StartTimer triggers an update to the this.DateTime property, the class fires a PropertyChanged event. 
+
+Back on the XAML side, the data binding mechanism has a handler attached to this PropertyChanged event. Notified, it updates the binding target (Label Text) with the new time value.
+
+VIEW MODEL
+
+```C#
+using System;
+using System.ComponentModel;
+using Xamarin.Forms;
+
+namespace XamlSamples
+{
+    class ClockViewModel : INotifyPropertyChanged
+    {
+        DateTime dateTime;
+
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        public ClockViewModel()
+        {
+            this.DateTime = DateTime.Now;
+
+            Device.StartTimer(TimeSpan.FromSeconds(1), () =>
+                {
+                    this.DateTime = DateTime.Now;
+                    return true;
+                });
+        }
+
+        public DateTime DateTime
+        {
+            set
+            {
+                if (dateTime != value)
+                {
+                    dateTime = value;
+
+                    if (PropertyChanged != null)
+                    {
+                        PropertyChanged(this, new PropertyChangedEventArgs("DateTime"));
+                    }
+                }
+            }
+            get
+            {
+                return dateTime;
+            }
+        }
+    }
+}
+```
+
 ## Editor
 In MainPage.xaml, use the code below to create an editor
 ```XAML
