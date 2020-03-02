@@ -621,6 +621,14 @@ Here's the ViewModel. Note how it updates each second. How does this update get 
 
 Back on the XAML side, the data binding mechanism has a handler attached to this PropertyChanged event. Notified, it updates the binding target (Label Text) with the new time value.
 
+
+It’s also possible to access individual properties of the DateTime property of the ViewModel by separating the properties with periods:
+
+```XAML
+
+<Label Text="{Binding DateTime.Second, StringFormat='{0}'}" … >
+```
+
 VIEW MODEL
 
 ```C#
