@@ -1371,6 +1371,8 @@ The DisplayActionSheet allows the implementation of the iOS UIActionsheet, in di
 {
   string action = await DisplayActionSheet ("ActionSheet: Send to?", "Cancel", null, "Email", "Twitter", "Facebook");
   Debug.WriteLine ("Action: " + action);
-}```
+}
+```
 The DisplayPromptAsync functions as written, it displays a prompt the user interacts with that provides feedback to the system. It passes a title and message as strings. 
+
 ```{string result = await DisplayPromptAsync("Question 1", "What's your name?");}```
