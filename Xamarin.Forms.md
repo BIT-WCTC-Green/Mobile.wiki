@@ -1358,3 +1358,17 @@ Longitude, of type double, which represents the longitude of the position in dec
 Position objects are created with the Position constructor, which requires latitude and longitude arguments specified as double values: Position position = new Position(36.9628066, -122.0194722);
 
 Note! When creating a Position object, the latitude value will be clamped between -90.0 and 90.0, and the longitude value will be clamped between -180.0 and 180.0.
+
+##Pop-ups
+
+For pop up in a Xamarin there are three methods to use on the page class, which are DisplayAlert DisplayActionSheet, and DisplayPromptAsync. 
+DisplayAlert functions as a simple message that appears to the user. the code for a simple message alert is { await DisplayAlert ("Alert", "You have been alerted", "OK"); }. Display alert can either not collect data from the user like the above example, or gather user input, with things such as a yes or no button. 
+
+The DisplayActionSheet allows the implementation of the iOS UIActionsheet, in different platforms other than iOS,
+async void OnActionSheetSimpleClicked (object sender, EventArgs e)
+{
+  string action = await DisplayActionSheet ("ActionSheet: Send to?", "Cancel", null, "Email", "Twitter", "Facebook");
+  Debug.WriteLine ("Action: " + action);
+}.
+The DisplayPromptAsync functions as written, it displays a prompt the user interacts with that provides feedback to the system. It passes a title and message as strings. 
+{string result = await DisplayPromptAsync("Question 1", "What's your name?");}.
