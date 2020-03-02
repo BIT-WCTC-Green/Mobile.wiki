@@ -1359,7 +1359,7 @@ Position objects are created with the Position constructor, which requires latit
 
 Note! When creating a Position object, the latitude value will be clamped between -90.0 and 90.0, and the longitude value will be clamped between -180.0 and 180.0.
 
-#Pop-ups
+# Pop-ups
 
 For pop up in a Xamarin there are three methods to use on the page class, which are DisplayAlert DisplayActionSheet, and DisplayPromptAsync. 
 DisplayAlert functions as a simple message that appears to the user. the code for a simple message alert is; 
