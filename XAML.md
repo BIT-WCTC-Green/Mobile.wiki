@@ -903,3 +903,26 @@ Provides pull-to-refresh functionality for scrollable content.
     <!-- Scrollable control goes here -->
 </RefreshView>
 ```
+
+## SearchBar
+Accepts user input that it uses to perform a search.
+```C#
+<SearchBar Placeholder="Enter search term"
+           SearchButtonPressed="OnSearchBarButtonPressed" />
+```
+
+## SwipeView
+Provides context menu items that are revealed by a swipe gesture.
+```C#
+<SwipeView>
+    <SwipeView.LeftItems>
+        <SwipeItems>
+            <SwipeItem Text="Delete"
+                       IconImageSource="delete.png"
+                       BackgroundColor="LightPink"
+                       Invoked="OnDeleteInvoked" />
+        </SwipeItems>
+    </SwipeView.LeftItems>
+    <!-- Content -->
+</SwipeView>
+```
