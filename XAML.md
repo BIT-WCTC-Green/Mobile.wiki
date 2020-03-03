@@ -580,6 +580,76 @@ The following code uses data binding to change values in two fields using the va
     </StackLayout>
 </ContentPage>
 ```
+
+## Data-Binding Example #2 - DateTime
+In simple examples of MVVM (such as those shown here), often there is no Model at all, and the pattern involves just a View and ViewModel linked with data bindings.
+
+Here’s a ViewModel for a clock with just a single property named DateTime, which updates that DateTime property every second:
+```C#
+using System;
+using System.ComponentModel;
+using Xamarin.Forms;
+
+namespace XamlSamples
+{
+    class ClockViewModel : INotifyPropertyChanged
+    {
+        DateTime dateTime;
+
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        public ClockViewModel()
+        {
+            this.DateTime = DateTime.Now;
+
+            Device.StartTimer(TimeSpan.FromSeconds(1), () =>
+                {
+                    this.DateTime = DateTime.Now;
+                    return true;
+                });
+        }
+
+        public DateTime DateTime
+        {
+            set
+            {
+                if (dateTime != value)
+                {
+                    dateTime = value;
+
+                    if (PropertyChanged != null)
+                    {
+                        PropertyChanged(this, new PropertyChangedEventArgs("DateTime"));
+                    }
+                }
+            }
+            get
+            {
+                return dateTime;
+            }
+        }
+    }
+}
+```
+A clock based on this ViewModel can be as simple as this:
+```XAML
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:XamlSamples;assembly=XamlSamples"
+             x:Class="XamlSamples.ClockPage"
+             Title="Clock Page">
+
+    <Label Text="{Binding DateTime, StringFormat='{0:T}'}"
+           FontSize="Large"
+           HorizontalOptions="Center"
+           VerticalOptions="Center">
+        <Label.BindingContext>
+            <local:ClockViewModel />
+        </Label.BindingContext>
+    </Label>
+</ContentPage>
+```
+
 # Bindings And Collections
 
 Listview illustrates the power of XAML.
@@ -902,27 +972,4 @@ Provides pull-to-refresh functionality for scrollable content.
              Command="{Binding RefreshCommand}" >
     <!-- Scrollable control goes here -->
 </RefreshView>
-```
-
-## SearchBar
-Accepts user input that it uses to perform a search.
-```C#
-<SearchBar Placeholder="Enter search term"
-           SearchButtonPressed="OnSearchBarButtonPressed" />
-```
-
-## SwipeView
-Provides context menu items that are revealed by a swipe gesture.
-```C#
-<SwipeView>
-    <SwipeView.LeftItems>
-        <SwipeItems>
-            <SwipeItem Text="Delete"
-                       IconImageSource="delete.png"
-                       BackgroundColor="LightPink"
-                       Invoked="OnDeleteInvoked" />
-        </SwipeItems>
-    </SwipeView.LeftItems>
-    <!-- Content -->
-</SwipeView>
 ```
