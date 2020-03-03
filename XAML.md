@@ -974,3 +974,24 @@ Provides pull-to-refresh functionality for scrollable content.
     <!-- Scrollable control goes here -->
 </RefreshView>
 ```
+
+## CarouselView
+Displays a scrollable list of data items.
+
+```C#
+<CarouselView ItemsSource="{Binding Monkeys}">
+              ItemTemplate="{StaticResource MonkeyTemplate}" />
+```
+
+## CollectionView
+Displays a scrollable list of selectable data items, using different layout specifications.
+
+```C#
+<CollectionView ItemsSource="{Binding Monkeys}">
+                ItemTemplate="{StaticResource MonkeyTemplate}"
+    <CollectionView.ItemsLayout>
+       <GridItemsLayout Orientation="Vertical"
+                        Span="2" />
+    </CollectionView.ItemsLayout>
+</CollectionView/>
+```
