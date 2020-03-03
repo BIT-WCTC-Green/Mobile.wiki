@@ -649,6 +649,7 @@ A clock based on this ViewModel can be as simple as this:
     </Label>
 </ContentPage>
 ```
+Notice how the ClockViewModel is set to the BindingContext of the Label using property element tags. Alternatively, you can instantiate the ClockViewModel in a Resources collection and set it to the BindingContext via a StaticResource markup extension. Or, the code-behind file can instantiate the ViewModel.
 
 # Bindings And Collections
 
