@@ -2,6 +2,13 @@
 
 Xamarin.Forms is a feature that comes with Xamarin. It provides a cross-platform UI library that includes everything needed for mobile apps, including a animation APIs, dependency service, messaging center and more.
 
+# Who Xamarin.Forms is for
+Xamarin.Forms is for developers with the following goals:
+* Share UI layout and design across platforms.
+*     Share code, test and business logic across platforms.
+*     Write cross-platform apps in C# with Visual Studio.
+
+
 # How Xamarin.Forms works
 ![](https://docs.microsoft.com/en-us/xamarin/get-started/what-is-xamarin-forms-images/xamarin-forms-architecture.png)
 Xamarin.Forms provides a consistent API for creating UI elements across platforms. This API can be implemented in either XAML or C# and supports databinding for patterns such as Model-View-ViewModel (MVVM).
