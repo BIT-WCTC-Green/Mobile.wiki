@@ -5,8 +5,8 @@ Xamarin.Forms is a feature that comes with Xamarin. It provides a cross-platform
 # Who Xamarin.Forms is for
 Xamarin.Forms is for developers with the following goals:
 * Share UI layout and design across platforms.
-*     Share code, test and business logic across platforms.
-*     Write cross-platform apps in C# with Visual Studio.
+* Share code, test and business logic across platforms.
+* Write cross-platform apps in C# with Visual Studio.
 
 
 # How Xamarin.Forms works
