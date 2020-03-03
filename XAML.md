@@ -995,3 +995,19 @@ Displays a scrollable list of selectable data items, using different layout spec
     </CollectionView.ItemsLayout>
 </CollectionView/>
 ```
+##Stepper
+Allows the selection of a double value from an incremental range.
+```C#
+<Stepper Minimum="0"
+         Maximum="10"
+         Increment="0.1"
+         HorizontalOptions="Center"
+         VerticalOptions="CenterAndExpand" />
+```
+###Switch
+Allows the selection of a boolean value.
+```C#
+<Switch IsToggled="false"
+        HorizontalOptions="Center"
+        VerticalOptions="CenterAndExpand" />
+```
