@@ -1468,3 +1468,13 @@ public class PageDataViewModel
     public static IList<PageDataViewModel> All { private set; get; }
 }
 ```
+### Guide Users Through Tasks
+The UIActionSheet is a common UI element in iOS. The Xamarin.Forms DisplayActionSheet method lets you include this control in cross-platforms apps, rendering native alternatives in Android and UWP.
+To display an action sheet, await DisplayActionSheet in any Page, passing the message and button labels as strings. The method returns the string label of the button that was clicked by the user. A simple example is shown here:
+```
+async void OnActionSheetSimpleClicked (object sender, EventArgs e)
+{
+  string action = await DisplayActionSheet ("ActionSheet: Send to?", "Cancel", null, "Email", "Twitter", "Facebook");
+  Debug.WriteLine ("Action: " + action);
+}
+```
