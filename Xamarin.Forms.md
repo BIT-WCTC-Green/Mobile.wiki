@@ -462,6 +462,7 @@ One way around it is to always call App.Current.SaveProperitesAsync() after ever
 
 just be aware that hitting Stop in the debugger won't do the save.
 
+
 Data binding automates this job, and renders the event handlers unnecessary. (The events are still necessary, however, because the data-binding infrastructure uses them.) Data bindings can be implemented either in code or in XAML, but they are much more common in XAML where they help to reduce the size of the code-behind file. By replacing procedural code in event handlers with declarative code or markup, the application is simplified and clarified.
 One of the two objects involved in a data binding is almost always an element that derives from View and forms part of the visual interface of a page. The other object is either:
 Another View derivative, usually on the same page.
@@ -474,6 +475,12 @@ Binding Mode
 Discover how the binding mode can control the flow of data between the two objects.
 String Formatting
 Use a data binding to format and display objects as strings.
+
+
+## Data Binding
+
+Data binding links 2 objects by connection of their specific properties.  When using data binding in code, the BindingContext property of each targeted object must be set as the same as the source object it is linking to.  The SetBinding method is then needed to call the target object to bind said object to the source object.  It must be ensured that the target property is bindable meaning it is a derivative of the BindableObjects property.  Xamarin.Forms documentations list the compatible properties that can be bound together.  
+
 
 ## Invoking Asynchronous Methods
 You can also invoke asynchronous methods by using Commands. This can be done by using the async and await keywords when you are specifying the Execute method:
