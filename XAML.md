@@ -79,6 +79,10 @@ Platform-specific values in XAML
 
 > You will often need to fine-tune your UI for each platform. The Device.OS property lets you select a unique value for each platform. The OnPlatform class is part of the Xamarin.Forms infrastructure. It lets you specify values to be used on iOS, Android, and Windows; it then automatically selects the correct value at runtime based on the executing platform.
 
+#MVVM
+The Model-View-ViewModel (MVVM) pattern was invented with XAML in mind. The pattern creates a separation between three software layers —  the View; the Model; and the ViewModel. The View and the ViewModel are usually connected through data bindings defined in the XAML file. The BindingContext for the View is usually an instance of the ViewModel.
+
+
 Reusing XAML views
 
 > If you ever find yourself copying-pasting XAML, you might want to consider packaging your XAML and the associated code-behind into a unit that you can reuse on other pages or other applications.
