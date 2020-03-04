@@ -763,7 +763,14 @@ In the One-Shot DateTime program, two of the children contain bindings to proper
     </StackLayout>
 </ContentPage>
 ```
+The problem is that the date and time are set once when the page is first built, and never change:
 
+![](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/xaml-basics/data-bindings-to-mvvm-images/oneshotdatetime-large.png#lightbox)
+A XAML file can display a clock that always shows the current time, but it needs some code to help out. When thinking in terms of MVVM, the Model and ViewModel are classes written entirely in code. The View is often a XAML file that references properties defined in the ViewModel through data bindings.
+
+A proper Model is ignorant of the ViewModel, and a proper ViewModel is ignorant of the View. However, often a programmer tailors the data types exposed by the ViewModel to the data types associated with particular user interfaces. For example, if a Model accesses a database that contains 8-bit character ASCII strings, the ViewModel would need to convert between those strings to Unicode strings to accommodate the exclusive use of Unicode in the user interface.
+
+In simple examples of MVVM (such as those shown here), often there is no Model at all, and the pattern involves just a View and ViewModel linked with data bindings.
 # [XAML Namespaces in Xamarin.Forms](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/namespaces)
 --or what those xmlns: and x: mean.
 ## [Overview](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/xaml/namespaces#overview)
