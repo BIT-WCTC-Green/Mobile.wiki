@@ -1396,7 +1396,7 @@ The DisplayPromptAsync functions as written, it displays a prompt the user inter
 The XamlSamples program that contains all the source code in this series of articles uses a ViewModel for its home page. This ViewModel is a definition of a short class with three properties named Type, Title, and Description that contain the type of each of the sample pages, a title, and a short description. In addition, the ViewModel defines a static property named All that is a collection of all the pages in the program:
 
 
-'''
+```
 public class PageDataViewModel
 {
     public PageDataViewModel(Type type, string title, string description)
@@ -1467,4 +1467,4 @@ public class PageDataViewModel
 
     public static IList<PageDataViewModel> All { private set; get; }
 }
-'''
+```
