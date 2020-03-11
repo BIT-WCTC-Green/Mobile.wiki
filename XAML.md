@@ -876,7 +876,7 @@ In this example, the ```PinchGestureRecognizer``` is attached to an Image Elemen
 For more information see: [https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/app-fundamentals/gestures/pinch)
 
 ## Adding a tap gesture recognizer
-Tap Gestures indicate that a user breifly touches the screen and lifts their finger without a dragging motion. The `TapGestureRecognizer` allows certain elements to recognize when the user taps on them a set ammount of times, and can then preform an action.
+Tap Gestures indicate that a user briefly touches the screen and lifts their finger without a dragging motion. The `TapGestureRecognizer` allows certain elements to recognize when the user taps on them a set amount of times, and can then perform an action.
 
 A gesture recognizer can be added to a control in Xaml using attached properties. The syntax to add a TapGestureRecognizer to an image is shown below (in this case defining a double tap event):
 
@@ -889,7 +889,7 @@ A gesture recognizer can be added to a control in Xaml using attached properties
   </Image.GestureRecognizers>
 </Image>
 ```
-The `NumberOfTapsRequired` property defines how many taps the user needs to preform on the element before the action is called. These taps must be called within a certain period of time of each other, or they are seen as seperate taps and the count is reset. The ammount of time allowed between taps is not configurable.
+The `NumberOfTapsRequired` property defines how many taps the user needs to perform on the element before the action is called. These taps must be called within a certain period of time of each other, or they are seen as separate taps and the count is reset. The amount of time allowed between taps is not configurable.
 
 
 
