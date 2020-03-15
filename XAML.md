@@ -863,6 +863,15 @@ boxView.GestureRecognizers.Add(leftSwipeGesture);
 ```
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored.
 
+
+...SwipeView defines the following properties:
+
+    LeftItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the left side.
+    RightItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the right side.
+    TopItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the top down.
+    BottomItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the bottom up.
+
+
 ## Adding a Pinch Gesture Recognizer
 XAML supports the creation of a PinchGestureRecognizer to support calling actions when users pinch a UI element. This is commonly used to zoom in on images or content in a view. The XAML for a Pinch Gesture Recognizer is as follows:
 ```XAML
