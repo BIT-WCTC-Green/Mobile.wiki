@@ -1185,6 +1185,18 @@ Images have other customizable properties. These include:
 * `Rotation`, `RotationX`, `RotationY`: Rotates an image along the Z, X, and Y axis respecively.
 * `Scale`: Determines Scale factor for image
 
+## Tap Gestures
+To make a user interface element clickable with the tap gesture, create a TapGestureRecognizer instance, handle the Tapped event and add the new gesture recognizer to the GestureRecognizers collection on the user interface element.
+```XAML
+<Image Source="tapped.jpg">
+    <Image.GestureRecognizers>
+        <TapGestureRecognizer
+                Tapped="OnTapGestureRecognizerTapped"
+                NumberOfTapsRequired="2" />
+  </Image.GestureRecognizers>
+</Image>
+```
+
 ## Swipe Gestures
 Your View can recognize swipes when a SwipeGestureRecognizer is added to it. After that, the direction to swipe (Left, Right, Up, Down) needs to be set and what to do/where to go  after the swiping. Below shows a XAML example.
 
