@@ -1197,6 +1197,16 @@ To make a user interface element clickable with the tap gesture, create a TapGes
 </Image>
 ```
 
+## Pinch Gestures
+To make a user interface element zoomable with the pinch gesture, create a PinchGestureRecognizer instance, handle the PinchUpdated event, and add the new gesture recognizer to the GestureRecognizers collection on the user interface element.
+```XAML
+<Image Source="waterfront.jpg">
+  <Image.GestureRecognizers>
+    <PinchGestureRecognizer PinchUpdated="OnPinchUpdated" />
+  </Image.GestureRecognizers>
+</Image>
+```
+
 ## Swipe Gestures
 Your View can recognize swipes when a SwipeGestureRecognizer is added to it. After that, the direction to swipe (Left, Right, Up, Down) needs to be set and what to do/where to go  after the swiping. Below shows a XAML example.
 
