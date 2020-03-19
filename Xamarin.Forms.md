@@ -1242,12 +1242,15 @@ void OnSwiped(object sender, SwipedEventArgs e) {
 ```
 The SwipedEventArgs can be examined to determine the direction of the swipe, with custom logic responding to the swipe as required. The direction of the swipe can be obtained from the Direction property of the event arguments, which will be set to one of the values of the SwipeDirection enumeration. In addition, the event arguments also have a Parameter property that will be set to the value of the CommandParameter property, if defined.
 
-Gestures can only occur on the same axis, meaning you can use code like the following.
-```
+###Handling multiple swipe directions
+
+The Direction property can be set to multiple SwipeDirection values, so the Swiped event is fired in response to a swipe in more than one direction. However, gestures can only occur on the same axis, meaning you can use code like the following.
+
+```XAML
 <SwipeGestureRecognizer Direction="Left,Right" Swiped="OnSwiped"/>
 ```
 But you can't set the direction to be Left and Up. This would require you to use another recognizer like the following.
-```
+```XAML
 <SwipeGestureRecognizer Direction="Up,Down" Swiped="OnSwiped"/>
 ```
 
