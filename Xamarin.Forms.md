@@ -304,30 +304,16 @@ Putting choice in the user's hands when necessary. This keeps the user in contro
 
 ## PROPERTIES
 ## HOW TO USE APP.PROPERTIES
-The Application class defines the Properties property as static. It also defines another property 
+The Application class defines the Properties property as static. It also defines another property  Current, which returns the current, running instance of the Application as static.
 
- Current, which returns the current, running instance of the Application as static.
+Then to get at the Properties and all of the persistence that it provides, all one needs to do is access  App.Current.Properties anywhere in their Xamarin.Forms application to get at the persisted storage.
 
-Then to get at the Properties and all of the persistence that it provides, all one needs to do is 
-
-acces  App.Current.Properties anywhere in their Xamarin.Forms application to get at the persisted 
-
-storage.
-
-Essentially App.Current.Properties is a global variable, available everywhere. (Whether you 
-
-should use it within view models, or deep in your app is an architectural question - which I'll 
-
-leave up to you!)
+Essentially App.Current.Properties is a global variable, available everywhere. (Whether you should use it within view models, or deep in your app is an architectural question - which I'll leave up to you!)
 
 * Reading Data
-Reading data out of the App.Current.Properties dictionary is the same as reading out of any 
+Reading data out of the App.Current.Properties dictionary is the same as reading out of any regular dictionary that you're already used to.
 
-regular dictionary that you're already used to.
-
-You want to first make sure the key exists in the dictionary - read the value out via the key if 
-
-it does - then cast the value over to the type it should be.
+You want to first make sure the key exists in the dictionary - read the value out via the key if it does - then cast the value over to the type it should be.
 
 string fullRecipe;
 
@@ -338,85 +324,43 @@ if (App.Current.Properties.Exists("ScrambledEggsRecipe"))
 Pretty straight forward.
 
 * Writing Data
-Again, much like reading data, writing data to the App.Current.Properties is the same as writing 
+Again, much like reading data, writing data to the App.Current.Properties is the same as writing data to a normal dictionary.
 
-data to a normal dictionary.
-
-First you'll want to see if the key already exists, if not, use the Add function of the 
-
-IDictionary.
+First you'll want to see if the key already exists, if not, use the Add function of the IDictionary.
 
 If the key does exist - then write over the top of the existing item.
 
-string fullRecipe = "this is a delicious recipe that has been handed down through my family for 
-
-years and years";
+```
+string fullRecipe = "this is a delicious recipe that has been handed down through my family for years and years";
 
 if (App.Current.Properties.Exists("ScrambledEggsRecipe"))
     App.Current.Properties["ScrambledEggsRecipe"] = fullRecipe;
 else
     App.Current.Properties.Add("ScrambledEggsRecipe", fullRecipe);
-Because the App.Current.Properties is defined as IDictionary<string,object> there is no need to 
+```
 
-case the fullRecipe variable to any other type.
+Because the App.Current.Properties is defined as IDictionary<string,object> there is no need to case the fullRecipe variable to any other type.
 
 * Saving Data
-It should be noted that adding or updating an entry in the App.Current.Properties dictionary does 
+It should be noted that adding or updating an entry in the App.Current.Properties dictionary does not automatically persist it to permanent storage.
 
-not automatically persist it to permanent storage.
+There are two ways to save data using the App.Current.Properties. The first is the Application object gives a function called SavePropertiesAsync(). This will force everything in the Properties dictionary to be written and is advisable to be called as soon as after something important is written to the dictionary.
 
-There are two ways to save data using the App.Current.Properties.
+The second way the Properties dictionary gets persisted is to let Xamarin.Forms automatically do it. In the OnSleep() function of the Application object - the contents of the Properties object will be persisted out. This means that whenever your app gets backgrounded, the contents of App.Current.Properties will be saved - this is a safety fall-back to make sure everything gets persisted and is there the next time your app is launched.
 
-The first is the Application object gives a function called SavePropertiesAsync(). This will 
-
-force everything in the Properties dictionary to be written and is advisable to be called as soon 
-
-as after something important is written to the dictionary.
-
-The second way the Properties dictionary gets persisted is to let Xamarin.Forms automatically do 
-
-it.
-
-In the OnSleep() function of the Application object - the contents of the Properties object will 
-
-be persisted out.
-
-This means that whenever your app gets backgrounded, the contents of App.Current.Properties will 
-
-be saved - this is a safety fall-back to make sure everything gets persisted and is there the 
-
-next time your app is launched.
-
-
-
-There are a couple of gotchas that you need to be aware of in order to make the  
-
-App.Current.Properties persistence work for you - instead of you fighting it.
+There are a couple of gotchas that you need to be aware of in order to make the App.Current.Properties persistence work for you - instead of you fighting it.
 
 * Can Only Save Primitives - Or Can It?
-Despite the face that App.Current.Properties is defined as IDictionary<string, object> ... it 
+Despite the face that App.Current.Properties is defined as IDictionary<string, object> ... it cannot take any object as a value.
 
-cannot take any object as a value.
+It can only save primitive data types. You know, int, string, double ... and while that's all well and fine - and will probably serve most of your needs - especially if all you're using it for is user settings, what happens if you need it to save something a little more complex?
 
-It can only save primitive data types.
+Luckily - there is something that is wonderful at representing an object as a primitive type ... or a  string ... and that is ... JSON!!
 
-You know, int, string, double ... and while that's all well and fine - and will probably serve 
+And through the wonderful library of JSON.Net - it's super easy to take any object graph, serialize it to JSON, and then persist it in the App.Current.Properties!!
 
-most of your needs - especially if all you're using it for is user settings, what happens if you 
-
-need it to save something a little more complex?
-
-Luckily - there is something that is wonderful at representing an object as a primitive type ... 
-
-or a  string ... and that is ... JSON!!
-
-And through the wonderful library of JSON.Net - it's super easy to take any object graph, 
-
-serialize it to JSON, and then persist it in the App.Current.Properties!!
-
-So ... let's say instead of only having a string for a recipe above, we have a full object like 
-
-the following:
+So ... let's say instead of only having a string for a recipe above, we have a full object like the following:
+```
 
 public class Recipe 
 {
@@ -425,11 +369,10 @@ public class Recipe
     public int CookTime { get; set; }
     public int NumberOfServings { get; set; }
 }
-Without JSON, I would be out of luck trying to put that into the App.Current.Properties 
+```
 
-dictionary. But with it... I can do something like this (assuming JSON.Net has been added as a 
-
-reference to the project).
+Without JSON, I would be out of luck trying to put that into the App.Current.Properties dictionary. But with it... I can do something like this (assuming JSON.Net has been added as a reference to the project).
+```
 
 var recipe = new Recipe {
     Id = Guid.NewGuid().ToString(),
@@ -442,44 +385,67 @@ var recipeJson = JsonConvert.SerializeObject(recipe);
 
 App.Current.Properties.Add(recipe.Id, recipeJson);
 And now the App.Current.Properties is able to hold complex objects.
+```
 
-Of course, you don't want to replicate a whole database in here ... so you do need to be 
-
-judicious in your use of this - but it is useful for a very limited needs.
+Of course, you don't want to replicate a whole database in here ... so you do need to be judicious in your use of this - but it is useful for a very limited needs.
 
 * Watch Out While Debugging!
-Another issue that you'll encounter is that while debugging the OnSleep() function will not get 
+Another issue that you'll encounter is that while debugging the OnSleep() function will not get called if you hit Stop in the IDE.
 
-called if you hit Stop in the IDE.
+This can lead to some frustration as to why some settings are present in App.Current.Properties when you think they should be there - especially if you are not currently in the process of debugging them - but rather working on something else and just expect those to work!
 
-This can lead to some frustration as to why some settings are present in App.Current.Properties 
-
-when you think they should be there - especially if you are not currently in the process of 
-
-debugging them - but rather working on something else and just expect those to work!
-
-One way around it is to always call App.Current.SaveProperitesAsync() after every write ... or 
-
-just be aware that hitting Stop in the debugger won't do the save.
-
+One way around it is to always call App.Current.SaveProperitesAsync() after every write ... or just be aware that hitting Stop in the debugger won't do the save.
 
 Data binding automates this job, and renders the event handlers unnecessary. (The events are still necessary, however, because the data-binding infrastructure uses them.) Data bindings can be implemented either in code or in XAML, but they are much more common in XAML where they help to reduce the size of the code-behind file. By replacing procedural code in event handlers with declarative code or markup, the application is simplified and clarified.
+
 One of the two objects involved in a data binding is almost always an element that derives from View and forms part of the visual interface of a page. The other object is either:
 Another View derivative, usually on the same page.
 An object in a code file.
-In demonstration programs such as those in the DataBindingDemos sample, data bindings between two View derivatives are often shown for purposes of clarity and simplicity. However, the same principles can be applied to data bindings between a View and other objects. When an application is built using the Model-View-ViewModel (MVVM) architecture, the class with underlying data is often called a ViewModel.
-Data bindings are explored in the following series of articles:
-Basic Bindings
-Learn the difference between the data binding target and source, and see simple data bindings in code and XAML.
-Binding Mode
-Discover how the binding mode can control the flow of data between the two objects.
-String Formatting
-Use a data binding to format and display objects as strings.
 
+In demonstration programs such as those in the DataBindingDemos sample, data bindings between two View derivatives are often shown for purposes of clarity and simplicity. However, the same principles can be applied to data bindings between a View and other objects. When an application is built using the Model-View-ViewModel (MVVM) architecture, the class with underlying data is often called a ViewModel.
+
+Data bindings are explored in the following series of articles:
+* Basic Bindings - Learn the difference between the data binding target and source, and see simple data bindings in code and XAML.
+* Binding Mode - Discover how the binding mode can control the flow of data between the two objects.
+* String Formatting - Use a data binding to format and display objects as strings.
 
 ## Data Binding
 
 Data binding links 2 objects by connection of their specific properties.  When using data binding in code, the BindingContext property of each targeted object must be set as the same as the source object it is linking to.  The SetBinding method is then needed to call the target object to bind said object to the source object.  It must be ensured that the target property is bindable meaning it is a derivative of the BindableObjects property.  Xamarin.Forms documentations list the compatible properties that can be bound together.  
+
+You can define data bindings to link properties of two views on the same page. In this case, you set the BindingContext of the target object using the x:Reference markup extension.
+
+Here’s a XAML file that contains a Slider and two Label views, one of which is rotated by the Slider value and another which displays the Slider value:
+
+```C#
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="XamlSamples.SliderBindingsPage"
+             Title="Slider Bindings Page">
+
+    <StackLayout>
+        <Label Text="ROTATION"
+               BindingContext="{x:Reference Name=slider}"
+               Rotation="{Binding Path=Value}"
+               FontAttributes="Bold"
+               FontSize="Large"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+
+        <Slider x:Name="slider"
+                Maximum="360"
+                VerticalOptions="CenterAndExpand" />
+
+        <Label BindingContext="{x:Reference slider}"
+               Text="{Binding Value, StringFormat='The angle is {0:F0} degrees'}"
+               FontAttributes="Bold"
+               FontSize="Large"
+               HorizontalOptions="Center"
+               VerticalOptions="CenterAndExpand" />
+    </StackLayout>
+</ContentPage>
+
+```
 
 
 ## Invoking Asynchronous Methods
@@ -1242,7 +1208,7 @@ void OnSwiped(object sender, SwipedEventArgs e) {
 ```
 The SwipedEventArgs can be examined to determine the direction of the swipe, with custom logic responding to the swipe as required. The direction of the swipe can be obtained from the Direction property of the event arguments, which will be set to one of the values of the SwipeDirection enumeration. In addition, the event arguments also have a Parameter property that will be set to the value of the CommandParameter property, if defined.
 
-###Handling multiple swipe directions
+### Handling multiple swipe directions
 
 The Direction property can be set to multiple SwipeDirection values, so the Swiped event is fired in response to a swipe in more than one direction. However, gestures can only occur on the same axis, meaning you can use code like the following.
 
@@ -1294,38 +1260,47 @@ var leftSwipeGesture = new SwipeGestureRecognizer { Direction = SwipeDirection.L
 leftSwipeGesture.SetBinding(SwipeGestureRecognizer.CommandProperty, "SwipeCommand");
 boxView.GestureRecognizers.Add(leftSwipeGesture);
 ```
-You can define data bindings to link properties of two views on the same page. In this case, you set the BindingContext of the target object using the x:Reference markup extension.
+Or using XAML, code behind .cs, and View Model:
 
-Here’s a XAML file that contains a Slider and two Label views, one of which is rotated by the Slider value and another which displays the Slider value:
+XAML
+```XAML
+<local:SwipeContainer Swipe="OnSwiped" HorizontalOptions="Center" VerticalOptions="Center and Expand">
+<BoxView Color="Teal" WidthRequest="300" HeightRequest="300" />
+</local:SwipeContainer>
+```
 
+Code behind C#
 ```C#
-<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
-             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="XamlSamples.SliderBindingsPage"
-             Title="Slider Bindings Page">
+InitializeComponent();
+BindingContext = new SwipeCommandPageViewModel();
+```
+ViewModel C#
+```C#
+public class SwipeCommandPageViewModel : INotifyPropertyChanged
+    {
+        public ICommand SwipeCommand => new Command<string>(Swipe);
 
-    <StackLayout>
-        <Label Text="ROTATION"
-               BindingContext="{x:Reference Name=slider}"
-               Rotation="{Binding Path=Value}"
-               FontAttributes="Bold"
-               FontSize="Large"
-               HorizontalOptions="Center"
-               VerticalOptions="CenterAndExpand" />
+        public string SwipeDirection { get; private set; }
 
-        <Slider x:Name="slider"
-                Maximum="360"
-                VerticalOptions="CenterAndExpand" />
+        public SwipeCommandPageViewModel()
+        {
+            SwipeDirection = "You swiped: ";
+        }
 
-        <Label BindingContext="{x:Reference slider}"
-               Text="{Binding Value, StringFormat='The angle is {0:F0} degrees'}"
-               FontAttributes="Bold"
-               FontSize="Large"
-               HorizontalOptions="Center"
-               VerticalOptions="CenterAndExpand" />
-    </StackLayout>
-</ContentPage>
+        void Swipe(string value)
+        {
+            SwipeDirection = $"You swiped: {value}";
+            OnPropertyChanged("SwipeDirection");
+        }
 
+        public event PropertyChangedEventHandler PropertyChanged;
+
+        protected void OnPropertyChanged([CallerMemberName] string propertyName = null)
+        {
+            PropertyChanged?.Invoke(this, new PropertyChangedEventArgs(propertyName));
+        }
+
+    }
 ```
 ### Standard Practices
 Swipes are used in specific ways to make the app feel more responsive while remaining intuitive and operating as expected without the user needing guidance. One common example of when to use a swipe is to toggle between screens where corresponding menu items are visible on the top/bottom of the screen. This use is intuitive as it appears to place each screen side-by-side as the menu indicates while maintaining the menu items to toggle between screens as well. This is an important thing to note as we have buttons triggering the same action as the swipe to allow users to choose whichever method is more convenient at that time. If the user is unaware of the swiping feature, their access to the related action will not be limited. Note: gestures should directly relate to the action being executed. If the user swipes left, a menu should not open from the left (the opposite direction of the swipe).
