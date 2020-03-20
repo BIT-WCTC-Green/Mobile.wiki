@@ -1494,3 +1494,29 @@ async void OnActionSheetSimpleClicked (object sender, EventArgs e)
   Debug.WriteLine ("Action: " + action);
 }
 ```
+###Search Bar
+A Search Bar takes in user input and performs a query to search the selected database or information. It can be instantiated in XAML with the placeholder text being a hint. A search is created with the following code;
+```
+SearchBar searchBar = new SearchBar{ Placeholder = "Search items..." };
+```
+For setting searchbar properties, especially with many values like color and how it looks,setting it similar to how you would set CSS is how to do so.
+ ```
+SearchBar searchBar = new SearchBar{ 
+Placeholder = "Search items...",
+PlaceHolderColor= color.Purple,
+FontSize = Device.GetNamedSize(NamedSize.Medium, typeof(SearchBar)),
+FontAttributes = FontAttributes.Bold
+};
+```
+##Search bar event Handling
+To execute a search, the usage of event handling will allow so. 
+in XAML;
+```
+<SearchBar TextChanged="OnTextChanged" />
+<ListView x:Name="searchResults" >
+```
+in C# code;
+```
+SearchBar searchBar = new SearchBar {/*...*/};
+searchBar.TextChanged += OnTextChanged;
+```
