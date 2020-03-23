@@ -1304,6 +1304,30 @@ public class SwipeCommandPageViewModel : INotifyPropertyChanged
 
     }
 ```
+SwipeCommandPage Example
+```XAML
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml" 
+             x:Class="SwipeGesture.SwipeCommandPage">
+    <StackLayout Margin="20">
+        <Label Text="Swipe inside the box with a single finger." />
+        <BoxView Color="Teal" WidthRequest="300" HeightRequest="300" HorizontalOptions="Center" VerticalOptions="CenterAndExpand">
+            <BoxView.GestureRecognizers>
+                <!-- Can also set a swipe threshold on each gesture recognizer -->
+                <SwipeGestureRecognizer Direction="Left" Command="{Binding SwipeCommand}" CommandParameter="Left" />
+                <SwipeGestureRecognizer Direction="Right" Command="{Binding SwipeCommand}" CommandParameter="Right" />
+                <SwipeGestureRecognizer Direction="Up" Command="{Binding SwipeCommand}" CommandParameter="Up" />
+                <SwipeGestureRecognizer Direction="Down" Command="{Binding SwipeCommand}" CommandParameter="Down" />
+            </BoxView.GestureRecognizers>
+        </BoxView>
+        <Label Text="{Binding SwipeDirection}" />
+    </StackLayout>
+</ContentPage>
+
+```
+
 ### Standard Practices
 Swipes are used in specific ways to make the app feel more responsive while remaining intuitive and operating as expected without the user needing guidance. One common example of when to use a swipe is to toggle between screens where corresponding menu items are visible on the top/bottom of the screen. This use is intuitive as it appears to place each screen side-by-side as the menu indicates while maintaining the menu items to toggle between screens as well. This is an important thing to note as we have buttons triggering the same action as the swipe to allow users to choose whichever method is more convenient at that time. If the user is unaware of the swiping feature, their access to the related action will not be limited. Note: gestures should directly relate to the action being executed. If the user swipes left, a menu should not open from the left (the opposite direction of the swipe).
 
