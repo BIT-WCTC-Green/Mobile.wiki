@@ -1115,6 +1115,8 @@ To display local images, it is set up differently with IOS vs Android but in XAM
 ```
 This code sets the Source property to the local file to display. The WidthRequest property is set to 300 device-independent units on iOS, and 250 device-independent units on Android. In addition, the HorizontalOptions property specifies that the image will be horizontally centered.
 
+For PNG images on iOS, the .png extension can be omitted from the filename specified in the Source property. For other image formats, the extension is required.
+
 ### Image Path
 You can use MVVM on images to display images in one field and change them. This code will require the images to use a counter variable with the names being similar, which could make it hard to read when you have many images. You could also change the C# code to change the prefix as well when displaying the images to prevent this confusion (for this code it will not do this).
 
