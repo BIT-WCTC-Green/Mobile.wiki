@@ -1358,6 +1358,7 @@ public class SwipeContainer : ContentView
 }
 
 ```
+
 ### Understanding the code: 
 * The SwipeContainer above is the class, and if we look at it's constructor, it instantiates SwipeGestureRecognizers for for all of the possible swipe directions. 
 
@@ -1401,6 +1402,24 @@ public class SwipeContainerPageCS : ContentPage
 
 The Swiped event within the SwipeGestureRecognizer is fired when the BoxView receives a swipe gesture. It is handled by the SwipeContainer class, which fires its own Swipe event. This Swipe event is handled on the page. The direction of the swipe can then be determined by examining the SwipedEventArgs then you can use custom logic to respond to the swipe as required.
 
+Secondary XAML SwipeContainerPage
+```XAML
+
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms" 
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:local="clr-namespace:SwipeGesture" 
+             x:Class="SwipeGesture.SwipeContainerPage">
+    <StackLayout Margin="20">
+        <Label Text="Swipe inside the box with a single finger." />
+        <local:SwipeContainer Swipe="OnSwiped" HorizontalOptions="Center" VerticalOptions="CenterAndExpand">
+            <BoxView Color="Teal" WidthRequest="300" HeightRequest="300" /> 
+        </local:SwipeContainer>
+        <Label x:Name="_label" Text="You swiped: "/>
+    </StackLayout>
+</ContentPage>
+
+```
 
 # Map Position
 The Xamarin.Forms.Maps namespace contains a [Position](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.position?view=xamarin-forms) struct that's typically used when positioning a map and its pins, and a [Distance](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.distance?view=xamarin-forms) struct that can optionally be used when positioning a map.
