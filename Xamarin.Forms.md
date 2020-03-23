@@ -1563,3 +1563,28 @@ in C# code;
 SearchBar searchBar = new SearchBar {/*...*/};
 searchBar.TextChanged += OnTextChanged;
 ```
+###Progress Bar
+A progess bar shows to the user visually how far along they are in a given task, say signing up for a service or a quiz. It works by having a horizontal bar that fills as tasks are completed. 
+To Control Progress bar, to main properties are needed, Progress as a float value between 0 and 1, and ProgressColor to assign the color in side the meter. 
+To create a progress bar is simple. In Xaml
+```
+<ProgressBar Progress="0.5" />
+```
+in C# code;
+```
+ProgressBar progressBar = new ProgressBar { Progress = 0.5f };
+```
+As mentioned before, to modify the color of the meter, one must use the property progresscolor. It will apply when the Progress property is greater than 0, and will show the amount of the bar colored in relation to the value.
+Xaml;
+```
+<ProgressBar ProgressColor="Orange" />
+```
+C#;
+```
+ProgressBar progressBar = new ProgressBar { ProgressColor = Color.Orange };
+```
+For animating the Progress bar, code must be written in C# that will fill the bar to the amount mentioned. 
+```
+await progressBar.ProgressTo(0.75, 500, Easing.Linear);
+
+```
