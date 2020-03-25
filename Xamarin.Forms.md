@@ -1424,6 +1424,25 @@ Secondary XAML SwipeContainerPage
 
 ```
 
+## GestureRecognizer Class
+
+The base class for all gesture recognizers is the GestureRecognizer class, which implements System.ComponentModel.INotifyPropertyChanged, Xamarin.Forms.IGestureRecognizer
+
+```C#
+
+public class GestureRecognizer : Xamarin.Forms.Element, System.ComponentModel.INotifyPropertyChanged, Xamarin.Forms.IGestureRecognizer
+```
+Classes derived from GestureRecognizer are Click-, Pan-, Pinch-, Swipe-, and TapGestureRecognizer
+
+[Properties](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.gesturerecognizer?view=xamarin-forms#properties) 
+AutomationId, BindingContext, ClassId, Dispatcher, EffectControlProvider, Effects, Id, LogicalChildren, Parent, ParentView, Platform, RealParent, StyleId
+
+[Methods](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.gesturerecognizer?view=xamarin-forms#methods)
+ApplyBindings(), ClearValue(BindableProperty), ClearValue(BindablePropertyKey), CoerceValue(BindableProperty), CoerceValue(BindablePropertyKey), Descendants(), EffectIsAttached(String), FindByName(String), GetValue(BindableProperty), GetValues(BindableProperty, BindableProperty), GetValues(BindableProperty,BindableProperty,BindableProperty),
+IsSet(BindableProperty), OnBindingContextChanged(), OnChildAdded(Element), OnChildRemoved(Element), OnParentSet(), OnPropertyChanged(String), OnPropertyChanging(String), RemoveBinding(BindableProperty), RemoveDynamicResource(BindableProperty), SetBinding(BindableProperty, BindingBase), SetDynamicResource(BindableProperty, String), SetValue(BindableProperty, Object), SetValue(BindablePropertyKey, Object), SetValueCore(BindableProperty, Object, SetValueFlags), SetValueFromRenderer(BindableProperty, Object), SetValueFromRenderer(BindablePropertyKey, Object), UnapplyBindings()
+
+[Events](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.gesturerecognizer?view=xamarin-forms#events)
+BindingContextChanged, ChildAdded, ChildRemoved, DescendantAdded, DescendantRemoved, PlatformSet, PropertyChanged, PropertyChanging
 # Map Position
 The Xamarin.Forms.Maps namespace contains a [Position](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.position?view=xamarin-forms) struct that's typically used when positioning a map and its pins, and a [Distance](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.distance?view=xamarin-forms) struct that can optionally be used when positioning a map.
 
