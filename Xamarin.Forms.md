@@ -1610,3 +1610,20 @@ For animating the Progress bar, code must be written in C# that will fill the ba
 await progressBar.ProgressTo(0.75, 500, Easing.Linear);
 
 ```
+
+## Customize appearance
+1. In MainPage.xaml, modify the Image declaration to customize its appearance:
+
+```
+<Image Source="http://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
+       Aspect="Fill"
+       HeightRequest="{OnPlatform iOS=300, Android=250}"
+       WidthRequest="{OnPlatform iOS=300, Android=250}"
+       HorizontalOptions="Center" />
+```
+
+This code sets the Aspect property, which defines the scaling mode of the image, to Fill. The Fill member is defined in the Aspect enumeration, and stretches the image to completely fill the view, regardless of whether the image is distorted. For more information about image scaling, see Displaying images in the Images in Xamarin.Forms guide.
+
+The OnPlatform markup extension enables you to customize UI appearance on a per-platform basis. In this example, the markup extension is used to set the HeightRequest and WidthRequest properties to 300 device-independent units on iOS and to 250 device-independent units on Android. For more information about the OnPlatform markup extension, see OnPlatform markup extension in the Consuming XAML Markup Extensions guide.
+
+In addition, the HorizontalOptions property specifies that the image will be horizontally centered.
