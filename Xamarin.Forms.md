@@ -1341,10 +1341,10 @@ The SwipeGestureRecognizer class also includes a Threshold property, that can be
 
 The following RadListView properties are related to the cell swiping feature:
 
-   ... IsItemSwipeEnabled (bool): Turns on or off the feature. It's default value is False.
-   ... SwipeThreshold (double): Defines the length (in pixels) of the swipe gesture which is required to trigger the feature. Any shorter swipe will not be respected. Its default value is 0.
-    ... SwipeOffset (Thickness): Specifies how much the swiped cell will be moved to the side and stick there. It's default value is 100.
-   ... ItemSwipeContentTemplate (DataTemplate): Defines the content that will be visualized when users swipe a cell.
+   * IsItemSwipeEnabled (bool): Turns on or off the feature. It's default value is False.
+   * SwipeThreshold (double): Defines the length (in pixels) of the swipe gesture which is required to trigger the feature. Any shorter swipe will not be respected. Its default value is 0.
+    * SwipeOffset (Thickness): Specifies how much the swiped cell will be moved to the side and stick there. It's default value is 100.
+   * ItemSwipeContentTemplate (DataTemplate): Defines the content that will be visualized when users swipe a cell.
 
 To enable swipe feature the IsItemSwipeEnabled property of the RadListView should be set to True.
 
