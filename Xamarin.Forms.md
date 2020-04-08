@@ -1337,6 +1337,19 @@ Swipes are used in specific ways to make the app feel more responsive while rema
 ### Swipe Threshold
 The SwipeGestureRecognizer class also includes a Threshold property, that can be optionally set to a uint value that represents the minimum swipe distance that must be achieved for a swipe to be recognized, in device-independent units. The default value of this property is 100, meaning that any swipes that are less than 100 device-independent units will be ignored. 
 
+### Properties
+
+The following RadListView properties are related to the cell swiping feature:
+
+   ... IsItemSwipeEnabled (bool): Turns on or off the feature. It's default value is False.
+   ... SwipeThreshold (double): Defines the length (in pixels) of the swipe gesture which is required to trigger the feature. Any shorter swipe will not be respected. Its default value is 0.
+    ... SwipeOffset (Thickness): Specifies how much the swiped cell will be moved to the side and stick there. It's default value is 100.
+   ... ItemSwipeContentTemplate (DataTemplate): Defines the content that will be visualized when users swipe a cell.
+
+To enable swipe feature the IsItemSwipeEnabled property of the RadListView should be set to True.
+
+    Please keep in mind that SwipeThreshold should be set to a smaller number than the SwipeOffset - this is required as the SwipeThreshold defines the minimum swipe gesture length that needs to be exceeded in order for the swipe feature to be initialized.
+
 ## Swipe Containers 
 Whereas a boxview element in XAML can register swipe gestures, we can apply a swipe container to the entire view itself. This can be particularly useful when you want to prevent any user frustration with swipe recognition (guarantees that the swipe will be picked up). 
 ``` C#
