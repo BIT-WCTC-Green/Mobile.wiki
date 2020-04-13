@@ -1456,6 +1456,38 @@ IsSet(BindableProperty), OnBindingContextChanged(), OnChildAdded(Element), OnChi
 
 [Events](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.gesturerecognizer?view=xamarin-forms#events)
 BindingContextChanged, ChildAdded, ChildRemoved, DescendantAdded, DescendantRemoved, PlatformSet, PropertyChanged, PropertyChanging
+
+## Pan Gestures
+The pan gesture is used for detecting the movement of fingers around the screen and applying that movement to content, and is implemented with the PanGestureRecognizer class. A common scenario for the pan gesture is to horizontally and vertically pan an image, so that all of the image content can be viewed when it's being displayed in a viewport smaller than the image dimensions. This is accomplished by moving the image within the viewport, and is demonstrated in this article.
+
+To make a user interface element moveable with the pan gesture, create a PanGestureRecognizer instance, handle the PanUpdated event, and add the new gesture recognizer to the GestureRecognizers collection on the user interface element. The following code example shows a PanGestureRecognizer attached to an Image element:
+C#
+```C#
+
+var panGesture = new PanGestureRecognizer();
+panGesture.PanUpdated += (s, e) => {
+  // Handle the pan
+};
+image.GestureRecognizers.Add(panGesture);
+```
+
+This can also be achieved in XAML, as shown in the following code example:
+XAML
+
+<Image Source="MonoMonkey.jpg">
+  <Image.GestureRecognizers>
+    <PanGestureRecognizer PanUpdated="OnPanUpdated" />
+  </Image.GestureRecognizers>
+</Image>
+
+The code for the OnPanUpdated event handler is then added to the code-behind file:
+C#
+
+void OnPanUpdated (object sender, PanUpdatedEventArgs e)
+{
+  // Handle the pan
+}
+
 # Map Position
 The Xamarin.Forms.Maps namespace contains a [Position](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.position?view=xamarin-forms) struct that's typically used when positioning a map and its pins, and a [Distance](https://docs.microsoft.com/en-us/dotnet/api/xamarin.forms.maps.distance?view=xamarin-forms) struct that can optionally be used when positioning a map.
 
