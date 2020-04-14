@@ -1082,7 +1082,7 @@ Displays a scrollable list of selectable data items, using different layout spec
     </CollectionView.ItemsLayout>
 </CollectionView/>
 ```
-##Stepper
+## Stepper
 Allows the selection of a double value from an incremental range.
 ```C#
 <Stepper Minimum="0"
@@ -1091,10 +1091,22 @@ Allows the selection of a double value from an incremental range.
          HorizontalOptions="Center"
          VerticalOptions="CenterAndExpand" />
 ```
-###Switch
+### Switch
 Allows the selection of a boolean value.
 ```C#
 <Switch IsToggled="false"
         HorizontalOptions="Center"
         VerticalOptions="CenterAndExpand" />
+```
+## DatePicker
+Allows the selection of a date.
+```C#
+<DatePicker Format="D"
+            VerticalOptions="CenterAndExpand" />
+```
+## TimePicker
+Allows the selection of a time
+``` C#
+<TimePicker Format="T"
+            VerticalOptions="CenterAndExpand" />
 ```
