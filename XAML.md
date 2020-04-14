@@ -871,8 +871,21 @@ The SwipeGestureRecognizer class also includes a Threshold property, that can be
     TopItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the top down.
     BottomItems, of type SwipeItems, which represents the swipe items that can be invoked when the control is swiped from the bottom up.
 
+a SwipeGestureRecognizer for each swipe direction can be created to recognize swipes in every direction:
+``` Xaml
 
-## Adding a Pinch Gesture Recognizer
+<BoxView Color="Teal" ...>
+    <BoxView.GestureRecognizers>
+        <SwipeGestureRecognizer Direction="Left" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Right" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Up" Swiped="OnSwiped"/>
+        <SwipeGestureRecognizer Direction="Down" Swiped="OnSwiped"/>
+    </BoxView.GestureRecognizers>
+</BoxView>
+```
+
+## Adding
+ a Pinch Gesture Recognizer
 XAML supports the creation of a PinchGestureRecognizer to support calling actions when users pinch a UI element. This is commonly used to zoom in on images or content in a view. The XAML for a Pinch Gesture Recognizer is as follows:
 ```XAML
 <ExampleImage Source="exImage.jpg">
