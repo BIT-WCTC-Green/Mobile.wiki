@@ -883,7 +883,45 @@ a SwipeGestureRecognizer for each swipe direction can be created to recognize sw
     </BoxView.GestureRecognizers>
 </BoxView>
 ```
+## Creating a swipe container
+The SwipeContainer class, which is shown in the following code example, is a generalized swipe recognition class that be wrapped around a View to perform swipe gesture recognition:
+### C#
+``` C#
 
+public class SwipeContainer : ContentView
+{
+public event EventHandler<SwipedEventArgs> Swipe;
+
+public SwipeContainer()
+{
+GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Left));
+GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Right));
+GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Up));
+GestureRecognizers.Add(GetSwipeGestureRecognizer(SwipeDirection.Down));
+}
+
+SwipeGestureRecognizer GetSwipeGestureRecognizer(SwipeDirection direction)
+{
+var swipe = new SwipeGestureRecognizer { Direction = direction };
+swipe.Swiped += (sender, e) => Swipe?.Invoke(this, e);
+return swipe;
+}
+}
+```
+
+The SwipeContainer class creates SwipeGestureRecognizer objects for all four swipe directions, and attaches Swipe event handlers. These event handlers invoke the Swipe event defined by the SwipeContainer.
+
+The following XAML code example shows the SwipeContainer class wrapping a BoxView:
+### XAML
+``` XAML
+<ContentPage ...>
+<StackLayout>
+<local:SwipeContainer Swipe="OnSwiped" ...>
+<BoxView Color="Teal" ... />
+</local:SwipeContainer>
+</StackLayout>
+</ContentPage>
+```
 ## Adding
  a Pinch Gesture Recognizer
 XAML supports the creation of a PinchGestureRecognizer to support calling actions when users pinch a UI element. This is commonly used to zoom in on images or content in a view. The XAML for a Pinch Gesture Recognizer is as follows:
