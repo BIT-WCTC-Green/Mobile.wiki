@@ -1110,3 +1110,15 @@ Allows the selection of a time
 <TimePicker Format="T"
             VerticalOptions="CenterAndExpand" />
 ```
+## Entry
+Allows a single line of text to be entered and edited.
+``` C#
+<Entry Keyboard="Email"
+       Placeholder="Enter email address"
+       VerticalOptions="CenterAndExpand" />
+```
+## Editor
+Allows multiple lines of text to be entered and edited.
+``` C#
+<Editor VerticalOptions="FillAndExpand" />
+```
