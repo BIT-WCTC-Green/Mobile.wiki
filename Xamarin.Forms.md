@@ -1179,6 +1179,9 @@ To make a user interface element zoomable with the pinch gesture, create a Pinch
 ## Swipe Gestures
 A swipe gesture occurs when a finger is moved across the screen in a horizontal or vertical direction, and is often used to initiate navigation through content.  SwipeGestureRecognizer is a function that allows the system to detect when an object is swiped and the direction it moves on a single axis.  The SwipeContainer class is a class that allows content to be contained and frozen for sections of code to to become interactive via Swipe.
 
+This sample demonstrates how to use the SwipeGestureRecognizer class to recognize a swipe gesture.
+For more information about this sample, see [Adding a swipe gesture recognizer](https://docs.microsoft.com/xamarin/xamarin-forms/app-fundamentals/gestures/swipe![](https://docs.microsoft.com/en-us/samples/xamarin/xamarin-forms-samples/workingwithgestures-swipegesture/media/01all.png))
+
 Your View can recognize swipes when a SwipeGestureRecognizer is added to it. After that, the direction to swipe (Left, Right, Up, Down) needs to be set and what to do/where to go  after the swiping. Below shows a XAML example.
 
 ### SwipGestureRecognizer Example
