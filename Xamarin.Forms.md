@@ -263,6 +263,8 @@ Create the user-interface entirely with C# source code.
 Extensible Application Markup Language (XAML), a declarative markup language that is used to describe user interfaces.
 The same results can be achieved regardless of which method you use (and both are explained below). For more information about Xamarin.Forms XAML, see XAML Basics.
 
+Images in apps should serve a purpose, since the screen size is small and they are a larger item to load in an app. Making sure that your app is effective with images that they use is a huge part of the design beforehand of the app.
+
 # User interface
 There are two techniques to create user interfaces in Xamarin.Forms:
 
