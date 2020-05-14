@@ -1156,6 +1156,29 @@ Images have other customizable properties. These include:
 * `Rotation`, `RotationX`, `RotationY`: Rotates an image along the Z, X, and Y axis respecively.
 * `Scale`: Determines Scale factor for image
 
+
+
+##Image Example
+
+```XAML
+
+
+<?xml version="1.0" encoding="utf-8"?>
+<ContentPage xmlns="http://xamarin.com/schemas/2014/forms"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ImageTutorial.MainPage">
+    <StackLayout Margin="20,35,20,20">
+        <Image Source="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Papio_anubis_%28Serengeti%2C_2009%29.jpg/200px-Papio_anubis_%28Serengeti%2C_2009%29.jpg"
+               HeightRequest="300" />
+    </StackLayout>
+</ContentPage>
+```
+
+This code declaratively defines the user interface for the page, which consists of an Image in a StackLayout. The Image.Source property specifies the image to display, via a URI. The Image.Source property is of type ImageSource, which enables images to be sourced from files, URIs, or resources. For more information, see Displaying images in the Images in Xamarin.Forms guide.
+
+The HeightRequest property specifies the height of the Image in device-independent units.
+
+
 ## Tap Gestures
 To make a user interface element clickable with the tap gesture, create a TapGestureRecognizer instance, handle the Tapped event and add the new gesture recognizer to the GestureRecognizers collection on the user interface element.
 ```XAML
